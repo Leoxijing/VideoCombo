@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.0/VideoCombo-3.0.apk",
-  "sha256": "c336e268f7ec6ab91f4b80c836a09a190599a9fe08e9aabfe3855e5c79855a2a",
-  "notes": "修复更新日志入口重复；开关更名并消除与实时动态的语义冲突"
+  "versionCode": 22,
+  "versionName": "3.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.1/VideoCombo-3.1.apk",
+  "sha256": "405af3500dd3d55cf7ca80c1ed4bb1d3464b29ec0a39db2ad53ce3ee453a56ea",
+  "notes": "移除充电通知开关，固定充电显示/拔电隐藏；优化启动触发准确性"
 }
