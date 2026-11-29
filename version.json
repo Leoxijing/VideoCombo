@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.9/VideoCombo-2.9.apk",
-  "sha256": "ef7b03d0ae1b016ed2568b223b0a65c222b3cf384c13ff46cbfecaeb4de6ef3e",
-  "notes": "充电岛入口更名实时动态；APP图标重绘"
+  "versionCode": 21,
+  "versionName": "3.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.0/VideoCombo-3.0.apk",
+  "sha256": "c336e268f7ec6ab91f4b80c836a09a190599a9fe08e9aabfe3855e5c79855a2a",
+  "notes": "修复更新日志入口重复；开关更名并消除与实时动态的语义冲突"
 }
