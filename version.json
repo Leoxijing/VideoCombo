@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.8/VideoCombo-2.8.apk",
-  "sha256": "6ce316b2bfdbb3217c0b7b9026f88154ea5c6cd4d934d4c7847c0f9a8a05ae8e",
-  "notes": "更新下载提速：多源测速+4线程分段+断点续传+SHA256校验"
+  "versionCode": 20,
+  "versionName": "2.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.9/VideoCombo-2.9.apk",
+  "sha256": "ef7b03d0ae1b016ed2568b223b0a65c222b3cf384c13ff46cbfecaeb4de6ef3e",
+  "notes": "充电岛入口更名实时动态；APP图标重绘"
 }
