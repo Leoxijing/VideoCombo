@@ -1,6 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.7/VideoCombo-2.7.apk",
-  "notes": "实时动态充电自动开启、未充电自动隐藏"
+  "versionCode": 19,
+  "versionName": "2.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.8/VideoCombo-2.8.apk",
+  "sha256": "6ce316b2bfdbb3217c0b7b9026f88154ea5c6cd4d934d4c7847c0f9a8a05ae8e",
+  "notes": "更新下载提速：多源测速+4线程分段+断点续传+SHA256校验"
 }
