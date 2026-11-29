@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.6/VideoCombo-2.6.apk",
-  "notes": "所有板块更新日志合并到同一入口"
+  "versionCode": 18,
+  "versionName": "2.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.7/VideoCombo-2.7.apk",
+  "notes": "实时动态充电自动开启、未充电自动隐藏"
 }
