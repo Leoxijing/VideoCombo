@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.2/VideoCombo-3.2.apk",
-  "sha256": "3eafc4fc9c797338302c430498c8697575be615c538664abf9043ca956d76dd5",
-  "notes": "修复下滑时固定顶栏标题与页头标题重叠"
+  "versionCode": 24,
+  "versionName": "3.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.3/VideoCombo-3.3.apk",
+  "sha256": "63ddc67b70cf3c98c14ae099d031e83d87cba834002df93940ffc430b21ad9b0",
+  "notes": "移除桌面图标下的APP名称显示"
 }
