@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "3.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.7/VideoCombo-3.7.apk",
-  "sha256": "5eeeba936287320fc70dcc2bf25e689c17bff042d53a1df9a7f8304c141bc683",
-  "notes": "新增本地视频预览：片段管理新增入口，扫描设备媒体库中的全部视频，按时间倒序网格展示（缩略图、名称、时长、目录），点击直接进入播放页预览，无需先分割再查看"
+  "versionCode": 29,
+  "versionName": "3.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.8/VideoCombo-3.8.apk",
+  "sha256": "3a8aeb923636c36f986ba709f8c4fd9db998e86281c3ea646e26ef89a62a9576",
+  "notes": "本地视频预览支持连续播放：播放完一段自动续播下一段，标题与序号逐段跟随，损坏视频自动跳过不中断，播放到底自动结束"
 }
