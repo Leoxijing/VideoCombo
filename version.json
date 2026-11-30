@@ -1,7 +1,7 @@
 {
-  "versionCode": 31,
-  "versionName": "4.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.0/VideoCombo-4.0.apk",
-  "sha256": "29a92894d924b53310d01f26576d4b0299cccccebcf8ef52472a7fa02ea53f04",
-  "notes": "更新下载失败提供一键重试（断点续传保留已下载部分）；下载与检查更新错误提示中文化，原始英文错误留应用日志供排查"
+  "versionCode": 32,
+  "versionName": "4.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.1/VideoCombo-4.1.apk",
+  "sha256": "545ccfee40e4ae7cc843ff5a7701958eaf1e9d1140ff010b697211e9a5048963",
+  "notes": "修复播放页按返回键越级跳回主界面：返回改为逐级出栈，回到打开播放页的页面（分割历史/本地视频预览/主面板）；锁屏与全屏时仍先解锁、退全屏"
 }
