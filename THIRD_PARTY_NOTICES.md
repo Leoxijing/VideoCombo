@@ -158,6 +158,15 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-11-30 逐版本增量复核（v4.0）
+
+- 复核范围：`UpdateService.kt`（UpdateState 新增 `friendlyError` 中文映射 + 失败 catch 留日志）、`MainActivity.kt`（下载失败重试弹窗、检查更新失败提示中文化）
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：两文件均无新增 `import`，异常类型（SocketTimeoutException / UnknownHostException / ConnectException / SSLException / EOFException）均为 JDK 标准库，无第三方引用
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：错误映射为自有文案，重试弹窗复用既有 `glassDialog` 与 `downloadUpdate` 自有流程，无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v4.0 起随包生效
+
 ### 2026-11-30 逐版本增量复核（v3.9）
 
 - 复核范围：`res/drawable/ic_skip_previous.xml`（新增图标）、`PlayerActivity.kt`（「上一段」按钮与 playPrev）、`MainActivity.kt`（P1-1 分割失败重试入口）
