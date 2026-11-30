@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "4.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.5/VideoCombo-4.5.apk",
-  "sha256": "ab98fab70fec85dc18dce465954c778e3379abd0133766b1375ae776f897b17c",
-  "notes": "修复下滑时固定顶栏透出大标题残影：顶栏背景改为出现即完全不透明，顶部区域完全遮蔽下方内容，不再出现重影"
+  "versionCode": 37,
+  "versionName": "4.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.6/VideoCombo-4.6.apk",
+  "sha256": "ca232bc1d6350f3d3b0c68e16887f125fcd7f8a090c2b6cd3f530ecc3d1be3ac",
+  "notes": "更新下载镜像源失败黑名单：失效镜像进入 30 分钟冷却自动跳过、到期恢复；下载源探测由串行改并行，最坏耗时从 15 秒降到约 5 秒，启动更快"
 }
