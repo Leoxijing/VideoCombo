@@ -158,6 +158,15 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-11-30 逐版本增量复核（v4.7）
+
+- 复核范围：`Nav.kt`（重写返回语义：新增 back()，bindSecondary 默认走逐级返回）、`Ui.kt`（topBar 默认返回改 Nav.back）、`LogActivity.kt` / `ChargeActivity.kt` / `PlayerActivity.kt`（页面内返回按钮统一走 Nav.back）
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：无新增 `import`；改用的 `Activity.isTaskRoot` / `finish()` / `OnBackInvokedCallback` 均为 Android SDK 平台 API
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：统一返回为自有导航策略调整（按任务栈深度决定出栈或兜底），无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v4.7 起随包生效
+
 ### 2026-11-30 逐版本增量复核（v4.6）
 
 - 复核范围：`UpdateService.kt`（P1-3 镜像失败黑名单 + 冷却期自动恢复 + 并行探测）

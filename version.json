@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "4.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.6/VideoCombo-4.6.apk",
-  "sha256": "ca232bc1d6350f3d3b0c68e16887f125fcd7f8a090c2b6cd3f530ecc3d1be3ac",
-  "notes": "更新下载镜像源失败黑名单：失效镜像进入 30 分钟冷却自动跳过、到期恢复；下载源探测由串行改并行，最坏耗时从 15 秒降到约 5 秒，启动更快"
+  "versionCode": 38,
+  "versionName": "4.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.7/VideoCombo-4.7.apk",
+  "sha256": "ba9e5f1481e04c386b9917a499744fc5de3ee08e2a4689816cf332d244f9643a",
+  "notes": "统一全应用返回逻辑：返回优先回到实际访问的上一页，不再越级跳主页；覆盖系统返回键与页面内按钮；修复更新日志到开源许可、预览到播放页的越级返回；深链或空栈时兜底回主面板"
 }
