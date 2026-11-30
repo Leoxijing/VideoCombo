@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.3/VideoCombo-3.3.apk",
-  "sha256": "63ddc67b70cf3c98c14ae099d031e83d87cba834002df93940ffc430b21ad9b0",
-  "notes": "移除桌面图标下的APP名称显示"
+  "versionCode": 25,
+  "versionName": "3.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.4/VideoCombo-3.4.apk",
+  "sha256": "70926a36c78a678dc997b8d47fb2c5140fccfccbfc789297874714c027c19e95",
+  "notes": "修复更新检查：遍历全部更新源并取最高版本，消除回退源缓存旧版导致的「已是最新」误报"
 }
