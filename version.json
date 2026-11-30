@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.4/VideoCombo-3.4.apk",
-  "sha256": "70926a36c78a678dc997b8d47fb2c5140fccfccbfc789297874714c027c19e95",
-  "notes": "修复更新检查：遍历全部更新源并取最高版本，消除回退源缓存旧版导致的「已是最新」误报"
+  "versionCode": 26,
+  "versionName": "3.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.5/VideoCombo-3.5.apk",
+  "sha256": "20d61b2734e7436857795d909ba22350dca25acdc601ef324d3ed7042107b5e5",
+  "notes": "修复充电岛死代码与会话统计：清理「充电才运行」规则后不可达的耗电功率/预计耗尽分支及误导注释，充电会话起止电量改用独立字段记录，修复慢充超过 2 小时时「本次充入」统计偏小"
 }

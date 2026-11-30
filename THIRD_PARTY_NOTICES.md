@@ -133,3 +133,15 @@
   3. 逐项核对充电岛参考机制（超级岛指南、Live Updates、更新与通知机制参考、promoted extras 协议字面值）与历史资源（flash_on）均已署名
   4. 核对内置双日志与本页版本记录一致
 - 结论：未发现未署名的第三方代码/库/素材/参考机制；合并未引入新的第三方分发组件
+
+### 2026-11-30 逐版本增量复核（排期执行 v3.4–v3.5）
+
+- 复核范围：本轮两个发版版本改动到的全部源码——
+  - v3.4（P0-1 更新检查取最高版本）：`MainActivity.kt` 的 `checkUpdate()`（遍历 UPDATE_URLS 取 versionCode 最大者）
+  - v3.5（P0-3 充电岛死代码清理与会话统计修复）：`ChargeDataStore.java`、`ChargingService.java`、`ChargeActivity.kt`
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：`MainActivity.kt` 仅用 Android 系统自带 `org.json.JSONObject` 与 JDK `java.net.URL` / `HttpURLConnection`；充电岛三文件仅用 `com.tools.videosplit.R`（自有）、`java.util.ArrayList`（JDK）与 Android SDK API（`BatteryManager` / `Notification` / `BroadcastReceiver` 等）
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹；改动均为自有业务逻辑（多源取最大值、删除不可达分支、新增会话起点字段），无整段复制或改编自外部项目
+  4. 按硬约束对 ChargeIsland 相关改动做全版本历史署名检查：参考机制（超级岛指南、Live Updates、promoted extras 字面值）、历史资源（flash_on）、随包组件清单均已在第一/三/五节署名，无遗漏
+- 结论：两版均未引入新的第三方代码、库、素材或参考机制，**无未署名项**，无需新增署名条目；本条为逐版本核查留痕。v3.4 已发布 APK 内的署名文件不含本条，自 v3.5 起随包生效，仓库 THIRD_PARTY_NOTICES.md 与 GitHub README 署名栏同步更新
