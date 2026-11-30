@@ -1,7 +1,7 @@
 {
-  "versionCode": 39,
-  "versionName": "4.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.8/VideoCombo-4.8.apk",
-  "sha256": "d7f9fd2e0ae6c04b54585d5b1453de2b8ac07b34d1cf28409e730c058cb060a1",
-  "notes": "分割暂停语义澄清：暂停按钮文案改为「本段完成后暂停」，明确软暂停行为（当前段切完才停），消除按钮失灵误判；同步适配按钮布局"
+  "versionCode": 40,
+  "versionName": "4.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.9/VideoCombo-4.9.apk",
+  "sha256": "020c14733f7cada4b9215427692d16ecef47296ad1b37e25033b47ade782008b",
+  "notes": "分割前存储空间拦截：空间不足输出所需时直接拦截开始分割，避免切到一半失败；空间余量不足 20% 时红色高亮二次确认"
 }
