@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "4.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.1/VideoCombo-4.1.apk",
-  "sha256": "545ccfee40e4ae7cc843ff5a7701958eaf1e9d1140ff010b697211e9a5048963",
-  "notes": "修复播放页按返回键越级跳回主界面：返回改为逐级出栈，回到打开播放页的页面（分割历史/本地视频预览/主面板）；锁屏与全屏时仍先解锁、退全屏"
+  "versionCode": 33,
+  "versionName": "4.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.2/VideoCombo-4.2.apk",
+  "sha256": "f5cd2423ee990179b3bb3c7c156b329cac70d642f1a4c852cd9126b4a164252a",
+  "notes": "关于与更新入口并入顶栏齿轮：首页分类卡精简为片段管理与实时动态，齿轮菜单更名设置并新增检查更新、更新日志、应用日志三项"
 }
