@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "4.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.7/VideoCombo-4.7.apk",
-  "sha256": "ba9e5f1481e04c386b9917a499744fc5de3ee08e2a4689816cf332d244f9643a",
-  "notes": "统一全应用返回逻辑：返回优先回到实际访问的上一页，不再越级跳主页；覆盖系统返回键与页面内按钮；修复更新日志到开源许可、预览到播放页的越级返回；深链或空栈时兜底回主面板"
+  "versionCode": 39,
+  "versionName": "4.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.8/VideoCombo-4.8.apk",
+  "sha256": "d7f9fd2e0ae6c04b54585d5b1453de2b8ac07b34d1cf28409e730c058cb060a1",
+  "notes": "分割暂停语义澄清：暂停按钮文案改为「本段完成后暂停」，明确软暂停行为（当前段切完才停），消除按钮失灵误判；同步适配按钮布局"
 }

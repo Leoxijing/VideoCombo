@@ -158,6 +158,15 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-11-30 逐版本增量复核（v4.8）
+
+- 复核范围：`MainActivity.kt`（P1-4 暂停按钮文案澄清：新增 PAUSE_LABEL/RESUME_LABEL/PAUSED_HINT 常量，统一 5 处按钮文案 + 2 处状态文案；暂停按钮布局权重与内边距调整）
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：无新增 `import`，仅新增字符串常量与既有 `Button` / `LinearLayout.LayoutParams` 属性调整
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：改动为自有文案与布局调整，无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v4.8 起随包生效
+
 ### 2026-11-30 逐版本增量复核（v4.7）
 
 - 复核范围：`Nav.kt`（重写返回语义：新增 back()，bindSecondary 默认走逐级返回）、`Ui.kt`（topBar 默认返回改 Nav.back）、`LogActivity.kt` / `ChargeActivity.kt` / `PlayerActivity.kt`（页面内返回按钮统一走 Nav.back）
