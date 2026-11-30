@@ -147,3 +147,12 @@
   4. 按硬约束对 ChargeIsland 相关改动做全版本历史署名检查：参考机制（超级岛指南、Live Updates、promoted extras 字面值）、历史资源（flash_on）、随包组件清单均已在第一/三/五节署名，无遗漏
 - v3.6 复核补充：改动仅为 Manifest 静态注册的 action 增删与 `PowerReceiver` 自有分支/注释调整；`PowerReceiver.java` 的 import 收敛为 Android SDK 的 `BroadcastReceiver` / `Context` / `Intent`（移除了未使用的自有 `R` import），无新增依赖、无外部代码片段、无版权头或外部链接。广播行为依据为 Android 平台公开机制（sticky 受保护广播仅动态注册、Direct Boot 阶段凭证加密存储不可用），属平台规则应用而非引用第三方实现。
 - 结论：三版均未引入新的第三方代码、库、素材或参考机制，**无未署名项**，无需新增署名条目；本条为逐版本核查留痕。v3.4 已发布 APK 内的署名文件不含本条，自 v3.5 起随包生效，仓库 THIRD_PARTY_NOTICES.md 与 GitHub README 署名栏同步更新
+
+### 2026-11-30 逐版本增量复核（v3.7）
+
+- 复核范围：`GalleryActivity.kt`（新增）、`MainActivity.kt`（二级菜单入口与分类卡文案）、`AndroidManifest.xml`（新增 Activity 注册）
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：`GalleryActivity.kt` 仅用 Android SDK API（`MediaStore` / `ContentResolver.loadThumbnail` / `ImageView` / `LinearLayout` 等平台组件）与自有类（`Ui` / `Nav` / `AppLog` / `PlayerActivity` / `R`）；无任何第三方库引用
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效

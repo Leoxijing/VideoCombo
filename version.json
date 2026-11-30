@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "3.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.6/VideoCombo-3.6.apk",
-  "sha256": "482899d8f679b73089cb63449435467edf3cbd32c9e03fb3c0421df5bc88ae6e",
-  "notes": "优化开机触发链路：清理永不投递的 BATTERY_CHANGED 静态注册与无人处理的拔电广播注册，代码分支与静态注册保持一致；开机恢复由解锁后广播与应用启动补触发双链路按充电状态判定，减少无效唤醒与漏触发"
+  "versionCode": 28,
+  "versionName": "3.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.7/VideoCombo-3.7.apk",
+  "sha256": "5eeeba936287320fc70dcc2bf25e689c17bff042d53a1df9a7f8304c141bc683",
+  "notes": "新增本地视频预览：片段管理新增入口，扫描设备媒体库中的全部视频，按时间倒序网格展示（缩略图、名称、时长、目录），点击直接进入播放页预览，无需先分割再查看"
 }
