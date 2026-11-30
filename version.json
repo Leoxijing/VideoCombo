@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "4.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.4/VideoCombo-4.4.apk",
-  "sha256": "ae59262303c16ae61408d21f176888c13c0ceaec968a1c342355c13c10683547",
-  "notes": "移除首页底部版本信息卡：VideoCombo 版本标识卡片不再展示，版本号以设置内检查更新为准，页面更简洁"
+  "versionCode": 36,
+  "versionName": "4.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.5/VideoCombo-4.5.apk",
+  "sha256": "ab98fab70fec85dc18dce465954c778e3379abd0133766b1375ae776f897b17c",
+  "notes": "修复下滑时固定顶栏透出大标题残影：顶栏背景改为出现即完全不透明，顶部区域完全遮蔽下方内容，不再出现重影"
 }
