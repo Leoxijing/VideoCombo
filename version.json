@@ -1,7 +1,7 @@
 {
-  "versionCode": 34,
-  "versionName": "4.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.3/VideoCombo-4.3.apk",
-  "sha256": "c17091c65053f9e8033ee600e0752bd444155304c26af1065f629a2377be4fab",
-  "notes": "移除实时动态页右上角齿轮及其设置弹窗：充电检测已由插电/开机自动启动，无需手动确认；自动监控说明与背屏指引保留在页面内"
+  "versionCode": 35,
+  "versionName": "4.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.4/VideoCombo-4.4.apk",
+  "sha256": "ae59262303c16ae61408d21f176888c13c0ceaec968a1c342355c13c10683547",
+  "notes": "移除首页底部版本信息卡：VideoCombo 版本标识卡片不再展示，版本号以设置内检查更新为准，页面更简洁"
 }
