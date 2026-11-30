@@ -1,7 +1,7 @@
 {
-  "versionCode": 29,
-  "versionName": "3.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.8/VideoCombo-3.8.apk",
-  "sha256": "3a8aeb923636c36f986ba709f8c4fd9db998e86281c3ea646e26ef89a62a9576",
-  "notes": "本地视频预览支持连续播放：播放完一段自动续播下一段，标题与序号逐段跟随，损坏视频自动跳过不中断，播放到底自动结束"
+  "versionCode": 30,
+  "versionName": "3.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.9/VideoCombo-3.9.apk",
+  "sha256": "9fb3f6b69d2e70f6cbc119e751922445fe33780411e291a8971455b939c45106",
+  "notes": "播放器新增上一段按钮可回退播放前一个视频；批量分割失败项支持一键重试，无需重新选片从头再来"
 }

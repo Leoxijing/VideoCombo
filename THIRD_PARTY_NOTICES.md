@@ -59,6 +59,7 @@
   - ic_pause.xml —— 暂停（按同一造型等价重绘，非逐字复制）
   - ic_play_arrow.xml —— 播放三角
   - ic_skip_next.xml —— 下一段
+  - ic_skip_previous.xml —— 上一段（v3.9 新增，与 ic_skip_next 同源镜像）
   - ic_fullscreen.xml —— 进入全屏
   - ic_fullscreen_exit.xml —— 退出全屏
   - ic_video_placeholder.xml —— 缩略图缺失占位（播放三角）
@@ -156,6 +157,15 @@
   2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
+
+### 2026-11-30 逐版本增量复核（v3.9）
+
+- 复核范围：`res/drawable/ic_skip_previous.xml`（新增图标）、`PlayerActivity.kt`（「上一段」按钮与 playPrev）、`MainActivity.kt`（P1-1 分割失败重试入口）
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：`PlayerActivity.kt` / `MainActivity.kt` 均无新增 `import`，仅复用 Android SDK 组件与自有类；新图标 `ic_skip_previous.xml` 的 `pathData` 取自 Google Material Icons（skip_previous），与既有 `ic_skip_next` 同源同许可，已在第一节 Material Icons 清单登记并标注文件头来源
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：播放器上一段按钮为既有 next 机制的镜像扩展；分割失败重试为自有业务逻辑（失败收集 + 结果区按钮复用现有分割流程），无整段复制或改编自外部项目
+- 结论：仅新增一枚同源署名图标，未引入新的第三方代码、库、素材或参考机制；除上述图标登记外**无未署名项**；本条为逐版本核查留痕，自 v3.9 起随包生效
 
 ### 2026-11-30 逐版本增量复核（v3.8）
 
