@@ -134,14 +134,16 @@
   4. 核对内置双日志与本页版本记录一致
 - 结论：未发现未署名的第三方代码/库/素材/参考机制；合并未引入新的第三方分发组件
 
-### 2026-11-30 逐版本增量复核（排期执行 v3.4–v3.5）
+### 2026-11-30 逐版本增量复核（排期执行 v3.4–v3.6）
 
-- 复核范围：本轮两个发版版本改动到的全部源码——
+- 复核范围：本轮三个发版版本改动到的全部源码——
   - v3.4（P0-1 更新检查取最高版本）：`MainActivity.kt` 的 `checkUpdate()`（遍历 UPDATE_URLS 取 versionCode 最大者）
   - v3.5（P0-3 充电岛死代码清理与会话统计修复）：`ChargeDataStore.java`、`ChargingService.java`、`ChargeActivity.kt`
+  - v3.6（P0-4 广播注册清理与开机恢复链路收束）：`AndroidManifest.xml`、`PowerReceiver.java`
 - 复核方法：
   1. 逐文件检索新增 `import` 与依赖声明：`MainActivity.kt` 仅用 Android 系统自带 `org.json.JSONObject` 与 JDK `java.net.URL` / `HttpURLConnection`；充电岛三文件仅用 `com.tools.videosplit.R`（自有）、`java.util.ArrayList`（JDK）与 Android SDK API（`BatteryManager` / `Notification` / `BroadcastReceiver` 等）
   2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
   3. 检索版权头、许可证标识、外部链接与复制痕迹；改动均为自有业务逻辑（多源取最大值、删除不可达分支、新增会话起点字段），无整段复制或改编自外部项目
   4. 按硬约束对 ChargeIsland 相关改动做全版本历史署名检查：参考机制（超级岛指南、Live Updates、promoted extras 字面值）、历史资源（flash_on）、随包组件清单均已在第一/三/五节署名，无遗漏
-- 结论：两版均未引入新的第三方代码、库、素材或参考机制，**无未署名项**，无需新增署名条目；本条为逐版本核查留痕。v3.4 已发布 APK 内的署名文件不含本条，自 v3.5 起随包生效，仓库 THIRD_PARTY_NOTICES.md 与 GitHub README 署名栏同步更新
+- v3.6 复核补充：改动仅为 Manifest 静态注册的 action 增删与 `PowerReceiver` 自有分支/注释调整；`PowerReceiver.java` 的 import 收敛为 Android SDK 的 `BroadcastReceiver` / `Context` / `Intent`（移除了未使用的自有 `R` import），无新增依赖、无外部代码片段、无版权头或外部链接。广播行为依据为 Android 平台公开机制（sticky 受保护广播仅动态注册、Direct Boot 阶段凭证加密存储不可用），属平台规则应用而非引用第三方实现。
+- 结论：三版均未引入新的第三方代码、库、素材或参考机制，**无未署名项**，无需新增署名条目；本条为逐版本核查留痕。v3.4 已发布 APK 内的署名文件不含本条，自 v3.5 起随包生效，仓库 THIRD_PARTY_NOTICES.md 与 GitHub README 署名栏同步更新

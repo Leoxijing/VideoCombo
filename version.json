@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.5/VideoCombo-3.5.apk",
-  "sha256": "20d61b2734e7436857795d909ba22350dca25acdc601ef324d3ed7042107b5e5",
-  "notes": "修复充电岛死代码与会话统计：清理「充电才运行」规则后不可达的耗电功率/预计耗尽分支及误导注释，充电会话起止电量改用独立字段记录，修复慢充超过 2 小时时「本次充入」统计偏小"
+  "versionCode": 27,
+  "versionName": "3.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v3.6/VideoCombo-3.6.apk",
+  "sha256": "482899d8f679b73089cb63449435467edf3cbd32c9e03fb3c0421df5bc88ae6e",
+  "notes": "优化开机触发链路：清理永不投递的 BATTERY_CHANGED 静态注册与无人处理的拔电广播注册，代码分支与静态注册保持一致；开机恢复由解锁后广播与应用启动补触发双链路按充电状态判定，减少无效唤醒与漏触发"
 }
