@@ -1,7 +1,7 @@
 {
-  "versionCode": 78,
-  "versionName": "8.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.7/VideoCombo-8.7.apk",
-  "sha256": "1c478ec0650907414717a6216328fd4212e760388b7ef767a2641caaf26db0db",
-  "notes": "真机全面回归修复：主页「功能」分类数由错误的 3 类更正为 2 类；修复慢充电量长时间不跳变时「预计充满」永久卡在「计算中…」的问题，改用平均功率+估算容量反推粗略充满时间（标注「约」），无依据时显示「电量变化过慢」。"
+  "versionCode": 79,
+  "versionName": "8.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.8/VideoCombo-8.8.apk",
+  "sha256": "0cc549a733ea767429b060119ce39e437a0da0258b150fd5dde984121ad3c07c",
+  "notes": "慢充「预计充满」准确性优化：百分比回归不可用时改用功率曲线梯形积分反推，与电量回归交叉校验；极慢充(<2W)改「慢充中，预计较久」定性描述，不再显示伪精确时间；功率仪表满量程加滞回平滑，避免功率抖动导致指针忽大忽小。"
 }
