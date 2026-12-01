@@ -158,6 +158,14 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v5.2）
+
+- 复核范围：`GalleryActivity.kt`（新增 Android/data 目录授权入口、扫描合并、缩略图检索器兜底）、新增 `SafVideos.kt`（SAF 授权目录扫描工具）
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：仅新增 `android.provider.DocumentsContract`、`android.media.MediaMetadataRetriever` 等平台 API，无第三方库；`app/build.gradle.kts` 依赖无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  2. 核对版权头、许可证标识、外部链接与复制痕迹：SAF 扫描为自有实现（广度遍历 + 扩展名/MIME 判定 + 列降级重试），无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕
+
 ### 2026-12-01 逐版本增量复核（v5.1）
 
 - 复核范围：`MainActivity.kt`（onDestroy 收束 ui/worker/thumbWorker，分割进行中对 worker 用 shutdown 温和关闭）、`StorageActivity.kt`（新增 onDestroy 收束 worker/ui）
