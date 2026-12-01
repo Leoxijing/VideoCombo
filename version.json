@@ -1,7 +1,7 @@
 {
-  "versionCode": 81,
-  "versionName": "9.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.0/VideoCombo-9.0.apk",
-  "sha256": "26015678561914b862d871e24f7b8d57d79525c8573bfd559ec7860ddab9684f",
-  "notes": "历史增强：分割历史搜索新增按修改日期匹配（名称或日期任一命中）；充电历史新增周期统计卡（最近30次累计/次均充入、平均/峰值功率、次均时长、快充普通涓流分布）。逐条记录与连播/批量操作不变。"
+  "versionCode": 82,
+  "versionName": "9.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.1/VideoCombo-9.1.apk",
+  "sha256": "b7474d84d6d2d2329338d89d840bb82ff6851be4b2f104f171e400dc5e1a149f",
+  "notes": "双主题无障碍打磨：跟随系统字体大小（变化后返回自动重排，缩放钳制0.85~1.6）；浅色主题辅助文字对比度加深接近WCAG AA；功率曲线轴标签双主题高对比且字号跟随系统缩放。主题锁定与布局结构不变。"
 }
