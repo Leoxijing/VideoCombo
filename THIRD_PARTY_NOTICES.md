@@ -165,6 +165,14 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v8.3）
+- 范围：`ChargeActivity.kt`（删除能量流卡及其 `tvPower` / `powerBarFill` 字段与刷新逻辑，预计行并入能量核心卡）。
+- 复核方法：
+  1. 逐文件检索本次变更：全部为删除自有布局代码与移动自有 TextView，未新增 `import`
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：无新增外部代码、素材或参考机制
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v8.3 起随包生效
+
 ### 2026-12-01 逐版本增量复核（v8.2）
 - 范围：`ChargingService.java`（新增 `drawGaugeBitmap` 离屏 Canvas 绘制、`dp` 辅助、buildNotification 叠加 RemoteViews）、`res/layout/notification_gauge.xml`（新增通知仪表盘布局，仅用系统 LinearLayout/ImageView/TextView）。
 - 复核方法：
