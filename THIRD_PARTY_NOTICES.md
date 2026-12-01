@@ -165,6 +165,14 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v8.6）
+- 范围：`ChargeDataStore.java`（新增 `voltagePoints` 采样、`sampleVoltage` / `estimateFullVoltageMv` / `observedMaxVoltageMv`）、`ChargingService.java`（采样电压、满电持久化）、`Prefs.kt`（满电电压 SP 读写）、`ChargeActivity.kt`（满电电压动态展示）。
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：无新增 `import`（最小二乘为纯算术，ArrayList / SharedPreferences 均为既有 Android SDK / Java 标准库）
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：预估算法为自有最小二乘实现，无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v8.6 起随包生效
+
 ### 2026-12-01 逐版本增量复核（v8.5）
 - 范围：`ChargingService.java`（第一行标题去掉充放电分级与温度文字，仅保留功率；删除 `tier` 局部变量与 `tempPart`）。
 - 复核方法：
