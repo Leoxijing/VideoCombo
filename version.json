@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "7.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.7/VideoCombo-7.7.apk",
-  "sha256": "d0c55b1b228a82644d5993c4b7bf54d457c48d9284f777c118bfae1e1dc5cf4e",
-  "notes": "拖动进度预览重构：移除小窗缩略图，拖动时主画面直接逐帧显示目标位置；定位改为 seek 完成驱动，更流畅跟手；拖动期间暂停播放松手恢复。其余功能不变。"
+  "versionCode": 69,
+  "versionName": "7.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.8/VideoCombo-7.8.apk",
+  "sha256": "ec5cfd3f11557c00c990d424acbcd6554c7e2daf11b659a78060df0e4187aa89",
+  "notes": "实时动态页功率化：电量曲线替换为功率曲线（纵轴上限取本次充电峰值），能量核心大圆环改为功率仪表（中心显示实时功率、圆环以本次充电最高功率为上限）；电量百分比移至充电方式行。导出同步改为功率数据。"
 }

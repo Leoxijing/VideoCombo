@@ -165,6 +165,10 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v7.8）
+- 范围：BatteryCurveView.java 重命名重写为 PowerCurveView.java（功率曲线，自有代码）；ChargeDataStore.java 增加功率采样序列 powerPoints/powerSnapshot；ChargeActivity.kt 仪表与曲线切换到功率维度；MainActivity.kt 入口副标题文案。
+- 结论：全部自有代码修改与新增，无新增第三方 import / 依赖 / 版权头 / 外部链接，无未署名项。
+
 ### 2026-12-01 逐版本增量复核（v7.7）
 - 范围：PlayerActivity.kt（移除小窗缩略图预览整条管线：previewCard/previewImage/previewTime、thumbCache/thumbWorker/thumbRetriever 及相关方法与 import；定位改为 seek 完成驱动；拖动期间暂停播放松手恢复）。
 - 结论：纯删减与自有代码重构，无新增 import / 依赖 / 版权头 / 外部链接，无未署名项。
