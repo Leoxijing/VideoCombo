@@ -1,7 +1,7 @@
 {
-  "versionCode": 84,
-  "versionName": "9.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.3/VideoCombo-9.3.apk",
-  "sha256": "4e8ed10535d14c8512fa86f6a236fa2e0e301af59ca3bc3f24c5ff37937e9c7f",
-  "notes": "全新品牌形象：重新设计的应用图标与 Logo「能量切割」，深空蓝底上视频帧被琥珀闪电切开，左帧内嵌播放键。"
+  "versionCode": 85,
+  "versionName": "9.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.4/VideoCombo-9.4.apk",
+  "sha256": "abe00b7cde8f77dfa4ce3cdaad497374e83ce69f18df13fd99a2f9585e02f46e",
+  "notes": "新增：未充电时可在实时动态页一键将实时动态添加到实时通知，再次点击移除；充电时自动显示规则不变。"
 }
