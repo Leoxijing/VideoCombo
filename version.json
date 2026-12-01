@@ -1,7 +1,7 @@
 {
-  "versionCode": 80,
-  "versionName": "8.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.9/VideoCombo-8.9.apk",
-  "sha256": "afa3a8e81b78e11a9835b714b0b3fa5caa1d883a6b76f3a26e4e66c5f3e58a90",
-  "notes": "在线更新源健壮性增强：三源并行探测 + 5s 单源超时/8s 总上限，失效源快速淘汰；多源版本交叉校验取最高版本号；手动检查弹窗展示当前源/测速/校验结果，全部失败时提示切换网络；更新源域名集中管理便于更替。断点续传、SHA256 校验与 raw 兜底不变。"
+  "versionCode": 81,
+  "versionName": "9.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.0/VideoCombo-9.0.apk",
+  "sha256": "26015678561914b862d871e24f7b8d57d79525c8573bfd559ec7860ddab9684f",
+  "notes": "历史增强：分割历史搜索新增按修改日期匹配（名称或日期任一命中）；充电历史新增周期统计卡（最近30次累计/次均充入、平均/峰值功率、次均时长、快充普通涓流分布）。逐条记录与连播/批量操作不变。"
 }
