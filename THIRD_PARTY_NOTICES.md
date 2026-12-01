@@ -165,6 +165,15 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v7.2）
+
+- 复核范围：`GalleryActivity.kt`（移除预览页「Android/data 文件夹」「Shizuku」两个按钮及其专用 UI 代码）、`app/build.gradle.kts`（版本号 62→63）、`changelog.md` / `CHANGELOG.md`（新增 v7.2 条目）、`version.json`
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：本版为纯删减改动，`GalleryActivity.kt` 移除 `DocumentsContract` / `Gravity` / `Toast` / `PackageManager` / `rikka.shizuku.Shizuku` 等 import 及相关字段/方法，**无任何新增 import 或依赖**；底层 `SafVideos.scan` / `ShizukuVideos.scan` 静默合并逻辑保留
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1 + recyclerview 1.3.2 + Shizuku api/provider 13.1.5，均已署名）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：删减内容为自有 UI 代码，无新增外部代码片段
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕
+
 ### 2026-12-01 逐版本增量复核（v7.1）
 
 - 复核范围：新增 `RichText.kt`、`ThumbCache.kt`、`Prefs.kt`、`ChargeHistory.kt`、`IntegrityActivity.kt`、`ChargeHistoryActivity.kt`、`UpdateManager.kt`；改动 `ChargingService.java`、`ChargeDataStore.java`、`MainActivity.kt`、`PlayerActivity.kt`、`HistoryActivity.kt`、`GalleryActivity.kt`、`StorageActivity.kt`、`ChargeActivity.kt`、`SplitService.kt`、`Dialogs.kt`、`Ui.kt`、`App.kt`、`Theme.kt`、`StatusBarProgress.kt`、`AndroidManifest.xml`、`file_paths.xml`、`proguard-rules.pro`、`keep.xml`、`build.gradle.kts`

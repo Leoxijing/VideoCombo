@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "7.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.1/VideoCombo-7.1.apk",
-  "sha256": "4754c4b9855b92898fa1e82bdd754837f31776a538d465604aadaeb01d6f2bbc",
-  "notes": "功能合集大版本：分割历史搜索、充电历史页、充电曲线导出、电池健康分析、完整性校验、通知独立渠道、续播记忆、主题锁定、富文本更新说明、缩略图缓存、RecyclerView 列表、无障碍补强、UpdateManager 抽取、R8+资源收缩（体积降至约16.5MB）。Android/data 视频识别保留 SAF+Shizuku 双通道。"
+  "versionCode": 63,
+  "versionName": "7.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.2/VideoCombo-7.2.apk",
+  "sha256": "e266522a92d7b51049dd4ea7821c360ff11ba1c25e3dacb8eeab6aeff5a4d830",
+  "notes": "本地视频预览移除「Android/data 文件夹」「Shizuku」两个无效按钮（底层静默识别保留）；修复 v7.1 内置更新日志停留在 v5.3 的问题，本版重建后内置日志已同步至最新。"
 }
