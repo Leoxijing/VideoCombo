@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "9.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.2/VideoCombo-9.2.apk",
-  "sha256": "fe3e76faae02561cb44cb7e6d63474e32ff4bec73b93207ce2ead811bbc49e1f",
-  "notes": "分割通知与后台体验：分割进度通知标题统一「视频分割」标识，与充电实时通知明确区分；完成通知点击直达分割历史页并附查看提示、展开可读完整结果。前台保活、快捷操作与可关渠道不变。"
+  "versionCode": 84,
+  "versionName": "9.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.3/VideoCombo-9.3.apk",
+  "sha256": "4e8ed10535d14c8512fa86f6a236fa2e0e301af59ca3bc3f24c5ff37937e9c7f",
+  "notes": "全新品牌形象：重新设计的应用图标与 Logo「能量切割」，深空蓝底上视频帧被琥珀闪电切开，左帧内嵌播放键。"
 }
