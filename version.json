@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "8.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.6/VideoCombo-8.6.apk",
-  "sha256": "3fa8601ae02b6e983f3ebd1be38cde4ba43da2baeac18ae1bab04f54b6da24ff",
-  "notes": "满电电压不再是写死的 4.20V：未满电时按高电量段电压-电量采样线性外推显示「预计满电 x.xx V」，真正充满时记录实测截止电压并持久化，下次优先显示「实测满电 x.xx V」；数据不足显示「充满后自动记录」。"
+  "versionCode": 78,
+  "versionName": "8.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.7/VideoCombo-8.7.apk",
+  "sha256": "1c478ec0650907414717a6216328fd4212e760388b7ef767a2641caaf26db0db",
+  "notes": "真机全面回归修复：主页「功能」分类数由错误的 3 类更正为 2 类；修复慢充电量长时间不跳变时「预计充满」永久卡在「计算中…」的问题，改用平均功率+估算容量反推粗略充满时间（标注「约」），无依据时显示「电量变化过慢」。"
 }
