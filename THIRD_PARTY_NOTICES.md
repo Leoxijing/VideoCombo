@@ -165,6 +165,14 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v8.0）
+- 范围：`BatteryGaugeView.kt`（`level` 由 Int 改 Float、去掉整数取整；移除 ValueAnimator，改为 onDraw 帧末惯性插值 + `postInvalidateOnAnimation` 自驱动）、`ChargeActivity.kt`（新增 `gaugeRange` / `rangeWindow` 量程自适应、副标题显示满量程）。
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：`BatteryGaugeView.kt` 移除 `android.animation.ValueAnimator` / `android.view.animation.DecelerateInterpolator`，新增 `kotlin.math.abs`（Kotlin 标准库）；`ChargeActivity.kt` 使用 JDK `java.util.ArrayDeque`，无第三方引用
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：帧插值为通用线性插值写法，量程窗口为自有业务逻辑，无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v8.0 起随包生效
+
 ### 2026-12-01 逐版本增量复核（v7.9）
 - 范围：`BatteryGaugeView.kt`（新增当前值指针 needle 的 Path 绘制与枢轴圆点、ValueAnimator 平滑动画）、`ChargeActivity.kt`（500ms 页面刷新节拍 liveTick / liveBattery、中心大字固定宽度居中）。
 - 复核方法：
