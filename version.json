@@ -1,7 +1,7 @@
 {
-  "versionCode": 65,
-  "versionName": "7.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.4/VideoCombo-7.4.apk",
-  "sha256": "fefc21cd12c61b44e1fd374531321240018a5c97a243617afa19d44282255065",
-  "notes": "修复 APP 内在线更新失败：旧版本 APK 缓存残留大于新包时分下载未截断导致「下载不完整」反复失败；强化缓存复用判定（大小+版本标记双校验）与段断点进度绑定，版本切换自动作废旧进度。其余下载链路不变。"
+  "versionCode": 66,
+  "versionName": "7.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.5/VideoCombo-7.5.apk",
+  "sha256": "3b7680956cb1a324cc5d2cea0331e7b65db44453f674b2cc1957f631553812af",
+  "notes": "实时动态页新增仪表盘滚动折叠动画：下滑时中间环形电量仪平滑缩小并移动到右上角，上滑回顶自动复位；收纳态保留迷你电量环。数据读取/预估/曲线导出/充电监控与通知逻辑不变。"
 }
