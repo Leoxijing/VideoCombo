@@ -165,6 +165,15 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v7.3）
+
+- 复核范围：新增 `BatteryGaugeView.kt`（能量核心自绘环形仪表）、重写 `ChargeActivity.kt`（实时动态页全新布局）、`app/build.gradle.kts`（版本号 63→64）、`changelog.md` / `CHANGELOG.md`（新增 v7.3 条目）、`version.json`
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：`BatteryGaugeView.kt` 仅用 Android 平台 Canvas/Paint/RectF/LinearGradient 等 SDK API 与 Kotlin 标准库 `kotlin.math`；`ChargeActivity.kt` 新增 `android.widget.FrameLayout`（Android SDK），**无任何新增第三方库或依赖**
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1 + recyclerview 1.3.2 + Shizuku api/provider 13.1.5，均已署名）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：环形仪表为本项目自绘 Canvas 实现（参照通用仪表盘绘制思路自行编写，无复制代码片段）；布局与图表改动均为自有业务逻辑
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕
+
 ### 2026-12-01 逐版本增量复核（v7.2）
 
 - 复核范围：`GalleryActivity.kt`（移除预览页「Android/data 文件夹」「Shizuku」两个按钮及其专用 UI 代码）、`app/build.gradle.kts`（版本号 62→63）、`changelog.md` / `CHANGELOG.md`（新增 v7.2 条目）、`version.json`
