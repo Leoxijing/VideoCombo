@@ -165,6 +165,14 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v7.9）
+- 范围：`BatteryGaugeView.kt`（新增当前值指针 needle 的 Path 绘制与枢轴圆点、ValueAnimator 平滑动画）、`ChargeActivity.kt`（500ms 页面刷新节拍 liveTick / liveBattery、中心大字固定宽度居中）。
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：`BatteryGaugeView.kt` 新增 `android.animation.ValueAnimator`、`android.graphics.Path`、`android.view.animation.DecelerateInterpolator` 与 `kotlin.math`，全部为 Android SDK / Kotlin 标准库；`ChargeActivity.kt` 新增 `android.os.Handler`、`android.os.Looper`，均为 Android SDK 平台类
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：指针为极坐标三角几何的自绘实现，刷新节拍为自有 Handler 定时逻辑，无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v7.9 起随包生效
+
 ### 2026-12-01 逐版本增量复核（v7.8）
 - 范围：BatteryCurveView.java 重命名重写为 PowerCurveView.java（功率曲线，自有代码）；ChargeDataStore.java 增加功率采样序列 powerPoints/powerSnapshot；ChargeActivity.kt 仪表与曲线切换到功率维度；MainActivity.kt 入口副标题文案。
 - 结论：全部自有代码修改与新增，无新增第三方 import / 依赖 / 版权头 / 外部链接，无未署名项。

@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "7.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.8/VideoCombo-7.8.apk",
-  "sha256": "ec5cfd3f11557c00c990d424acbcd6554c7e2daf11b659a78060df0e4187aa89",
-  "notes": "实时动态页功率化：电量曲线替换为功率曲线（纵轴上限取本次充电峰值），能量核心大圆环改为功率仪表（中心显示实时功率、圆环以本次充电最高功率为上限）；电量百分比移至充电方式行。导出同步改为功率数据。"
+  "versionCode": 70,
+  "versionName": "7.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.9/VideoCombo-7.9.apk",
+  "sha256": "091338fe0037d8277b8131f16b81a5da778b928d584551ab1b5710465ff068aa",
+  "notes": "实时动态真正实时：页面改为每 500ms 主动读取电池快照（不再只等几十秒一次的电池广播），功率/温度/电压/预估与功率曲线同步高频刷新；能量核心大圆环新增当前功率指针，随数值 380ms 缓动滑行，深浅色高对比绘制；中心大字固定宽度居中，位数变化不跳动。"
 }
