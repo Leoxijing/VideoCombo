@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "5.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v5.2/VideoCombo-5.2.apk",
-  "sha256": "12dbbec2471bbff8e2cc90a479115677b5f1769b064513e508f6e10a0b09f824",
-  "notes": "本地视频预览支持识别 Android/data 内视频：预览页新增目录授权入口，授权后其中的视频合并进预览列表，支持播放与删除"
+  "versionCode": 44,
+  "versionName": "5.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v5.3/VideoCombo-5.3.apk",
+  "sha256": "7f59eb555426939151f25b5fa36b11f13b9e381723ab16cadc08fc4b748adfbd",
+  "notes": "本地视频预览通过 Shizuku 识别 Android/data：SAF 被系统封锁的设备（如小米 HyperOS）安装并启动 Shizuku、授权后自动扫描合并该目录视频，支持播放与删除"
 }

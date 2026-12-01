@@ -4,6 +4,11 @@
 
 ---
 
+## v5.3 (versionCode 44)
+- 新增 本地视频预览通过 Shizuku 识别 Android/data：在系统目录选择器隐藏 Android/data 的设备（如小米 HyperOS）上，安装并启动 Shizuku APP、授权后自动扫描该目录的视频合并进预览列表，支持播放与删除。
+- 优化 预览页 Shizuku 状态芯片按状态引导：未运行展示启动步骤、未授权提供授权入口、已授权显示识别数量。
+- 说明 **系统限制：Android/data 对普通应用被 HyperOS 等系统完全封锁（SAF 目录选择器直接隐藏、无法授权），本功能依赖 Shizuku APP（无线调试启动，手机重启后需重新启动一次）。**
+
 ## v5.2 (versionCode 43)
 - 新增 本地视频预览支持识别 Android/data 内视频：预览页新增「Android/data 文件夹」入口，通过系统目录授权（SAF）添加 Android/data 下的具体文件夹，其中的视频会扫描合并进预览列表，支持播放与删除。
 - 优化 无媒体库记录的视频来源（Android/data 授权目录）在缩略图加载失败时改用检索器取首帧兜底。

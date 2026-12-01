@@ -44,6 +44,13 @@
 - 许可：Apache-2.0
 - 用途：Kotlin 运行时
 
+### Shizuku API（dev.rikka.shizuku:api:13.1.5 / dev.rikka.shizuku:provider:13.1.5）
+- 来源：https://github.com/RikkaApps/Shizuku-API
+- 原作者：Rikka（RikkaApps）
+- 许可：MIT（https://github.com/RikkaApps/Shizuku-API/blob/master/LICENSE）
+- 用途：以 shell（ADB）身份访问被系统封锁的 /sdcard/Android/data（v5.3 起本地视频预览识别该目录；api 提供服务绑定与授权，provider 提供 ShizukuProvider 跨进程获取服务 Binder 并转发授权弹窗）
+- 运行依赖：需设备安装并启动 Shizuku APP（https://shizuku.rikka.app/ ，Apache-2.0）；APP 仅通过其公开 API 绑定自实现的 UserService，Binder 协议为自有实现
+
 ### Guava listenablefuture（com.google.guava:listenablefuture:1.0）
 - 来源：https://github.com/google/guava
 - 原作者：Google LLC
@@ -157,6 +164,15 @@
   2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
+
+### 2026-12-01 逐版本增量复核（v5.3）
+
+- 复核范围：新增 `VideoAccessService.kt`（手写 Binder 协议 + shell 身份扫描服务）、`ShizukuVideoProvider.kt`（本地 content:// 代理）、`ShizukuVideos.kt`（状态机与绑定门面）；改动 `GalleryActivity.kt`（Shizuku 状态芯片与扫描合并）、`AndroidManifest.xml`（ShizukuProvider / 本地代理 Provider / queries / API_V23 权限）、`app/build.gradle.kts`（新增 Shizuku API 依赖）
+- 复核方法：
+  1. 新增依赖 dev.rikka.shizuku:api / provider 13.1.5（Maven Central，经阿里云镜像拉取），MIT 许可，本次为新增第三方库，**已在第一节同步署名**
+  2. 逐文件检索新增 import：android.os.Binder / android.content.ContentProvider / rikka.shizuku.Shizuku 等平台与已署名库 API，无其他第三方引入
+  3. 检索版权头、外部链接与复制痕迹：Binder 事务码约定（destroy=16777114）来自 Shizuku-API 官方 demo 的公开文档约定，未复制任何代码；扫描/删除/代理逻辑均为自有实现；另因构建路径含中文字符导致 AGP AidlCompile 必然失败，改用手写 Binder 协议，未引入临时脚本
+- 结论：新增第三方库已署名，**无未署名项**；本条为逐版本核查留痕
 
 ### 2026-12-01 逐版本增量复核（v5.2）
 
