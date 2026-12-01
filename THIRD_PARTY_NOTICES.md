@@ -165,6 +165,14 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-02 逐版本增量复核（v9.2）
+- 范围：`SplitService.kt`（进度通知标题加「视频分割」前缀；完成通知 BigTextStyle + 子文本提示 + 点击直达分割历史页 `openHistoryIntent`）。
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：无新增 import（PendingIntent/Intent/BigTextStyle 均为既有 Android SDK 引用；HistoryActivity 为自有类且已在 Manifest 注册）
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1 + recyclerview 1.3.2 + Shizuku api/provider 13.1.5，均已署名）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：通知文案与跳转调整均为自有实现，无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v9.2 起随包生效
+
 ### 2026-12-02 逐版本增量复核（v9.1）
 - 范围：`Ui.kt`（fontScale 记录与 onResumed 重建检测、TypeScale.sp 缩放辅助、浅色 gray/body/body2 对比度加深）、`PowerCurveView.java`（轴标签对比度与字号跟随系统缩放）。
 - 复核方法：

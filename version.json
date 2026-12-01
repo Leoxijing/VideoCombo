@@ -1,7 +1,7 @@
 {
-  "versionCode": 82,
-  "versionName": "9.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.1/VideoCombo-9.1.apk",
-  "sha256": "b7474d84d6d2d2329338d89d840bb82ff6851be4b2f104f171e400dc5e1a149f",
-  "notes": "双主题无障碍打磨：跟随系统字体大小（变化后返回自动重排，缩放钳制0.85~1.6）；浅色主题辅助文字对比度加深接近WCAG AA；功率曲线轴标签双主题高对比且字号跟随系统缩放。主题锁定与布局结构不变。"
+  "versionCode": 83,
+  "versionName": "9.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.2/VideoCombo-9.2.apk",
+  "sha256": "fe3e76faae02561cb44cb7e6d63474e32ff4bec73b93207ce2ead811bbc49e1f",
+  "notes": "分割通知与后台体验：分割进度通知标题统一「视频分割」标识，与充电实时通知明确区分；完成通知点击直达分割历史页并附查看提示、展开可读完整结果。前台保活、快捷操作与可关渠道不变。"
 }
