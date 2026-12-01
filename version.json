@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "4.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v4.9/VideoCombo-4.9.apk",
-  "sha256": "020c14733f7cada4b9215427692d16ecef47296ad1b37e25033b47ade782008b",
-  "notes": "分割前存储空间拦截：空间不足输出所需时直接拦截开始分割，避免切到一半失败；空间余量不足 20% 时红色高亮二次确认"
+  "versionCode": 41,
+  "versionName": "5.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v5.0/VideoCombo-5.0.apk",
+  "sha256": "4e53f0953a5614f0ace47f0e927c6ef26e6b43a5903495964c0a944d77e4039a",
+  "notes": "充电功率分级展示：通知与页面功率值附加快充/普通/涓流标签；本地视频播放提供删除按钮，二次确认后永久删除并自动续播，返回后列表自动刷新"
 }

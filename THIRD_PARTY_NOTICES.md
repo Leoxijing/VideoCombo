@@ -158,6 +158,15 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v5.0）
+
+- 复核范围：`ChargeDataStore.java`（新增 powerTier 分级）、`ChargingService.java`（通知功率行加分级）、`ChargeActivity.kt`（页面功率格加分级）、`PlayerActivity.kt`（本地视频删除按钮 + content URI 删除流程）、`MediaFiles.kt`（新增 deleteUri / sizeOfUri / sizeOf）、`GalleryActivity.kt`（from_gallery 标记 + 返回重扫）
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：`MediaFiles.kt` 新增 `android.net.Uri` 为 Android SDK 平台 API；其余无新增 import，删除流程复用既有 `MediaStore.createDeleteRequest` / `ContentResolver.delete` 平台能力
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：功率分级与 content URI 删除均为自有实现（阈值分级 + MediaStore 删除 + 系统确认兜底），无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v5.0 起随包生效
+
 ### 2026-11-30 逐版本增量复核（v4.9）
 
 - 复核范围：`MainActivity.kt`（P1-5 分割前空间检查：showEstimateDialog 空间分级——严重不足拦截、轻微不足红色二次确认）
