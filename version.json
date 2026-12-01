@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "7.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.3/VideoCombo-7.3.apk",
-  "sha256": "d0f7faed5a20a4595993689e20e9d49c28e1a8d90d4112ee224e4efa36f6a231",
-  "notes": "实时动态页全新设计：以能量核心环形电量仪表为中心，新增能量流（功率/预计）、电池状态（温度/电压）卡片，重构曲线与健康卡；自绘仪表随深浅色与主题自适应，数据/导出/监控逻辑不变。"
+  "versionCode": 65,
+  "versionName": "7.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.4/VideoCombo-7.4.apk",
+  "sha256": "fefc21cd12c61b44e1fd374531321240018a5c97a243617afa19d44282255065",
+  "notes": "修复 APP 内在线更新失败：旧版本 APK 缓存残留大于新包时分下载未截断导致「下载不完整」反复失败；强化缓存复用判定（大小+版本标记双校验）与段断点进度绑定，版本切换自动作废旧进度。其余下载链路不变。"
 }
