@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "8.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.0/VideoCombo-8.0.apk",
-  "sha256": "9b4fc3c7de18d9339b44f1124ab836ba380b606e4ae959cb3740c520ad9ab44b",
-  "notes": "修复功率指针不跟随：仪表读数由整数百分比改为连续浮点，弧与指针按帧惯性追值，细小波动也能看到指针连续滑动；未充电时量程改用最近 15 秒观测最大值（不再被上一轮充电峰值压在起点），充电中仍以本次充电最高功率为上限；副标题显示满量程。"
+  "versionCode": 72,
+  "versionName": "8.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.1/VideoCombo-8.1.apk",
+  "sha256": "e73434faa6531951a1f8e90ba86f2ea3c17b46e6b9999a8b112e2986266d82e5",
+  "notes": "电池温度改为同款环形仪表：140dp 紧凑表盘、青→红渐变弧、当前温度指针和中心大字，量程 20~50℃；端点配色独立于功率仪表，50℃ 显示红色。"
 }

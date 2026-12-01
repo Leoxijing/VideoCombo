@@ -165,6 +165,14 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v8.1）
+- 范围：`BatteryGaugeView.kt`（新增 `lowEndColor` / `fullColor` 端点颜色属性，替换写死的橙红/绿）、`ChargeActivity.kt`（电池状态卡温度条替换为复用仪表控件的 140dp 温度环，20~50℃ 量程 + 中心大字 + 指针）。
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：无新增 import；温度环复用自有 `BatteryGaugeView`，颜色为 Android SDK 色值，无第三方引用
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：布局与配色均为自有实现，无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v8.1 起随包生效
+
 ### 2026-12-01 逐版本增量复核（v8.0）
 - 范围：`BatteryGaugeView.kt`（`level` 由 Int 改 Float、去掉整数取整；移除 ValueAnimator，改为 onDraw 帧末惯性插值 + `postInvalidateOnAnimation` 自驱动）、`ChargeActivity.kt`（新增 `gaugeRange` / `rangeWindow` 量程自适应、副标题显示满量程）。
 - 复核方法：
