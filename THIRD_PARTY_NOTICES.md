@@ -31,11 +31,11 @@
 - 用途：ffmpeg-kit 的传递依赖（内部异常封装）
 
 ### AndroidX / Jetpack
-- 组件：androidx.core:core-ktx:1.13.1 及其传递依赖（core、annotation、collection、concurrent、interpolator、lifecycle、arch.core、profileinstaller、startup、tracing、versionedparcelable 等）
+- 组件：androidx.core:core-ktx:1.13.1、androidx.recyclerview:recyclerview:1.3.2（v7.1 新增）及其传递依赖（core、annotation、collection、concurrent、interpolator、lifecycle、arch.core、profileinstaller、startup、tracing、versionedparcelable 等）
 - 来源：https://developer.android.com/jetpack/androidx
 - 原作者：The Android Open Source Project / Google LLC
 - 许可：Apache-2.0
-- 用途：FileProvider（APK 安装授权）等基础组件
+- 用途：FileProvider（APK 安装授权）等基础组件；RecyclerView（v7.1 存储分析页列表复用）
 
 ### Kotlin 标准库
 - 组件：kotlin-stdlib、kotlin-stdlib-common 1.9.24，org.jetbrains:annotations 13.0
@@ -164,6 +164,15 @@
   2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
+
+### 2026-12-01 逐版本增量复核（v7.1）
+
+- 复核范围：新增 `RichText.kt`、`ThumbCache.kt`、`Prefs.kt`、`ChargeHistory.kt`、`IntegrityActivity.kt`、`ChargeHistoryActivity.kt`、`UpdateManager.kt`；改动 `ChargingService.java`、`ChargeDataStore.java`、`MainActivity.kt`、`PlayerActivity.kt`、`HistoryActivity.kt`、`GalleryActivity.kt`、`StorageActivity.kt`、`ChargeActivity.kt`、`SplitService.kt`、`Dialogs.kt`、`Ui.kt`、`App.kt`、`Theme.kt`、`StatusBarProgress.kt`、`AndroidManifest.xml`、`file_paths.xml`、`proguard-rules.pro`、`keep.xml`、`build.gradle.kts`
+- 复核方法：
+  1. 新增依赖 androidx.recyclerview:recyclerview:1.3.2（Apache-2.0，AndroidX/Jetpack），**已在第一节 AndroidX 条目补充署名**；其余均为平台 API（BatteryManager/BATTERY_PROPERTY_CHARGE_COUNTER、MessageDigest、FileProvider、RecyclerView）与自有代码
+  2. 逐文件检索新增 import：android.os.BatteryManager、java.security.MessageDigest、androidx.recyclerview.widget.* 等平台与已署名库 API，无其他第三方引入
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：富文本渲染从自有 ChangelogActivity 抽取共享、缩略图缓存与历史持久化为自有实现、充电历史/Binder 统计为自有逻辑；无整段复制或改编自外部项目
+- 结论：新增第三方库已署名，**无未署名项**；本条为逐版本核查留痕
 
 ### 2026-12-01 逐版本增量复核（v5.3）
 
