@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "8.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.1/VideoCombo-8.1.apk",
-  "sha256": "e73434faa6531951a1f8e90ba86f2ea3c17b46e6b9999a8b112e2986266d82e5",
-  "notes": "电池温度改为同款环形仪表：140dp 紧凑表盘、青→红渐变弧、当前温度指针和中心大字，量程 20~50℃；端点配色独立于功率仪表，50℃ 显示红色。"
+  "versionCode": 73,
+  "versionName": "8.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.2/VideoCombo-8.2.apk",
+  "sha256": "e5d6cbd754a92f820688b2ac08e916237774820a651694a61cc62a29966edc10",
+  "notes": "实时通知第一行改为双仪表盘：功率环 + 温度环并排（270° 渐变弧 + 指针 + 中心大字），与 APP 内能量核心/温度环同一视觉语言；功率上限取会话峰值、温度 20~50℃。标准通知字段保留，上岛态可能回退为文字。"
 }
