@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "5.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v5.0/VideoCombo-5.0.apk",
-  "sha256": "4e53f0953a5614f0ace47f0e927c6ef26e6b43a5903495964c0a944d77e4039a",
-  "notes": "充电功率分级展示：通知与页面功率值附加快充/普通/涓流标签；本地视频播放提供删除按钮，二次确认后永久删除并自动续播，返回后列表自动刷新"
+  "versionCode": 42,
+  "versionName": "5.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v5.1/VideoCombo-5.1.apk",
+  "sha256": "04908295c753be7e028089819c55948c72faa07ab2ebfc34e12ed562bd49c10d",
+  "notes": "线程池生命周期收束：MainActivity 与存储分析页 onDestroy 统一关闭线程池并清理回调；分割进行中温和关闭，不误杀在途任务"
 }

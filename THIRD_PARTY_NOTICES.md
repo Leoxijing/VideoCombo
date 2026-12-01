@@ -158,6 +158,15 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v5.1）
+
+- 复核范围：`MainActivity.kt`（onDestroy 收束 ui/worker/thumbWorker，分割进行中对 worker 用 shutdown 温和关闭）、`StorageActivity.kt`（新增 onDestroy 收束 worker/ui）
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：无新增 import，复用既有 `ExecutorService.shutdown/shutdownNow` 与 `Handler.removeCallbacksAndMessages` 平台 API
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：线程池收束为自有生命周期管理（按分割状态选 shutdown/shutdownNow），无整段复制或改编自外部项目
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v5.1 起随包生效
+
 ### 2026-12-01 逐版本增量复核（v5.0）
 
 - 复核范围：`ChargeDataStore.java`（新增 powerTier 分级）、`ChargingService.java`（通知功率行加分级）、`ChargeActivity.kt`（页面功率格加分级）、`PlayerActivity.kt`（本地视频删除按钮 + content URI 删除流程）、`MediaFiles.kt`（新增 deleteUri / sizeOfUri / sizeOf）、`GalleryActivity.kt`（from_gallery 标记 + 返回重扫）
