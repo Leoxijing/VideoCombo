@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "8.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.8/VideoCombo-8.8.apk",
-  "sha256": "0cc549a733ea767429b060119ce39e437a0da0258b150fd5dde984121ad3c07c",
-  "notes": "慢充「预计充满」准确性优化：百分比回归不可用时改用功率曲线梯形积分反推，与电量回归交叉校验；极慢充(<2W)改「慢充中，预计较久」定性描述，不再显示伪精确时间；功率仪表满量程加滞回平滑，避免功率抖动导致指针忽大忽小。"
+  "versionCode": 80,
+  "versionName": "8.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.9/VideoCombo-8.9.apk",
+  "sha256": "afa3a8e81b78e11a9835b714b0b3fa5caa1d883a6b76f3a26e4e66c5f3e58a90",
+  "notes": "在线更新源健壮性增强：三源并行探测 + 5s 单源超时/8s 总上限，失效源快速淘汰；多源版本交叉校验取最高版本号；手动检查弹窗展示当前源/测速/校验结果，全部失败时提示切换网络；更新源域名集中管理便于更替。断点续传、SHA256 校验与 raw 兜底不变。"
 }

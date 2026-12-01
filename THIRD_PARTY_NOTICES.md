@@ -165,6 +165,14 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-02 逐版本增量复核（v8.9）
+- 范围：`UpdateManager.kt`（重写为并行探测 + 超时淘汰 + 多源交叉校验 + 诊断结果 FetchResult）、`MainActivity.kt`（checkUpdate 改用 fetchLatestWithDiag 并在弹窗展示源/测速/校验，失败提示可切换网络）。
+- 复核方法：
+  1. 逐文件检索新增 `import` 与依赖声明：`UpdateManager.kt` 新增 `java.util.Collections` / `java.util.concurrent.CountDownLatch` / `TimeUnit`，均为 JDK 标准库；`MainActivity.kt` 无新增 import（RichText / UpdateManager 均为自有类）
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（仍为 ffmpeg-kit-min 6.0.4 + androidx.core:core-ktx:1.13.1 + recyclerview 1.3.2 + Shizuku api/provider 13.1.5，均已署名）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：并行探测与交叉校验为自有实现；三个更新源 URL 均为本项目既有 GitHub/jsdelivr 地址，无新增第三方代码或外部素材
+- 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v8.9 起随包生效
+
 ### 2026-12-02 逐版本增量复核（v8.8）
 - 范围：`ChargeDataStore.java`（新增 `recentAvgWatts` / `estimateEtaByIntegral` 功率积分估算）、`ChargeActivity.kt`（ETA 极慢充定性分支 + 积分校验兜底、仪表满量程滞回平滑 `smoothedRangeW`）。
 - 复核方法：
