@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "8.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.4/VideoCombo-8.4.apk",
-  "sha256": "cf4be59d83ba9cdfd59f28bc5e5c27e8c629e72265dc44f2526ea115c528fb46",
-  "notes": "修复实时通知降级为普通通知：移除 v8.2 引入的 RemoteViews 自定义布局（Android Live Updates 硬性要求不得使用），回到标准 BigTextStyle 通知；功率与温度并排放在第一行标题，新增上岛资格自检日志。"
+  "versionCode": 76,
+  "versionName": "8.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.5/VideoCombo-8.5.apk",
+  "sha256": "8c26c4dba200c371c2f5e603679fcea87fbd86ee030c7d5fb8fea52b13781b2f",
+  "notes": "实时通知第一行只保留功率（如 6.3W），删除功率后面的分级与温度文字——温度已由左侧小图标展示，避免重复；第二行状态/电量、第三行预计保持不变，实时通知资格不受影响。"
 }

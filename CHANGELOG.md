@@ -4,6 +4,10 @@
 
 ---
 
+## v8.5 (versionCode 76)
+- 调整 实时通知第一行只保留功率（如「6.3W」）：删除功率后的充放电分级（普通/快充/涓流）与温度文字——温度已由左侧资源型小图标展示，第一行再写一遍属重复信息。
+- 保持 第二行「充电中 · 电量%」与第三行预计充满信息不变；通知仍为标准 BigTextStyle，无 RemoteViews，实时通知（Live Updates）资格不受影响。
+
 ## v8.4 (versionCode 75)
 - 修复 实时通知被降级为普通通知：v8.2 的双仪表盘使用 RemoteViews 自定义布局，而 Android Live Updates（Promoted Ongoing）硬性要求「不得设置任何 customContentView」，系统因此取消上岛资格。
 - 调整 移除离屏仪表盘绘制与通知布局，回到标准 BigTextStyle 通知；功率与温度并排放在第一行标题（大字数字 + 小单位），状态/电量放第二行，预计信息放第三行，全部为系统标准样式。
