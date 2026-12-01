@@ -1,7 +1,7 @@
 {
-  "versionCode": 66,
-  "versionName": "7.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.5/VideoCombo-7.5.apk",
-  "sha256": "3b7680956cb1a324cc5d2cea0331e7b65db44453f674b2cc1957f631553812af",
-  "notes": "实时动态页新增仪表盘滚动折叠动画：下滑时中间环形电量仪平滑缩小并移动到右上角，上滑回顶自动复位；收纳态保留迷你电量环。数据读取/预估/曲线导出/充电监控与通知逻辑不变。"
+  "versionCode": 67,
+  "versionName": "7.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v7.6/VideoCombo-7.6.apk",
+  "sha256": "08fff0ffbf8026fd57ac71162987dd971f133236bd630b8972e6e0ab4158cbc8",
+  "notes": "移除播放器续播位置记忆：每次进入播放页均从头播放，不再记住上次退出位置。播放器其余功能不变。"
 }

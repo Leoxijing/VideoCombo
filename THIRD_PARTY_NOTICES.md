@@ -165,6 +165,10 @@
   3. 检索版权头、许可证标识、外部链接与复制痕迹：新增页面为自有业务实现（MediaStore 查询 + 自绘网格卡片），授权引导与「清理原视频」页保持同一自研模式，无整段复制或改编自外部项目
 - 结论：未引入新的第三方代码、库、素材或参考机制，**无未署名项**；本条为逐版本核查留痕，自 v3.7 起随包生效
 
+### 2026-12-01 逐版本增量复核（v7.6）
+- 范围：PlayerActivity.kt（移除续播位置恢复逻辑）、Prefs.kt（清理 getResumePosition/saveResumePosition/clearResumePosition 死代码）。
+- 结论：纯删减改动，无新增 import / 依赖 / 版权头 / 外部链接，无未署名项。
+
 ### 2026-12-01 逐版本增量复核（v7.5）
 - 本版改动范围：`ChargeActivity.kt`——实时动态页仪表盘的滚动折叠动画（悬浮 FrameLayout + 中心点插值 + easeInOutCubic 缓动）。
 - 逐文件核查：未新增 import（`FrameLayout`/`Gravity` 均为已有引用，`Math.pow` 属 Kotlin/JDK 标准库），未新增第三方依赖、版权头或外部链接，均为自有代码。
