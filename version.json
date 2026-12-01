@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "8.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.3/VideoCombo-8.3.apk",
-  "sha256": "49ded809fc8bbfdc245dc9fb2f019d8e7f69b2ff8deed22e13a2188d116fd22a",
-  "notes": "删除实时动态页中间「能量流」卡（功率数字与功率条与顶部大圆环重复）；预计充满/耗尽压缩为一行并入顶部能量核心卡，充电方式、本次充电统计、温度/电压与功率曲线不变。"
+  "versionCode": 75,
+  "versionName": "8.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v8.4/VideoCombo-8.4.apk",
+  "sha256": "cf4be59d83ba9cdfd59f28bc5e5c27e8c629e72265dc44f2526ea115c528fb46",
+  "notes": "修复实时通知降级为普通通知：移除 v8.2 引入的 RemoteViews 自定义布局（Android Live Updates 硬性要求不得使用），回到标准 BigTextStyle 通知；功率与温度并排放在第一行标题，新增上岛资格自检日志。"
 }

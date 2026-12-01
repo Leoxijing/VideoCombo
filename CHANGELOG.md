@@ -4,6 +4,11 @@
 
 ---
 
+## v8.4 (versionCode 75)
+- 修复 实时通知被降级为普通通知：v8.2 的双仪表盘使用 RemoteViews 自定义布局，而 Android Live Updates（Promoted Ongoing）硬性要求「不得设置任何 customContentView」，系统因此取消上岛资格。
+- 调整 移除离屏仪表盘绘制与通知布局，回到标准 BigTextStyle 通知；功率与温度并排放在第一行标题（大字数字 + 小单位），状态/电量放第二行，预计信息放第三行，全部为系统标准样式。
+- 增强 通知资格自检结果写入日志（eligible / userEnabled / active，仅状态变化时打印），便于确认当前是否真正处于实时通知；POST_PROMOTED_NOTIFICATIONS 权限、IMPORTANCE_LOW 渠道、ongoing、contentTitle 与提升请求均保持不变。
+
 ## v8.3 (versionCode 74)
 - 删除 实时动态页中间「能量流 · 实时功率与预计」卡片：实时功率数字与功率条与顶部功率大圆环完全重复，整块移除，页面更聚焦。
 - 调整 预计充满 / 预计耗尽信息压缩为一行并入顶部「能量核心」卡（状态行下方），不再单独占一整张卡；充电方式、本次充电统计、温度/电压与功率曲线保持原样。
