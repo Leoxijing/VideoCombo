@@ -1,7 +1,7 @@
 {
-  "versionCode": 89,
-  "versionName": "9.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.8/VideoCombo-9.8.apk",
-  "sha256": "bc8a11ad8809d69ad428c908766db3c2a94d146cfb1d96d50c7ee7d5e9a819c3",
-  "notes": "小米相册式拖动预览：全片胶片条预解码缓存，拖动零延迟跟手，时间码精确到厘秒。"
+  "versionCode": 90,
+  "versionName": "9.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.9/VideoCombo-9.9.apk",
+  "sha256": "bb4b942dccd5a09c4567156df5bc19f66694ee1080f61a1cd6266c79f02cc073",
+  "notes": "打开视频即可立即拖动预览：胶片条预解码早启+粗到细两遍生成+拖动需求插队。"
 }
