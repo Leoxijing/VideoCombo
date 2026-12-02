@@ -525,3 +525,11 @@
   2. 核对 `app/build.gradle.kts` 依赖声明无新增（与 v9.8 一致，均已署名）
   3. 检索版权头、许可证标识、外部链接与复制痕迹：早启管线、两遍顺序、需求插队重锚均为自有实现，未复制或改编任何外部代码；机制思路仍为 v9.8 已留痕的小米相册参考（仅理念，无代码/组件）
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v9.9 起随包生效
+
+### 2026-12-02 逐版本增量复核（v1.0.0）
+- 范围：`PlayerActivity.kt`（HDR 预览亮度补偿：MediaExtractor 读取 KEY_COLOR_TRANSFER/KEY_PROFILE/KEY_COLOR_STANDARD 判定 HLG/PQ，生成线性光曝光 LUT，胶片条与实时取帧通道生产侧统一应用）。
+- 复核方法：
+  1. 逐文件检索新增 import 与依赖声明：新增 `android.media.MediaExtractor` / `android.media.MediaFormat` / `android.media.MediaCodecInfo`，均为 Android 系统 API，无任何第三方库
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（与 v9.9 一致，均已署名）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：HDR 检测、LUT 构建、像素级曝光补偿均为自有实现，未复制或改编任何外部代码；机制参考仍为 v9.8 已留痕的小米相册理念（无代码）
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.0.0 起随包生效

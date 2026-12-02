@@ -1,7 +1,7 @@
 {
-  "versionCode": 90,
-  "versionName": "9.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.9/VideoCombo-9.9.apk",
-  "sha256": "bb4b942dccd5a09c4567156df5bc19f66694ee1080f61a1cd6266c79f02cc073",
-  "notes": "打开视频即可立即拖动预览：胶片条预解码早启+粗到细两遍生成+拖动需求插队。"
+  "versionCode": 91,
+  "versionName": "1.0.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.0/VideoCombo-1.0.0.apk",
+  "sha256": "7ba7701c00fa069d63536a02a479e4e52e69efb5c8c9d708f14c0906602e2470",
+  "notes": "修复 HDR 视频拖动预览亮度跳变：HDR 检测+线性光曝光补偿，胶片条与实时通道统一生效。"
 }
