@@ -1,7 +1,7 @@
 {
-  "versionCode": 92,
-  "versionName": "1.0.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.1/VideoCombo-1.0.1.apk",
-  "sha256": "d4be6b0685b5e442ad0a2691d23eae714760c1ca4d36607c4be499ebec7d9ae6",
-  "notes": "背屏充电面板：插电自动把电量/功率/电压电流/温度投到小米背屏，拔电自动收起，被系统抢占自动抢回。"
+  "versionCode": 93,
+  "versionName": "1.0.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.2/VideoCombo-1.0.2.apk",
+  "sha256": "7aa1e123f9551056e653de070efe7a9b9adf802482a8270b90bac20e7563843d",
+  "notes": "背屏面板按设计稿重构：状态+电量、紫色功率+功率曲线、电流/电压/峰值/3秒均值/温度/已充时长/预计充满三列栅格。"
 }
