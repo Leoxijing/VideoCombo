@@ -4,6 +4,9 @@
 
 ---
 
+## v1.0.9 (versionCode 100)
+- 修复 锁屏后背屏仍会关闭：重投/抢回能力从面板 Activity 提升到进程级常驻看门狗（长效唤醒锁防 Doze 冻结），面板被锁屏销毁/进程冻结后仍能自恢复；新增 AlarmManager 周期兜底，进程被杀后 10 秒内拉起重投；强制重投经 Shizuku 压制系统背屏 Launcher（subscreencenter）并唤醒投放，仅在面板不可见时触发，正常显示时完全静默。
+
 ## v1.0.8 (versionCode 99)
 - 修复 锁屏后背屏充电面板失效：面板声明锁屏之上显示（setShowWhenLocked/setTurnScreenOn），锁屏时不再被 KEYGUARD 覆盖；持有部分唤醒锁防止 Doze 冻结进程导致每秒唤醒/抢回 tick 停摆；失焦抢回不再受充电状态门控，未充电锁屏后同样自动恢复。
 
