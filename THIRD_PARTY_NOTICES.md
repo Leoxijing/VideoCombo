@@ -585,3 +585,8 @@
 - 范围：新增 `RearScreenWatchdogReceiver.kt`（Alarm 兜底广播）；`RearScreen.kt`（进程级看门狗 HandlerThread + 长效 PARTIAL_WAKE_LOCK、forceShow 强制重投、AlarmManager 调度）；`RearScreenActivity.kt`（sVisible 可见性标志、生命周期维护）；`App.kt`（进程启动初始化看门狗）；`AndroidManifest.xml`（注册看门狗 Receiver）。
 - 复核方法：检索 import 与依赖声明无变化（仅 Android SDK 的 AlarmManager/PendingIntent/HandlerThread/PowerManager API）；检索版权头与外部链接无新增；force-stop 压制 subscreencenter 为自有 shell 保活逻辑，未引入第三方代码。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.0.9 起随包生效
+
+### 2026-12-03 逐版本增量复核（v1.1.0）
+- 范围：`ChargeDataStore.java`（放电观测会话字段、start/endDischargeSession、recentAvgWatts、estimateDrainMinutes 稳定估算）；`RearScreenActivity.kt`（「已充时长/记录时间」动态格、统一估算调用）；`ChargeActivity.kt`（主界面耗尽估算统一）。
+- 复核方法：检索 import 与依赖声明无新增（仅 Android SDK BatteryManager API）；检索版权头与外部链接无新增；估算算法为自有实现，未引入第三方代码/库/素材。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.1.0 起随包生效

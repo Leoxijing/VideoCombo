@@ -1,7 +1,7 @@
 {
-  "versionCode": 100,
-  "versionName": "1.0.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.9/VideoCombo-1.0.9.apk",
-  "sha256": "e455c8d457f5ccdf3deeffeed272bd5ab5f22f047c2f65a691ae6089f04f6c13",
-  "notes": "锁屏背屏常驻修复：进程级看门狗+唤醒锁防冻结+Alarm兜底+压制系统背屏Launcher强制重投。"
+  "versionCode": 101,
+  "versionName": "1.1.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.0/VideoCombo-1.1.0.apk",
+  "sha256": "7be93d824e1262425e2ef6206845d5e46dcf196f7f12e9859097cc7027b7d661",
+  "notes": "耗尽预估稳定化：记录时间累计平均+严格回归+10秒平均功率+指数平滑，消除秒跳；背屏未充电显示记录时间。"
 }
