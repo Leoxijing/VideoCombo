@@ -1,7 +1,7 @@
 {
-  "versionCode": 93,
-  "versionName": "1.0.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.2/VideoCombo-1.0.2.apk",
-  "sha256": "7aa1e123f9551056e653de070efe7a9b9adf802482a8270b90bac20e7563843d",
-  "notes": "背屏面板按设计稿重构：状态+电量、紫色功率+功率曲线、电流/电压/峰值/3秒均值/温度/已充时长/预计充满三列栅格。"
+  "versionCode": 94,
+  "versionName": "1.0.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.3/VideoCombo-1.0.3.apk",
+  "sha256": "a94bc8e340ce00c7b896fb752b914e8fe4989b59a86c5a753072cd02ad4f901d",
+  "notes": "背屏面板铺满显示区并放大字号；背屏模式下不再发实时通知，仅保留背屏显示。"
 }
