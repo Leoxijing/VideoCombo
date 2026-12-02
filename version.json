@@ -1,7 +1,7 @@
 {
-  "versionCode": 94,
-  "versionName": "1.0.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.3/VideoCombo-1.0.3.apk",
-  "sha256": "a94bc8e340ce00c7b896fb752b914e8fe4989b59a86c5a753072cd02ad4f901d",
-  "notes": "背屏面板铺满显示区并放大字号；背屏模式下不再发实时通知，仅保留背屏显示。"
+  "versionCode": 95,
+  "versionName": "1.0.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.4/VideoCombo-1.0.4.apk",
+  "sha256": "803afd1a5bf61acebd93ba45c4c6b78f24b32e48111d6b5e747f2ccc973ce929",
+  "notes": "背屏面板改版：摄像头区胶囊电量环、3×3 数据栅格填满、字号放大、移除功率曲线。"
 }
