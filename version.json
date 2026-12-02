@@ -1,7 +1,7 @@
 {
-  "versionCode": 87,
-  "versionName": "9.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.6/VideoCombo-9.6.apk",
-  "sha256": "a19b1c0d2d7fccedea4f8d15a5f32c20d2e84a87161a4cfaefdb4f8cdc74d541",
-  "notes": "拖动预览修复与兜底：预览层失败自动恢复、320ms 看门狗保证拖动必跟手、预览层透明化无黑屏。"
+  "versionCode": 88,
+  "versionName": "9.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.7/VideoCombo-9.7.apk",
+  "sha256": "536e4e0c26fa234fa1c97ee03d8991a61542b563688f8e9266156a44a0b91a07",
+  "notes": "拖动预览双通道改造：精确帧不再阻塞跟手帧，取帧器失效自动重建，回退路径去节流，新增诊断日志。"
 }
