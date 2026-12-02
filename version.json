@@ -1,7 +1,7 @@
 {
-  "versionCode": 95,
-  "versionName": "1.0.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.4/VideoCombo-1.0.4.apk",
-  "sha256": "803afd1a5bf61acebd93ba45c4c6b78f24b32e48111d6b5e747f2ccc973ce929",
-  "notes": "背屏面板改版：摄像头区胶囊电量环、3×3 数据栅格填满、字号放大、移除功率曲线。"
+  "versionCode": 96,
+  "versionName": "1.0.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.5/VideoCombo-1.0.5.apk",
+  "sha256": "e2fee6c9970731ae85af9894742565a08224826c2832dc795c023afe9445280c",
+  "notes": "背屏常驻：充电与否都常亮显示，取消常驻通知，面板自身保活，拔电不再收起。"
 }
