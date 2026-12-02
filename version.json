@@ -1,7 +1,7 @@
 {
-  "versionCode": 91,
-  "versionName": "1.0.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.0/VideoCombo-1.0.0.apk",
-  "sha256": "7ba7701c00fa069d63536a02a479e4e52e69efb5c8c9d708f14c0906602e2470",
-  "notes": "修复 HDR 视频拖动预览亮度跳变：HDR 检测+线性光曝光补偿，胶片条与实时通道统一生效。"
+  "versionCode": 92,
+  "versionName": "1.0.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.1/VideoCombo-1.0.1.apk",
+  "sha256": "d4be6b0685b5e442ad0a2691d23eae714760c1ca4d36607c4be499ebec7d9ae6",
+  "notes": "背屏充电面板：插电自动把电量/功率/电压电流/温度投到小米背屏，拔电自动收起，被系统抢占自动抢回。"
 }

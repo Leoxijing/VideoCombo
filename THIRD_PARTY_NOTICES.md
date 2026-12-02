@@ -533,3 +533,12 @@
   2. 核对 `app/build.gradle.kts` 依赖声明无新增（与 v9.9 一致，均已署名）
   3. 检索版权头、许可证标识、外部链接与复制痕迹：HDR 检测、LUT 构建、像素级曝光补偿均为自有实现，未复制或改编任何外部代码；机制参考仍为 v9.8 已留痕的小米相册理念（无代码）
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.0.0 起随包生效
+
+### 2026-12-02 逐版本增量复核（v1.0.1）
+- 范围：新增 `RearScreenActivity.kt`（背屏充电面板 UI 与数据刷新）、`RearScreen.kt`（背屏显示器发现 + Shizuku 投放/抢回门面）；`VideoAccessService.kt` 新增 `exec()` 事务（shell 身份执行 am/input 命令）；`ChargingService.java` 插电/拔电投放钩子；`ChargeActivity.kt` 背屏开关；`Prefs.kt` 背屏偏好；`AndroidManifest.xml` 背屏准入 meta-data 与 Activity 声明。
+- 复核方法：
+  1. 逐文件检索新增 import 与依赖声明：仅新增 android.hardware.display / android.content / android.os 等系统 API 与 `rikka.shizuku`（既有已署名依赖）的既有调用面扩展，无任何新增第三方库
+  2. 核对 `app/build.gradle.kts` 依赖声明无新增（与 v1.0.0 一致，均已署名）
+  3. 检索版权头、许可证标识、外部链接与复制痕迹：面板绘制、显示器发现、投放与抢回策略均为自有实现；未复制任何外部代码
+  4. 机制说明：小米背屏准入 `miui.rear.policy` 与 `am start --display` 投放、`pm/input` 系统命令用法属 Android/小米系统公开机制的应用（经本机实机验证），参考社区公开结论（MRSS 背屏投屏原理），未使用其代码或二进制
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.0.1 起随包生效
