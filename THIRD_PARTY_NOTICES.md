@@ -595,3 +595,8 @@
 - 范围：`RearScreenActivity.kt`、`ChargeActivity.kt`（补回 sampleVoltage 电压采样与满电时 Prefs.setFullVoltageMv 持久化，取更高值更新）。
 - 复核方法：检索 import 与依赖声明无新增（仅复用已有 ChargeDataStore.sampleVoltage / Prefs.setFullVoltageMv 自有实现）；检索版权头与外部链接无新增。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.1.1 起随包生效
+
+### 2026-12-03 逐版本增量复核（v1.1.2）
+- 范围：`RearScreenActivity.kt` / `ChargeActivity.kt`（满电判定加 plugged 前提）；`RearScreen.kt`（动态注册 SCREEN_OFF/USER_PRESENT 接收器、forceShowInternal 支持绕过节流、锁屏场景双重 force-stop + 投放）。
+- 复核方法：检索 import 与依赖声明——新增 android.content.BroadcastReceiver / IntentFilter，均为 Android SDK；SCREEN_OFF 动态注册为系统标准机制；force-stop subscreencenter 为自有 shell 保活逻辑。版权头与外部链接无新增。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.1.2 起随包生效

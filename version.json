@@ -1,7 +1,7 @@
 {
-  "versionCode": 102,
-  "versionName": "1.1.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.1/VideoCombo-1.1.1.apk",
-  "sha256": "800e824726522f68742521d79ff6aeef4efc157674b57c21dee2709e1ac8a833",
-  "notes": "修复满电电压不记录：补回电压采样与满电持久化（取更高值防静置掉压覆盖）。"
+  "versionCode": 103,
+  "versionName": "1.1.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.2/VideoCombo-1.1.2.apk",
+  "sha256": "dedeebed2bec8b2aa759fb724cd6efede88e511c1ed433b60a83a780cd9f06bb",
+  "notes": "修复拔电仍显示已充满（充电判定改为以插电为准）；修复主动锁屏背屏被关（监听锁屏广播第一时间压制 subscreencenter 并重投）。"
 }
