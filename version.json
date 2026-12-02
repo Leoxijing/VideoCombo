@@ -1,7 +1,7 @@
 {
-  "versionCode": 86,
-  "versionName": "9.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.5/VideoCombo-9.5.apk",
-  "sha256": "fd31695ef5742e995f7357a837e6580c1a741d6e9341481e85d98d162a241b7d",
-  "notes": "拖动进度条彻底顺滑：拖动期间改由独立预览取帧管线实时出帧、过期请求丢弃，松手只做一次精准定位且预览保留到定位完成，全程无黑屏闪烁。"
+  "versionCode": 87,
+  "versionName": "9.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.6/VideoCombo-9.6.apk",
+  "sha256": "a19b1c0d2d7fccedea4f8d15a5f32c20d2e84a87161a4cfaefdb4f8cdc74d541",
+  "notes": "拖动预览修复与兜底：预览层失败自动恢复、320ms 看门狗保证拖动必跟手、预览层透明化无黑屏。"
 }
