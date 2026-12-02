@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "9.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.4/VideoCombo-9.4.apk",
-  "sha256": "abe00b7cde8f77dfa4ce3cdaad497374e83ce69f18df13fd99a2f9585e02f46e",
-  "notes": "新增：未充电时可在实时动态页一键将实时动态添加到实时通知，再次点击移除；充电时自动显示规则不变。"
+  "versionCode": 86,
+  "versionName": "9.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v9.5/VideoCombo-9.5.apk",
+  "sha256": "fd31695ef5742e995f7357a837e6580c1a741d6e9341481e85d98d162a241b7d",
+  "notes": "拖动进度条彻底顺滑：拖动期间改由独立预览取帧管线实时出帧、过期请求丢弃，松手只做一次精准定位且预览保留到定位完成，全程无黑屏闪烁。"
 }
