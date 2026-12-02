@@ -1,7 +1,7 @@
 {
-  "versionCode": 97,
-  "versionName": "1.0.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.6/VideoCombo-1.0.6.apk",
-  "sha256": "79c6e2b42f6696e07c5fbf09ca1d29f921e4ea5f48a26d762a6c9476e49ef714",
-  "notes": "主页移除两个多余开关；背屏未充电显示放电功率，「预计充满」自动切换为「预计耗尽」。"
+  "versionCode": 98,
+  "versionName": "1.0.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.0.7/VideoCombo-1.0.7.apk",
+  "sha256": "3ab1ecb44bfab72c79497a99c60680a425c526606f3dd5b865309e6233d004b9",
+  "notes": "修复未充电时中间一行数据不刷新（功率采样充放电都执行）；耗尽时间改紧凑格式并加宽该列。"
 }
