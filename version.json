@@ -1,7 +1,7 @@
 {
-  "versionCode": 103,
-  "versionName": "1.1.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.2/VideoCombo-1.1.2.apk",
-  "sha256": "dedeebed2bec8b2aa759fb724cd6efede88e511c1ed433b60a83a780cd9f06bb",
-  "notes": "修复拔电仍显示已充满（充电判定改为以插电为准）；修复主动锁屏背屏被关（监听锁屏广播第一时间压制 subscreencenter 并重投）。"
+  "versionCode": 104,
+  "versionName": "1.1.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.3/VideoCombo-1.1.3.apk",
+  "sha256": "d1556a100c20e43cf274e78a7e566c11470157b412591b91d12b96e272526d32",
+  "notes": "主动锁屏背屏自恢复修复：setExactAndAllowWhileIdle精确Alarm唤醒链+Receiver重注册+Shizuku加Doze白名单+失效binder重置重连。"
 }

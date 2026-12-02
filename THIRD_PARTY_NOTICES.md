@@ -600,3 +600,8 @@
 - 范围：`RearScreenActivity.kt` / `ChargeActivity.kt`（满电判定加 plugged 前提）；`RearScreen.kt`（动态注册 SCREEN_OFF/USER_PRESENT 接收器、forceShowInternal 支持绕过节流、锁屏场景双重 force-stop + 投放）。
 - 复核方法：检索 import 与依赖声明——新增 android.content.BroadcastReceiver / IntentFilter，均为 Android SDK；SCREEN_OFF 动态注册为系统标准机制；force-stop subscreencenter 为自有 shell 保活逻辑。版权头与外部链接无新增。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.1.2 起随包生效
+
+### 2026-12-03 逐版本增量复核（v1.1.3）
+- 范围：`RearScreen.kt`（setExactAndAllowWhileIdle 精确 Alarm、Shizuku shell 加 Doze 白名单 cmd/dumpsys deviceidle whitelist）；`RearScreenWatchdogReceiver.kt`（每次触发重新注册 Alarm 形成唤醒链、仅在需重投时重置 Shizuku binder）；`ShizukuVideos.kt`（新增 resetService 强制重连）。
+- 复核方法：检索 import 与依赖声明无新增第三方（仅 Android SDK AlarmManager）；deviceidle whitelist 为 Shizuku shell 执行的系统命令，非第三方库；版权头与外部链接无新增。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.1.3 起随包生效

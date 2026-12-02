@@ -4,6 +4,9 @@
 
 ---
 
+## v1.1.3 (versionCode 104)
+- 修复 主动锁屏后背屏被关且必须重开 APP 才恢复：定位到进程被 HyperOS 锁屏清理杀死后落入 Doze，原 setRepeating 兜底 Alarm 被冻结不触发、缓存的 Shizuku binder 已断开——导致静态 Receiver 拉不起进程、重投静默失败。改用 setExactAndAllowWhileIdle（Doze 下精确唤醒）并由 Receiver 每次触发后重新注册形成可靠唤醒链；进程启动即经 Shizuku shell 将自身加入 Doze 白名单；Alarm 拉起进程后重置失效的 Shizuku binder 强制重连再重投。
+
 ## v1.1.2 (versionCode 103)
 - 修复 拔电后仍显示「已充满」：满电/充电判定改为必须实际插着充电器（plugged != 0），不再只看电量 100% 或系统残留的 FULL 状态；主界面与背屏同步生效，拔电后立即切「未充电 / 预计耗尽」。
 - 修复 主动按电源键锁屏后背屏被关：新增动态锁屏广播监听（SCREEN_OFF / USER_PRESENT），锁屏第一时间连续压制系统背屏 Launcher（subscreencenter）并强制重投面板，绕过常规 6 秒节流；被动超时息屏不触发 subscreencenter 抢占，维持原行为。
