@@ -615,3 +615,8 @@
 - 范围：新增 `RearGuardService.kt`（背屏保活前台服务，最低优先级静默通知）；`RearScreen.kt`/`RearScreenActivity.kt`/`RearScreenWatchdogReceiver.kt`/`App.kt`/`AndroidManifest.xml` 调整为拉起该服务并改用前台服务豁免下的 startActivity 抢回面板。
 - 复核方法：检索新增 import 仅为 Android SDK 标准类（android.app.Notification*/Service、android.content.*、android.os.*），无第三方依赖声明、版权头或外部链接；静默通知使用项目自有透明图标 `ic_stat_transparent.xml`（既有资源），未引入第三方素材。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.1.5 起随包生效
+
+### 2026-12-03 逐版本增量复核（v1.1.6）
+- 范围：仅修改 `RearScreenActivity.kt`（onWindowFocusChanged/ensureVisible 以窗口可见性替代焦点判定，新增 panelWindowShown 私有方法，引用 android.view.View 常量）。
+- 复核方法：检索新增引用均为 Android SDK 标准类，无新增依赖声明、版权头或外部链接。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

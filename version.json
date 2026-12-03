@@ -1,7 +1,7 @@
 {
-  "versionCode": 106,
-  "versionName": "1.1.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.5/VideoCombo-1.1.5.apk",
-  "sha256": "589429dc3fef50141b6570c3a38c16d6971c913291e0069d97dc194a56477cdc",
-  "notes": "修复锁屏后背屏丢失需重开APP：新增背屏保活前台服务（静默通知）保持进程前台优先级，解锁后面板自动恢复投放；真机定位根因为Shizuku被系统禁用导致shell压制通道失效。"
+  "versionCode": 107,
+  "versionName": "1.1.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.6/VideoCombo-1.1.6.apk",
+  "sha256": "ff910e750dd51ad0cb2d8165fe941f9bb0082530e961921107a9162eb60c1fdf",
+  "notes": "修复背屏显示期间主屏输入法被打断：改以窗口可见性判定面板在屏，焦点短暂丢失不再触发抢回，打字全程背屏零干扰。"
 }
