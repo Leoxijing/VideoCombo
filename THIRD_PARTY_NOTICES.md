@@ -610,3 +610,8 @@
 - 范围：`ChargeActivity.kt`（整页写死背屏深色板：黑底/紫功率/绿电量/灰标签白数值，新增 darkTopBar 深色顶栏，状态胶囊/卡片/对话框深色化）；`PowerCurveView.java`（night 字段去 final，新增 setForceNight 强制夜间渲染）。
 - 复核方法：检索 import 与依赖声明无新增（仅 Android SDK View/Graphics API 与既有自有控件）；颜色均为自有色板常量，未引入第三方代码/库/素材；版权头与外部链接无新增。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.1.4 起随包生效
+
+### 2026-12-03 逐版本增量复核（v1.1.5）
+- 范围：新增 `RearGuardService.kt`（背屏保活前台服务，最低优先级静默通知）；`RearScreen.kt`/`RearScreenActivity.kt`/`RearScreenWatchdogReceiver.kt`/`App.kt`/`AndroidManifest.xml` 调整为拉起该服务并改用前台服务豁免下的 startActivity 抢回面板。
+- 复核方法：检索新增 import 仅为 Android SDK 标准类（android.app.Notification*/Service、android.content.*、android.os.*），无第三方依赖声明、版权头或外部链接；静默通知使用项目自有透明图标 `ic_stat_transparent.xml`（既有资源），未引入第三方素材。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.1.5 起随包生效
