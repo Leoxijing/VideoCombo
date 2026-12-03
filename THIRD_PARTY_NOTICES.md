@@ -605,3 +605,8 @@
 - 范围：`RearScreen.kt`（setExactAndAllowWhileIdle 精确 Alarm、Shizuku shell 加 Doze 白名单 cmd/dumpsys deviceidle whitelist）；`RearScreenWatchdogReceiver.kt`（每次触发重新注册 Alarm 形成唤醒链、仅在需重投时重置 Shizuku binder）；`ShizukuVideos.kt`（新增 resetService 强制重连）。
 - 复核方法：检索 import 与依赖声明无新增第三方（仅 Android SDK AlarmManager）；deviceidle whitelist 为 Shizuku shell 执行的系统命令，非第三方库；版权头与外部链接无新增。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.1.3 起随包生效
+
+### 2026-12-03 逐版本增量复核（v1.1.4）
+- 范围：`ChargeActivity.kt`（整页写死背屏深色板：黑底/紫功率/绿电量/灰标签白数值，新增 darkTopBar 深色顶栏，状态胶囊/卡片/对话框深色化）；`PowerCurveView.java`（night 字段去 final，新增 setForceNight 强制夜间渲染）。
+- 复核方法：检索 import 与依赖声明无新增（仅 Android SDK View/Graphics API 与既有自有控件）；颜色均为自有色板常量，未引入第三方代码/库/素材；版权头与外部链接无新增。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕，自 v1.1.4 起随包生效

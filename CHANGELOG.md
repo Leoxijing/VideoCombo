@@ -4,6 +4,9 @@
 
 ---
 
+## v1.1.4 (versionCode 105)
+- 界面 实时动态页重构为背屏同款风格：整页固定深色底（与背屏一致的黑底），顶部绿点状态 + 绿色电量、紫色大号功率、灰标签白数值、紫描边深色卡片；温度/功率仪表与功率曲线同步走夜间配色（曲线控件新增强制夜间渲染能力），状态胶囊、顶栏、导出对话框一并深色化，与背屏面板视觉统一。
+
 ## v1.1.3 (versionCode 104)
 - 修复 主动锁屏后背屏被关且必须重开 APP 才恢复：定位到进程被 HyperOS 锁屏清理杀死后落入 Doze，原 setRepeating 兜底 Alarm 被冻结不触发、缓存的 Shizuku binder 已断开——导致静态 Receiver 拉不起进程、重投静默失败。改用 setExactAndAllowWhileIdle（Doze 下精确唤醒）并由 Receiver 每次触发后重新注册形成可靠唤醒链；进程启动即经 Shizuku shell 将自身加入 Doze 白名单；Alarm 拉起进程后重置失效的 Shizuku binder 强制重连再重投。
 
