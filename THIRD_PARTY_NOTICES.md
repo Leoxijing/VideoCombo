@@ -625,3 +625,8 @@
 - 范围：P1 色彩收口（纯设计 token 改动）——`Ui.kt` 默认主题色板与新增 info/videoAccent 状态色 token、`Theme.kt` 预设文案、`MainActivity.kt` 主题色板默认预览圆点、`ChargeActivity.kt`/`RearScreenActivity.kt` 功率高亮与晕染描边、`bg_gradient.xml`（day/night）与 `glass_btn_primary.xml`（day/night）资源色值。
 - 复核方法：检索全部改动仅涉及 Android SDK 标准类与项目自有资源（GradientDrawable/ColorStateList 等），无新增 import 依赖库、无版权头、无外部链接、无字体/图标素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-04 逐版本增量复核（v1.1.8）
+- 范围：P2 层级压缩——`MainActivity.kt` 首页两张入口卡改名（片段库/能量中枢）与设置菜单移除充电历史条目；`ChargeActivity.kt` 页面升级为能量中枢（顶栏文案）并新增背屏投放开关行与充电历史入口行，调用 RearScreen.forceShow/hide/ensureWatchdog、RearGuardService.ensureStarted、Prefs.setRearScreenEnabled（均为项目内既有 API）。
+- 复核方法：检索全部改动仅涉及 Android SDK 标准类与项目内自有类/资源，无新增 import 依赖库、无版权头、无外部链接、无第三方素材。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

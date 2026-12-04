@@ -1,7 +1,7 @@
 {
-  "versionCode": 108,
-  "versionName": "1.1.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.7/VideoCombo-1.1.7.apk",
-  "sha256": "c8e316ef9c8ee34e7d921ed40db8b0c45cdc0a252b17ba0a525c4a66acb34f8f",
-  "notes": "默认主题升级为「能量切割」深空蓝+琥珀配色，主界面与背屏、能量页视觉语言统一；原紫色降级为视频域强调色，自定义主题不受影响。"
+  "versionCode": 109,
+  "versionName": "1.1.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.8/VideoCombo-1.1.8.apk",
+  "sha256": "75cc28eba1b520eec809c1e8e43a32fdc26c2c56ceb31c6095d56a541a2d87b2",
+  "notes": "P2 层级压缩：首页入口卡对齐设计命名（片段库/能量中枢），充电历史归入能量中枢并新增背屏投放开关。"
 }
