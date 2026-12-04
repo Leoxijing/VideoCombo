@@ -635,3 +635,8 @@
 - 范围：P3 图标与动效——\`Ui.kt\` 新增 tabularNums 助手与 staggerIn 时长 300→200；\`RearScreenActivity.kt\`/\`ChargeActivity.kt\` 动态数值 TextView 启用 tnum；\`MainActivity.kt\` 四处面板切换动效 220~260→200；\`PlayerActivity.kt\` 暂停指示淡出 450→200；另修正双份 CHANGELOG 中 v1.1.4/v1.1.7/v1.1.8 条目标签为规范集（优化/新增/调整）。
 - 复核方法：检索全部改动仅涉及 Android SDK 标准 API（TextView.fontFeatureSettings、View.animate）与项目内自有代码，无新增依赖库、无版权头、无外部链接、无第三方素材；自适应图标 monochrome 已于 v9.3 存在，本版无图标资源改动。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-04 逐版本增量复核（v1.2.0）
+- 范围：\`UpdateManager.kt\` notes 字段注释与换行归一化（replace \r\n→\n）；双份 CHANGELOG 修正近期条目标签；version.json notes 改为规范标签条目。纯 Kotlin 标准字符串处理，无新资源与依赖。
+- 复核方法：检索改动仅涉及 Kotlin 标准库与项目内既有类，无新增 import 依赖库、无版权头、无外部链接、无第三方素材。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

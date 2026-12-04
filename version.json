@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "1.1.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.9/VideoCombo-1.1.9.apk",
-  "sha256": "6e9e17366a7db40cb2ab53789414e9777f94f10ce622345a6f65052bec86c44b",
-  "notes": "P3 图标与动效收尾：动态数字统一等宽字形不再抖动，动效时长统一 ≤200ms；并修正近期版本更新日志的条目标签为规范集。"
+  "versionCode": 111,
+  "versionName": "1.2.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.0/VideoCombo-1.2.0.apk",
+  "sha256": "a37ecf6bed15de2cc3fccca38ff113f34ec2cfe957e1fb4ea0c9464ef5828614",
+  "notes": "优化 「发现新版本」弹窗的更新说明与更新日记对齐：说明内容改为与日志一致的「标签 内容。」条目（优化/新增/调整等），经富文本渲染后标签主题色加粗、逐条分行，不再是整段文字。\n调整 version.json 的 notes 字段自本版起固定使用规范标签条目并做换行归一化，检查更新弹窗与更新日记样式永久一致。"
 }
