@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "1.2.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.0/VideoCombo-1.2.0.apk",
-  "sha256": "a37ecf6bed15de2cc3fccca38ff113f34ec2cfe957e1fb4ea0c9464ef5828614",
-  "notes": "优化 「发现新版本」弹窗的更新说明与更新日记对齐：说明内容改为与日志一致的「标签 内容。」条目（优化/新增/调整等），经富文本渲染后标签主题色加粗、逐条分行，不再是整段文字。\n调整 version.json 的 notes 字段自本版起固定使用规范标签条目并做换行归一化，检查更新弹窗与更新日记样式永久一致。"
+  "versionCode": 112,
+  "versionName": "1.2.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.1/VideoCombo-1.2.1.apk",
+  "sha256": "1c79e3ebb493150f806745da04ae6d04d2b4960d78e69b77e70e485f534f7e1e",
+  "notes": "新增 充电历史趋势图：充电历史页顶部新增「充入电量趋势」自绘柱状图，展示最近 12 次每次充入的电量百分比，左旧右新、峰值标注，快速看出充电习惯变化。\n优化 趋势图跟随能量切割主题：默认琥珀能量色柱体、等宽数字刻度与日期标签，深浅色主题自适应；纯 Canvas 自绘，不引入图表依赖。"
 }
