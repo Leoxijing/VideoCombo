@@ -640,3 +640,8 @@
 - 范围：\`UpdateManager.kt\` notes 字段注释与换行归一化（replace \r\n→\n）；双份 CHANGELOG 修正近期条目标签；version.json notes 改为规范标签条目。纯 Kotlin 标准字符串处理，无新资源与依赖。
 - 复核方法：检索改动仅涉及 Kotlin 标准库与项目内既有类，无新增 import 依赖库、无版权头、无外部链接、无第三方素材。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-04 逐版本增量复核（v1.2.1）
+- 范围：新增 ChargeTrendView.kt（纯 Canvas 自绘趋势图，调用 Android SDK Canvas/Paint/LinearGradient 与项目内 Ui/ChargeHistory token）、ChargeHistoryActivity.kt 插入趋势卡。
+- 复核方法：检索新增 import 均为 Android SDK 标准类与项目内自有类，无第三方图表库、字体或素材引入、无版权头与外部链接。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
