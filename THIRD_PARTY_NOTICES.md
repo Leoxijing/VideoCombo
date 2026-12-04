@@ -620,3 +620,8 @@
 - 范围：仅修改 `RearScreenActivity.kt`（onWindowFocusChanged/ensureVisible 以窗口可见性替代焦点判定，新增 panelWindowShown 私有方法，引用 android.view.View 常量）。
 - 复核方法：检索新增引用均为 Android SDK 标准类，无新增依赖声明、版权头或外部链接。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-04 逐版本增量复核（v1.1.7）
+- 范围：P1 色彩收口（纯设计 token 改动）——`Ui.kt` 默认主题色板与新增 info/videoAccent 状态色 token、`Theme.kt` 预设文案、`MainActivity.kt` 主题色板默认预览圆点、`ChargeActivity.kt`/`RearScreenActivity.kt` 功率高亮与晕染描边、`bg_gradient.xml`（day/night）与 `glass_btn_primary.xml`（day/night）资源色值。
+- 复核方法：检索全部改动仅涉及 Android SDK 标准类与项目自有资源（GradientDrawable/ColorStateList 等），无新增 import 依赖库、无版权头、无外部链接、无字体/图标素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

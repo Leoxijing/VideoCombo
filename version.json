@@ -1,7 +1,7 @@
 {
-  "versionCode": 107,
-  "versionName": "1.1.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.6/VideoCombo-1.1.6.apk",
-  "sha256": "ff910e750dd51ad0cb2d8165fe941f9bb0082530e961921107a9162eb60c1fdf",
-  "notes": "修复背屏显示期间主屏输入法被打断：改以窗口可见性判定面板在屏，焦点短暂丢失不再触发抢回，打字全程背屏零干扰。"
+  "versionCode": 108,
+  "versionName": "1.1.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.7/VideoCombo-1.1.7.apk",
+  "sha256": "c8e316ef9c8ee34e7d921ed40db8b0c45cdc0a252b17ba0a525c4a66acb34f8f",
+  "notes": "默认主题升级为「能量切割」深空蓝+琥珀配色，主界面与背屏、能量页视觉语言统一；原紫色降级为视频域强调色，自定义主题不受影响。"
 }
