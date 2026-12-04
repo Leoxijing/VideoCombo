@@ -1,7 +1,7 @@
 {
-  "versionCode": 112,
-  "versionName": "1.2.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.1/VideoCombo-1.2.1.apk",
-  "sha256": "1c79e3ebb493150f806745da04ae6d04d2b4960d78e69b77e70e485f534f7e1e",
-  "notes": "新增 充电历史趋势图：充电历史页顶部新增「充入电量趋势」自绘柱状图，展示最近 12 次每次充入的电量百分比，左旧右新、峰值标注，快速看出充电习惯变化。\n优化 趋势图跟随能量切割主题：默认琥珀能量色柱体、等宽数字刻度与日期标签，深浅色主题自适应；纯 Canvas 自绘，不引入图表依赖。"
+  "versionCode": 113,
+  "versionName": "1.2.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.2/VideoCombo-1.2.2.apk",
+  "sha256": "1e9c1272bcdef9a8262174192e3ec1c8f8b7645a79cd30c26594e13eee7bb112",
+  "notes": "新增 完整性校验「重新校验」按钮：进入校验页后可随时重跑 SHA-256 比对，无需退出重进；连点时以最新一次结果为准。\n优化 完整性校验汇总与排序：页首改「完好/损坏/缺失」三段状态色计数卡，问题片段优先排列，数字等宽不跳动。"
 }

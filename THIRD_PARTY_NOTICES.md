@@ -645,3 +645,8 @@
 - 范围：新增 ChargeTrendView.kt（纯 Canvas 自绘趋势图，调用 Android SDK Canvas/Paint/LinearGradient 与项目内 Ui/ChargeHistory token）、ChargeHistoryActivity.kt 插入趋势卡。
 - 复核方法：检索新增 import 均为 Android SDK 标准类与项目内自有类，无第三方图表库、字体或素材引入、无版权头与外部链接。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-04 逐版本增量复核（v1.2.2）
+- 范围：IntegrityActivity.kt（顶栏新增「重新校验」胶囊按钮 + generation 防旧结果覆盖 + 三段状态汇总卡 + 异常优先排序 + tabular-nums）、MainActivity.kt 完整性校验条目副标题文案。全部调用项目内既有 API（Ui.topBar/withAlpha/pressable/tabularNums、AppLog.click）与 Android SDK 标准类。
+- 复核方法：检索改动无新增 import 依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
