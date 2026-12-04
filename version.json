@@ -1,7 +1,7 @@
 {
-  "versionCode": 113,
-  "versionName": "1.2.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.2/VideoCombo-1.2.2.apk",
-  "sha256": "1e9c1272bcdef9a8262174192e3ec1c8f8b7645a79cd30c26594e13eee7bb112",
-  "notes": "新增 完整性校验「重新校验」按钮：进入校验页后可随时重跑 SHA-256 比对，无需退出重进；连点时以最新一次结果为准。\n优化 完整性校验汇总与排序：页首改「完好/损坏/缺失」三段状态色计数卡，问题片段优先排列，数字等宽不跳动。"
+  "versionCode": 114,
+  "versionName": "1.2.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.3/VideoCombo-1.2.3.apk",
+  "sha256": "ce5e323504bc7560edb193362c09c9b3d979cd75936069c7da899777be40c2c2",
+  "notes": "新增 镜像域名健康巡检：手动检查更新时的结果弹窗新增「镜像源健康」逐源明细，展示三个更新源各自的可用状态、响应延迟与版本号，可用源按延迟排序在前、失败源在后。\n优化 检查更新入口副标题标注「镜像源巡检」，一次检查同时完成版本获取与源健康诊断，失效镜像一目了然。"
 }
