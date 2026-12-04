@@ -1,7 +1,7 @@
 {
-  "versionCode": 109,
-  "versionName": "1.1.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.8/VideoCombo-1.1.8.apk",
-  "sha256": "75cc28eba1b520eec809c1e8e43a32fdc26c2c56ceb31c6095d56a541a2d87b2",
-  "notes": "P2 层级压缩：首页入口卡对齐设计命名（片段库/能量中枢），充电历史归入能量中枢并新增背屏投放开关。"
+  "versionCode": 110,
+  "versionName": "1.1.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.1.9/VideoCombo-1.1.9.apk",
+  "sha256": "6e9e17366a7db40cb2ab53789414e9777f94f10ce622345a6f65052bec86c44b",
+  "notes": "P3 图标与动效收尾：动态数字统一等宽字形不再抖动，动效时长统一 ≤200ms；并修正近期版本更新日志的条目标签为规范集。"
 }

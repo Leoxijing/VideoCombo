@@ -630,3 +630,8 @@
 - 范围：P2 层级压缩——`MainActivity.kt` 首页两张入口卡改名（片段库/能量中枢）与设置菜单移除充电历史条目；`ChargeActivity.kt` 页面升级为能量中枢（顶栏文案）并新增背屏投放开关行与充电历史入口行，调用 RearScreen.forceShow/hide/ensureWatchdog、RearGuardService.ensureStarted、Prefs.setRearScreenEnabled（均为项目内既有 API）。
 - 复核方法：检索全部改动仅涉及 Android SDK 标准类与项目内自有类/资源，无新增 import 依赖库、无版权头、无外部链接、无第三方素材。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-04 逐版本增量复核（v1.1.9）
+- 范围：P3 图标与动效——\`Ui.kt\` 新增 tabularNums 助手与 staggerIn 时长 300→200；\`RearScreenActivity.kt\`/\`ChargeActivity.kt\` 动态数值 TextView 启用 tnum；\`MainActivity.kt\` 四处面板切换动效 220~260→200；\`PlayerActivity.kt\` 暂停指示淡出 450→200；另修正双份 CHANGELOG 中 v1.1.4/v1.1.7/v1.1.8 条目标签为规范集（优化/新增/调整）。
+- 复核方法：检索全部改动仅涉及 Android SDK 标准 API（TextView.fontFeatureSettings、View.animate）与项目内自有代码，无新增依赖库、无版权头、无外部链接、无第三方素材；自适应图标 monochrome 已于 v9.3 存在，本版无图标资源改动。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
