@@ -665,3 +665,8 @@
 - 范围：MainActivity.kt 进度卡新增更新日志区（updateNotesBox/updateNotesText，RichText 渲染 + ScrollView 限高），downloadUpdate 增加 notes 参数并在开始/完成/失败各阶段控制显隐，两处下载触发点与重试传递 notes。全部 SDK 标准类与项目内自有代码，无新增依赖。
 - 复核方法：检索改动无新增 import 依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.2.6）
+- 范围：ChargeActivity.kt「电池状态」卡片替换为背屏同款面板——新增 PanelRingView（自绘 Canvas 电量环）、panelCellLabeled/avgWattsPanel 助手、3×3 数据栅格与状态/电量/功率控件，render() 复用既有采样与 ETA 填充；移除旧 BatteryGaugeView 温度仪表与满电电压位（满电电压采样副作用保留）。画面与数据逻辑均复刻自项目内自有背屏代码、未引用任何第三方组件。
+- 复核方法：检索改动仅涉及 Android SDK 标准类与项目内自有类（ChargeDataStore/Prefs/Ui），无新增 import 依赖库、无版权头、无外部链接、无第三方素材。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

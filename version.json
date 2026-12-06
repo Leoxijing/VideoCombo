@@ -1,7 +1,7 @@
 {
-  "versionCode": 116,
-  "versionName": "1.2.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.5/VideoCombo-1.2.5.apk",
-  "sha256": "9d2d042937de063dcb801bb688c89c5977bab1001ecbc83b213cbac94669b850",
-  "notes": "新增 下载更新时显示新版本更新日志：进度卡下方新增可滚动的「新版本更新日志」区，下载过程中即可看到该版本改了什么，标签与更新日记一致主题色高亮。\n优化 更新日志区限高并支持滚动，下载完成或失败后自动收起；下载失败重试仍保留日志展示。"
+  "versionCode": 117,
+  "versionName": "1.2.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.6/VideoCombo-1.2.6.apk",
+  "sha256": "4cd7992f245ad62297d4c7a0935753527ce0848a1b866a1373bc70502c85fda9",
+  "notes": "优化 能量中枢「电池状态」板块替换为背屏同款充电面板：深空蓝底 + 绿色电量环 + 充电状态与电量百分比 + 大号琥珀功率 + 3×3 数据栅格（电流/电压/充电方式、峰值/3秒均值/会话均值、温度/时长/预计），两处画面一致。\n说明 面板数据复用能量中枢既有实时采样，预计充满/耗尽与顶部能量核心口径一致；满电电压仍在后台记录不受影响。"
 }
