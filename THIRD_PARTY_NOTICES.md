@@ -720,3 +720,8 @@
 - 范围：MainActivity.kt 新增内部类 FoldSmoother（Choreographer 逐帧指数趋近、帧率无关、65ms 时间常数）与 homeFold/subFold 两个平滑器；renderHomeFold/renderSubFold 按平滑进度绘制标题位移/字号/透明度/顶栏实底；滚动监听改 chaseTo、openSubMenu 复位改 snap。视觉上标题过渡与功率环同源的顺滑手感。
 - 复核方法：改动仅涉及 Android SDK 标准类（Choreographer/FrameCallback）与 Kotlin 标准库（kotlin.math），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.3.7 · 全 APP 极简化重排）
+- 范围：Ui.kt 设计系统——heroPanel 去卡片化（去渐变底/描边/投影/径向光晕，纯排版页头）、sectionTitle 去竖条与渐隐线、tile/tileWide 毛玻璃改 softFill 超柔和填充（无描边无投影）、图标底改纯色淡底圆形、arrowChip 去圆形底衬、emptyState 按钮去描边；新增 Ui.softFill 共享卡底。MainActivity——glassCardBg/glassCard 改 softFill 并去投影、primaryBtnBg 胶囊化去描边、主页分类卡图标底纯色化、pickBtn 去投影、留白间距放宽（页头收窄/卡片间距 18dp）；drawable——glass_card/glass_btn/glass_btn_primary 去描边（按钮胶囊化）。ChargeActivity 深色设计稿页与 Dialogs 对话框保持原样。
+- 复核方法：改动全部为自绘 Drawable/布局参数调整，仅涉 Android SDK 标准类（GradientDrawable/TextView 等），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
