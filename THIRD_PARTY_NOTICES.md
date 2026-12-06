@@ -750,3 +750,8 @@
 - 范围：①背屏/能量中枢背屏同款面板跟随主题取色——RearScreenActivity 与 ChargeActivity 的功率数字、W 单位、电量%、电量环改用主题派生色（Theme.shade 夜间明亮变体，与主界面深色模式口径一致；默认主题保持琥珀/电量绿）；Theme.kt 新增 revision 修订号，RearScreenActivity 在 onResume 检测变化重建面板。②主题弹窗新增桌面壁纸缩略图（WallpaperManager.fastDrawable 系统公开 API，圆角裁切）与当前配色四枚派生色点预览。
 - 复核方法：改动仅涉 Android 系统公开 API（WallpaperManager/Bitmap/Canvas/Paint）与项目内既有 Theme.shade 派生函数，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.4.5）
+- 范围：背屏面板布局调整——RearScreenActivity 顶部状态行移除状态圆点与状态文字（保留电量%），栅格「充电方式」格位改为「充电状态」并承载完整充电状态文案；ChargeActivity 背屏同款面板同步调整（移除 panelDot/panelState，panelPlug 改充电状态）。纯界面布局与文案调整，无新增 API。
+- 复核方法：改动仅涉项目内自有视图代码，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
