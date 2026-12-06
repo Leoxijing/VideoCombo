@@ -710,3 +710,8 @@
 - 范围：MainActivity.kt 两处修复——subFixedBar 返回钮新增 subBackBtn 字段并随下滑与标题同步淡入淡出（openSubMenu 重置 alpha=0）；showHome 返回主页时显式调用 applyFoldTitle(0) 复位折叠标题（滚动位置已为 0 时 scrollTo 不触发监听导致标题滞留顶栏小字状态）。
 - 复核方法：改动仅涉及 Android SDK 标准类（ImageView/View.alpha）与项目内自有方法（applyFoldTitle/Ui.easeInOutCubic），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.3.5）
+- 范围：MainActivity.kt 更新提示去重——revealNoticePanel 展开板块时隐藏横条行 updateNoticeBar（下载期间只保留板块内进度/取消/日志），collapseUpdateNotice 与下载失败回调恢复横条行，dismissUpdateNotice 复位横条态。
+- 复核方法：改动仅涉及 Android SDK 标准类（LinearLayout visibility）与项目内自有方法，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
