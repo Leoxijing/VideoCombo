@@ -1,7 +1,7 @@
 {
-  "versionCode": 130,
-  "versionName": "1.3.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.3.9/VideoCombo-1.3.9.apk",
-  "sha256": "4255099f3c9186472e25ac4cc74c1956c9c5950b18483531f9e6a08b36aa7c6b",
-  "notes": "修复 实机相机仍被背屏挤掉：抢占执行前以 Shizuku shell 查询各屏 ResumedActivity 探测相机会话（引导页/副屏自拍阶段也可命中），命中即放弃抢占并登记让出宽限。"
+  "versionCode": 131,
+  "versionName": "1.4.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.0/VideoCombo-1.4.0.apk",
+  "sha256": "d7dbc931b7cb9696a624400ae024ae4f2f5465b46163387dc8fec3974d2ee156",
+  "notes": "修复 更新进度重复展示：板块展开期间旧进度区不再显示。修复 下载完成后板块无安装入口：按钮切换为「立即安装」，可随时重新唤起系统安装页。"
 }
