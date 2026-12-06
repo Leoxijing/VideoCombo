@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "1.2.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.3/VideoCombo-1.2.3.apk",
-  "sha256": "ce5e323504bc7560edb193362c09c9b3d979cd75936069c7da899777be40c2c2",
-  "notes": "新增 镜像域名健康巡检：手动检查更新时的结果弹窗新增「镜像源健康」逐源明细，展示三个更新源各自的可用状态、响应延迟与版本号，可用源按延迟排序在前、失败源在后。\n优化 检查更新入口副标题标注「镜像源巡检」，一次检查同时完成版本获取与源健康诊断，失效镜像一目了然。"
+  "versionCode": 115,
+  "versionName": "1.2.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.4/VideoCombo-1.2.4.apk",
+  "sha256": "efeffe54294904d8163ce804261696c1e00c04bdae66a0bee773893e1b0cdfef",
+  "notes": "修复 视频分割完成后进度通知残留：原结束逻辑只撤前台状态、保留通知，导致「视频分割 · 99%」进度条一直挂在通知栏（带暂停/取消按钮），现改为结束时一并移除进度通知，无需手动划掉。\n优化 完成通知仍在独立渠道正常显示并可点击直达分割历史；服务异常销毁时也会清理进度通知，避免遗留僵尸通知。"
 }

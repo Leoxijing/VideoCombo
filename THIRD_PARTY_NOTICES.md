@@ -655,3 +655,8 @@
 - 范围：UpdateManager.kt FetchResult 新增 probeReport()（逐源健康明细渲染，✓/✗ 前缀避免 RichText 误判）、MainActivity.kt 检查更新 sourceLine 接入明细 + 入口副标题文案。全部使用 Kotlin 标准库与项目内既有类，无新增依赖。
 - 复核方法：检索改动无新增 import 依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.2.4）
+- 范围：SplitService.kt finishNotify 的 stopForeground 由 STOP_FOREGROUND_DETACH 改 STOP_FOREGROUND_REMOVE + 显式 cancel(NOTI_ID)，onDestroy 兜底 cancel(NOTI_ID)。仅 Android SDK 标准 API，无新增依赖。
+- 复核方法：检索改动无新增 import 依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
