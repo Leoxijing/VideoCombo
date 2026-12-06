@@ -1,7 +1,7 @@
 {
-  "versionCode": 129,
-  "versionName": "1.3.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.3.8/VideoCombo-1.3.8.apk",
-  "sha256": "04ea03a00e219ccf80b96205ff1c048d1facc4d6ce8fd693c85e33fe68d82446",
-  "notes": "修复 主页大标题被裁切（根布局裁切链裁掉标题下半截）；修复 实机相机仍被背屏挤掉——抢占执行前复查相机场景+相机进程冷启动 20 秒让出窗口。"
+  "versionCode": 130,
+  "versionName": "1.3.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.3.9/VideoCombo-1.3.9.apk",
+  "sha256": "4255099f3c9186472e25ac4cc74c1956c9c5950b18483531f9e6a08b36aa7c6b",
+  "notes": "修复 实机相机仍被背屏挤掉：抢占执行前以 Shizuku shell 查询各屏 ResumedActivity 探测相机会话（引导页/副屏自拍阶段也可命中），命中即放弃抢占并登记让出宽限。"
 }
