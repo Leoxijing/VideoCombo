@@ -705,3 +705,8 @@
 - 范围：MainActivity.kt 新增 conciseNotes() 主页更新日志精简函数（逐行截取首个整句或「：」前成因、超 60 字省略），showUpdateNotice 与 downloadUpdate 的主页板块渲染改走精简版；设置页 ChangelogActivity 不改动，保持完整详细。
 - 复核方法：检索改动仅涉及 Kotlin 标准库（Regex/StringBuilder/String 处理）与 Android SDK 标准类（TextView），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.3.4）
+- 范围：MainActivity.kt 两处修复——subFixedBar 返回钮新增 subBackBtn 字段并随下滑与标题同步淡入淡出（openSubMenu 重置 alpha=0）；showHome 返回主页时显式调用 applyFoldTitle(0) 复位折叠标题（滚动位置已为 0 时 scrollTo 不触发监听导致标题滞留顶栏小字状态）。
+- 复核方法：改动仅涉及 Android SDK 标准类（ImageView/View.alpha）与项目内自有方法（applyFoldTitle/Ui.easeInOutCubic），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
