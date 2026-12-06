@@ -1,7 +1,7 @@
 {
-  "versionCode": 128,
-  "versionName": "1.3.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.3.7/VideoCombo-1.3.7.apk",
-  "sha256": "ed352c6d2bf80634a200fe75baa8573e3b288550e5e93e0e6fd1eb7a1ff43b99",
-  "notes": "重构 全 APP 界面极简化重排：页头去卡片化、卡片去描边投影改超柔和填充、按钮胶囊化、图标底纯色化、分区标题简化，信息分区靠留白表达；功能与主题体系不变。"
+  "versionCode": 129,
+  "versionName": "1.3.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.3.8/VideoCombo-1.3.8.apk",
+  "sha256": "04ea03a00e219ccf80b96205ff1c048d1facc4d6ce8fd693c85e33fe68d82446",
+  "notes": "修复 主页大标题被裁切（根布局裁切链裁掉标题下半截）；修复 实机相机仍被背屏挤掉——抢占执行前复查相机场景+相机进程冷启动 20 秒让出窗口。"
 }
