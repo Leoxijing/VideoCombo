@@ -1,7 +1,7 @@
 {
-  "versionCode": 134,
-  "versionName": "1.4.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.3/VideoCombo-1.4.3.apk",
-  "sha256": "67704d904ec34fd743fe311dcb6cc5ff321cbebe2823c3fb9c452c3ea06a3753",
-  "notes": "新增 莫奈取色：跟随系统壁纸主色动态生成整套配色，换壁纸后重开 APP 自动跟随。优化 默认主题换「电光蓝」，全局渐变/按钮/图标同步冷调蓝。"
+  "versionCode": 135,
+  "versionName": "1.4.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.4/VideoCombo-1.4.4.apk",
+  "sha256": "914b112f067c89ecc8de997571885fe4205f2a2289e42bda6487332aa4a6902e",
+  "notes": "新增 桌面壁纸与当前配色预览：主题色入口内查看桌面图片与由它派生的整套配色，莫奈取色自动跟随。优化 背屏面板跟随莫奈取色：功率、电量% 与电量环随主题色变化。"
 }

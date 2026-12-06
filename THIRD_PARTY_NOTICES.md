@@ -745,3 +745,8 @@
 - 范围：①默认主题换「电光蓝」——Ui.kt 默认分支色值（accent/sub/btnText/tag/playerAccent/deepAccent/ripple）与 drawable/bg_gradient.xml（浅色渐变）、values(-night)/styles.xml 窗口背景同步换冷调蓝；能量中枢/背屏/播放域琥珀标识保持。②莫奈取色——Theme.kt 新增 monet 开关与 monetBase()（WallpaperManager.getWallpaperColors 系统公开 API，饱和度/明度归一化），Theme.save/setMonet 持久化；MainActivity 主题弹窗新增「莫奈取色」单元格与待应用状态机。
 - 复核方法：改动仅涉 Android 系统公开 API（WallpaperManager/WallpaperColors/Color HSV）与项目内自有派生函数，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.4.4）
+- 范围：①背屏/能量中枢背屏同款面板跟随主题取色——RearScreenActivity 与 ChargeActivity 的功率数字、W 单位、电量%、电量环改用主题派生色（Theme.shade 夜间明亮变体，与主界面深色模式口径一致；默认主题保持琥珀/电量绿）；Theme.kt 新增 revision 修订号，RearScreenActivity 在 onResume 检测变化重建面板。②主题弹窗新增桌面壁纸缩略图（WallpaperManager.fastDrawable 系统公开 API，圆角裁切）与当前配色四枚派生色点预览。
+- 复核方法：改动仅涉 Android 系统公开 API（WallpaperManager/Bitmap/Canvas/Paint）与项目内既有 Theme.shade 派生函数，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
