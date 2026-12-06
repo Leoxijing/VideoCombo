@@ -680,3 +680,8 @@
 - 范围：Ui.kt 新增公共 easeInOutCubic 缓动函数；MainActivity.kt 顶栏标题下滑改用该缓动、更新日志区规格调整；ChargeActivity.kt 功率环折叠改用公共缓动函数；RichText.kt render() 对无「- 」前缀标签行走 tagLine 高亮。
 - 复核方法：检索改动仅涉及 Android SDK 标准类与项目内自有类（Ui/RichText/Prefs），无新增 import 依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.2.9）
+- 范围：RearScreen.kt 新增相机 APP 前台检测——ActivityManager.getRunningAppProcesses()（Android SDK 标准 API，无需权限）检测 FOREGROUND/VISIBLE 相机进程，新增 shouldYield() 统一门控合并摄像头占用与前台检测，接入全部抢占入口并加 4 秒宽限期。
+- 复核方法：检索改动仅涉及 Android SDK 标准类（ActivityManager/CameraManager）与项目内自有类（Prefs/AppLog/ShizukuVideos），无新增 import 依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

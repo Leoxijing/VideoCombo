@@ -1,7 +1,7 @@
 {
-  "versionCode": 119,
-  "versionName": "1.2.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.8/VideoCombo-1.2.8.apk",
-  "sha256": "0120717740075fa62674887addb19a9639a4ddb69945bfc835b5fe8bb8ee8e78",
-  "notes": "优化 主界面下滑时顶栏标题渐显缩小改用与能量中枢功率环折叠相同的 easeInOutCubic 缓动曲线，两处滚动联动的节奏手感一致，不再用线性插值。\n修复 主屏「新版本更新日志」标签不高亮：notes 条目统一走标签高亮分支，主屏下载区、发现新版本弹窗、更新日记页三处规格一致。\n优化 主屏更新日志正文规格向日记页看齐：字号用全局正文刻度、行距 1.2、正文色，并加高日志区限高。"
+  "versionCode": 120,
+  "versionName": "1.2.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.9/VideoCombo-1.2.9.apk",
+  "sha256": "a535f9ef347159c55f7451221f0e815b7b4d61b65d0d849dd843c4edaa794c05",
+  "notes": "修复 主屏使用相机 APP 时闪退：小米相机在背屏显示「右滑进入相机」引导页时摄像头尚未打开，上一版的摄像头占用信号来不及生效，看门狗仍抢占背屏并 force-stop 小米背屏服务、摧毁相机引导页；现新增相机 APP 前台检测（无需权限），比摄像头占用更早一步让出背屏。\n优化 相机占用/前台检测合并为统一门控，接入全部抢占入口；相机退出后设 4 秒宽限期再恢复投放，避免反复拉锯。"
 }
