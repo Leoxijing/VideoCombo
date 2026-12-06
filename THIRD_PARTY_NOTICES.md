@@ -695,3 +695,8 @@
 - 范围：MainActivity.kt 新增主页内嵌更新提示卡（横条 + 展开板块：进度/取消/日志），checkUpdate 静默分支改为显示横条，downloadUpdate 进度/日志改写入板块并新增 onCancelled 回调；UpdateService.kt/UpdateState 新增 cancelRequested 取消标志与 DownloadCancelled 异常，下载循环关键点检查取消。
 - 复核方法：检索改动仅涉及 Android SDK 标准类（TextView/ImageView/LinearLayout/ScrollView/GradientDrawable/ProgressBar）与项目内自有类（Ui/RichText/UpdateManager/UpdateState/SmoothProgressBar/AppLog），复用已有 drawable 资源（glass_btn/glass_card），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.3.2）
+- 范围：MainActivity.kt 顶栏标题改为真·折叠标题栏——新增 applyFoldTitle() 与标题屏幕坐标锚点测量（getLocationOnScreen），顶栏标题位移跟随原标题上移并按 Ui.easeInOutCubic 缩小、原标题透明避免重影；fixedBar 开启 clipChildren/clipToPadding 允许标题飞出栏外绘制。
+- 复核方法：检索改动仅涉及 Android SDK 标准类（TextView/LinearLayout/GradientDrawable/View.getLocationOnScreen）与项目内自有类（Ui/MainActivity/AppLog），复用已有 drawable 资源与公共缓动函数，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
