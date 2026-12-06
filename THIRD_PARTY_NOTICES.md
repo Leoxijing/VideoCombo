@@ -730,3 +730,8 @@
 - 范围：MainActivity.kt 更新板块三处——applyPhase 增加板块展开门控（noticePanelUp 时旧进度区隐藏）、revealNoticePanel 展开时立即收起 progressSection/progressCard、下载回调（onProgress/onDone/onFail/onCancelled）不再写旧进度区控件并回到「就绪」状态；新增 downloadedApk/updateNoticeCancel 字段，下载完成后板块按钮切换「立即安装」可重新唤起系统安装页。
 - 复核方法：改动仅涉 Android SDK 标准类（TextView/View.visibility）与项目内自有方法，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.4.1）
+- 范围：MainActivity.kt 状态栏透明化（边缘到边缘）——window.statusBarColor/navigationBarColor 置透明、setDecorFitsSystemWindows(false)、按 insets 给 pages/fixedBar/subFixedBar 让位内边距、浅深主题切换系统图标明暗标志；主页与设置子页共用同一沉浸顶区。
+- 复核方法：改动仅涉 Android SDK 标准类（Window/WindowInsets/View systemUiVisibility），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
