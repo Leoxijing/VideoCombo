@@ -1,7 +1,7 @@
 {
-  "versionCode": 138,
-  "versionName": "1.4.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.7/VideoCombo-1.4.7.apk",
-  "sha256": "7ff71d5e012deb50a1d6f76fb48b6463ba28dcc8b2075926be5e8f14844fbcb7",
-  "notes": "优化 主页更新板块日志区留白：更新日志滚动区改为按内容自适应高度（封顶 150dp 可滚动），短日志不再出现大片空白。"
+  "versionCode": 139,
+  "versionName": "1.4.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.8/VideoCombo-1.4.8.apk",
+  "sha256": "cc7b1f2af4c5b1a9031dd8551bfc81cf10acecf04181ebd0c2606e7ef9319f3e",
+  "notes": "优化 背屏面板整体放大：功率、单位、电量与栅格字号全面加大，边距略收紧，内容更饱满占满背屏可显示区域。"
 }
