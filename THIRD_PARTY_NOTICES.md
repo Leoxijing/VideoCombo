@@ -685,3 +685,8 @@
 - 范围：RearScreen.kt 新增相机 APP 前台检测——ActivityManager.getRunningAppProcesses()（Android SDK 标准 API，无需权限）检测 FOREGROUND/VISIBLE 相机进程，新增 shouldYield() 统一门控合并摄像头占用与前台检测，接入全部抢占入口并加 4 秒宽限期。
 - 复核方法：检索改动仅涉及 Android SDK 标准类（ActivityManager/CameraManager）与项目内自有类（Prefs/AppLog/ShizukuVideos），无新增 import 依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.3.0）
+- 范围：MainActivity.kt 新增二级菜单固定顶栏 subFixedBar/subFixedTitle 与子页标题渐变锚点，滚动监听统一走 Ui.easeInOutCubic，openSubMenu/showHome 接管固定栏显隐与底部滚动 spacer。
+- 复核方法：检索改动仅涉及 Android SDK 标准类（TextView/ImageView/LinearLayout/GradientDrawable/FrameLayout）与项目内自有类（Ui/MainActivity/AppLog/Prefs），复用已有 drawable 资源，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

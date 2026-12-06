@@ -1,7 +1,7 @@
 {
-  "versionCode": 120,
-  "versionName": "1.2.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.2.9/VideoCombo-1.2.9.apk",
-  "sha256": "a535f9ef347159c55f7451221f0e815b7b4d61b65d0d849dd843c4edaa794c05",
-  "notes": "修复 主屏使用相机 APP 时闪退：小米相机在背屏显示「右滑进入相机」引导页时摄像头尚未打开，上一版的摄像头占用信号来不及生效，看门狗仍抢占背屏并 force-stop 小米背屏服务、摧毁相机引导页；现新增相机 APP 前台检测（无需权限），比摄像头占用更早一步让出背屏。\n优化 相机占用/前台检测合并为统一门控，接入全部抢占入口；相机退出后设 4 秒宽限期再恢复投放，避免反复拉锯。"
+  "versionCode": 121,
+  "versionName": "1.3.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.3.0/VideoCombo-1.3.0.apk",
+  "sha256": "d5f3ce2ce46f3f94dfa9e84d307d237a8b1916e2eecda1aaddf1391e6a1495b9",
+  "notes": "新增 二级菜单（设置页）下滑标题联动：下滑时固定栏标题按与主页、能量中枢功率环相同的 easeInOutCubic 缓动由大缩小渐显，返回钮常驻，滚动手感三处一致。\n优化 设置页补底部滚动空间：此前菜单内容刚好一屏、几乎无法下滑，标题缩启动画无从触发；现留出可滚余量，下滑交互不再「下方没有内容」。"
 }
