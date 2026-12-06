@@ -725,3 +725,8 @@
 - 范围：Ui.kt 设计系统——heroPanel 去卡片化（去渐变底/描边/投影/径向光晕，纯排版页头）、sectionTitle 去竖条与渐隐线、tile/tileWide 毛玻璃改 softFill 超柔和填充（无描边无投影）、图标底改纯色淡底圆形、arrowChip 去圆形底衬、emptyState 按钮去描边；新增 Ui.softFill 共享卡底。MainActivity——glassCardBg/glassCard 改 softFill 并去投影、primaryBtnBg 胶囊化去描边、主页分类卡图标底纯色化、pickBtn 去投影、留白间距放宽（页头收窄/卡片间距 18dp）；drawable——glass_card/glass_btn/glass_btn_primary 去描边（按钮胶囊化）。ChargeActivity 深色设计稿页与 Dialogs 对话框保持原样。
 - 复核方法：改动全部为自绘 Drawable/布局参数调整，仅涉 Android SDK 标准类（GradientDrawable/TextView 等），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.4.0）
+- 范围：MainActivity.kt 更新板块三处——applyPhase 增加板块展开门控（noticePanelUp 时旧进度区隐藏）、revealNoticePanel 展开时立即收起 progressSection/progressCard、下载回调（onProgress/onDone/onFail/onCancelled）不再写旧进度区控件并回到「就绪」状态；新增 downloadedApk/updateNoticeCancel 字段，下载完成后板块按钮切换「立即安装」可重新唤起系统安装页。
+- 复核方法：改动仅涉 Android SDK 标准类（TextView/View.visibility）与项目内自有方法，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
