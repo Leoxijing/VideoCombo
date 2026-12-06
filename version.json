@@ -3,5 +3,5 @@
   "versionName": "1.4.1",
   "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.1/VideoCombo-1.4.1.apk",
   "sha256": "73aa91b793111f4d25274a146c30d947e754f72193aaac93d4c229c52ad84ac0",
-  "notes": "优化 顶部标题栏透明化（边缘到边缘）：主页与设置页状态栏全透明，页面渐变直通屏幕顶端，不再有灰色状态栏条；顶栏与设置页随系统栏自动让位。"
+  "notes": "优化 全页面状态栏透明化：主页、设置页与全部二级页面状态栏全透明，页面渐变直通屏幕顶端；顶栏滚动底色改纵向渐变纱罩，不再有实色带与硬接缝。"
 }
