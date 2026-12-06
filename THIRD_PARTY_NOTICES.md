@@ -670,3 +670,8 @@
 - 范围：ChargeActivity.kt「电池状态」卡片替换为背屏同款面板——新增 PanelRingView（自绘 Canvas 电量环）、panelCellLabeled/avgWattsPanel 助手、3×3 数据栅格与状态/电量/功率控件，render() 复用既有采样与 ETA 填充；移除旧 BatteryGaugeView 温度仪表与满电电压位（满电电压采样副作用保留）。画面与数据逻辑均复刻自项目内自有背屏代码、未引用任何第三方组件。
 - 复核方法：检索改动仅涉及 Android SDK 标准类与项目内自有类（ChargeDataStore/Prefs/Ui），无新增 import 依赖库、无版权头、无外部链接、无第三方素材。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.2.7）
+- 范围：RearScreen.kt 新增相机占用避让——引入 android.hardware.camera2.CameraManager.AvailabilityCallback（Android SDK 标准 API，无需 CAMERA 权限）监听摄像头占用；新增 cameraBusy 门控接入看门狗/心跳/锁屏重投/唤醒/失焦抢回各入口，相机释放后延时恢复投放。
+- 复核方法：检索改动仅涉及 Android SDK 标准类（CameraManager/Collections.synchronizedSet/HashSet）与项目内自有类（Prefs/AppLog/RearGuardService），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
