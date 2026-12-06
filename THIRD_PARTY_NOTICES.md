@@ -675,3 +675,8 @@
 - 范围：RearScreen.kt 新增相机占用避让——引入 android.hardware.camera2.CameraManager.AvailabilityCallback（Android SDK 标准 API，无需 CAMERA 权限）监听摄像头占用；新增 cameraBusy 门控接入看门狗/心跳/锁屏重投/唤醒/失焦抢回各入口，相机释放后延时恢复投放。
 - 复核方法：检索改动仅涉及 Android SDK 标准类（CameraManager/Collections.synchronizedSet/HashSet）与项目内自有类（Prefs/AppLog/RearGuardService），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.2.8）
+- 范围：Ui.kt 新增公共 easeInOutCubic 缓动函数；MainActivity.kt 顶栏标题下滑改用该缓动、更新日志区规格调整；ChargeActivity.kt 功率环折叠改用公共缓动函数；RichText.kt render() 对无「- 」前缀标签行走 tagLine 高亮。
+- 复核方法：检索改动仅涉及 Android SDK 标准类与项目内自有类（Ui/RichText/Prefs），无新增 import 依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
