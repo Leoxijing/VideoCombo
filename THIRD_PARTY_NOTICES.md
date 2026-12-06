@@ -755,3 +755,8 @@
 - 范围：背屏面板布局调整——RearScreenActivity 顶部状态行移除状态圆点与状态文字（保留电量%），栅格「充电方式」格位改为「充电状态」并承载完整充电状态文案；ChargeActivity 背屏同款面板同步调整（移除 panelDot/panelState，panelPlug 改充电状态）。纯界面布局与文案调整，无新增 API。
 - 复核方法：改动仅涉项目内自有视图代码，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.4.6）
+- 范围：①桌面图标底色跟随主题色——activity-alias 方案：12 组自适应图标变体（4 预设精确色 + 8 个 45° 色相桶）由脚本生成（基于项目自有 ic_launcher_background 模板改渐变色相），Manifest 移除 MainActivity LAUNCHER 类别并新增 13 个别名，Theme.kt 新增 iconAliasKey/applyLauncherIcon（PackageManager.setComponentEnabledSetting 切换）。②预设色板 9→5、自定义区实时 HEX 预览、Dialogs.kt customView 内嵌 ScrollView 限高（修复按钮遮挡）。无新增外部依赖。
+- 复核方法：改动仅涉 Android 系统公开 API（PackageManager/ComponentName/ScrollView）与项目自有矢量资源变体，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

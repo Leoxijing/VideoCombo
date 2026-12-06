@@ -1,7 +1,7 @@
 {
-  "versionCode": 136,
-  "versionName": "1.4.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.5/VideoCombo-1.4.5.apk",
-  "sha256": "1215deea4adf5000ee0c67fbd34808aac9642d385fc34786dad2eb6327d18357",
-  "notes": "优化 背屏面板布局：顶部状态移入栅格「充电状态」格（原充电方式），顶栏只保留电量百分比；能量中枢背屏同款面板同步调整。"
+  "versionCode": 137,
+  "versionName": "1.4.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.6/VideoCombo-1.4.6.apk",
+  "sha256": "2b708bdacefab5c472e7478715e5f9646af53c101bad1afbedac8fbcde92b049",
+  "notes": "新增 桌面图标底色跟随主题色（预设/莫奈/自定义均生效）；预设色板精简+自定义实时色值预览；修复主题色弹窗按钮被遮挡。"
 }
