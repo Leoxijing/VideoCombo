@@ -1,7 +1,7 @@
 {
-  "versionCode": 132,
-  "versionName": "1.4.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.1/VideoCombo-1.4.1.apk",
-  "sha256": "73aa91b793111f4d25274a146c30d947e754f72193aaac93d4c229c52ad84ac0",
-  "notes": "优化 全页面状态栏透明化：主页、设置页与全部二级页面状态栏全透明，页面渐变直通屏幕顶端；顶栏滚动底色改纵向渐变纱罩，不再有实色带与硬接缝。"
+  "versionCode": 133,
+  "versionName": "1.4.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.2/VideoCombo-1.4.2.apk",
+  "sha256": "e17c847e757ab2a0eb435b16e4f5d5820a0c7c47c367e3cc68aceb1806afc445",
+  "notes": "修复 设置页下滑标题重叠（hero 返回栏与顶栏交叉淡化）。新增 Shizuku 授权申请流程：重装后打开 APP 自动补授权弹窗，授权成功自动重投背屏恢复常驻。"
 }

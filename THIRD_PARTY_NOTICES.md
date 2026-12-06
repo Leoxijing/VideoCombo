@@ -735,3 +735,8 @@
 - 范围：MainActivity.kt 状态栏透明化（边缘到边缘）——window.statusBarColor/navigationBarColor 置透明、setDecorFitsSystemWindows(false)、按 insets 给 pages/fixedBar/subFixedBar 让位内边距、浅深主题切换系统图标明暗标志；主页与设置子页共用同一沉浸顶区。
 - 复核方法：改动仅涉 Android SDK 标准类（Window/WindowInsets/View systemUiVisibility），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.4.2）
+- 范围：①ShizukuVideos 新增 requestPermission 授权申请流程（rikka.shizuku 既有依赖的 Shizuku.requestPermission/OnRequestPermissionResultListener API，30s 节流）与授权成功回调接线；RearScreen 未授权分支明示日志并发起授权；App/MainActivity 接线自动补授权与授权后重投。②子页 hero 返回栏交叉淡化（renderSubFold 驱动 alpha）。
+- 复核方法：改动仅涉既有第三方依赖 rikka.shizuku 的官方公开 API 调用（该依赖已在第一节清单署名）与 Android SDK 标准类，无新增依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
