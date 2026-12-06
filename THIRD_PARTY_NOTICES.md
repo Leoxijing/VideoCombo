@@ -700,3 +700,8 @@
 - 范围：MainActivity.kt 顶栏标题改为真·折叠标题栏——新增 applyFoldTitle() 与标题屏幕坐标锚点测量（getLocationOnScreen），顶栏标题位移跟随原标题上移并按 Ui.easeInOutCubic 缩小、原标题透明避免重影；fixedBar 开启 clipChildren/clipToPadding 允许标题飞出栏外绘制。
 - 复核方法：检索改动仅涉及 Android SDK 标准类（TextView/LinearLayout/GradientDrawable/View.getLocationOnScreen）与项目内自有类（Ui/MainActivity/AppLog），复用已有 drawable 资源与公共缓动函数，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.3.3）
+- 范围：MainActivity.kt 新增 conciseNotes() 主页更新日志精简函数（逐行截取首个整句或「：」前成因、超 60 字省略），showUpdateNotice 与 downloadUpdate 的主页板块渲染改走精简版；设置页 ChangelogActivity 不改动，保持完整详细。
+- 复核方法：检索改动仅涉及 Kotlin 标准库（Regex/StringBuilder/String 处理）与 Android SDK 标准类（TextView），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
