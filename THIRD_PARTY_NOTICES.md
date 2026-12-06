@@ -715,3 +715,8 @@
 - 范围：MainActivity.kt 更新提示去重——revealNoticePanel 展开板块时隐藏横条行 updateNoticeBar（下载期间只保留板块内进度/取消/日志），collapseUpdateNotice 与下载失败回调恢复横条行，dismissUpdateNotice 复位横条态。
 - 复核方法：改动仅涉及 Android SDK 标准类（LinearLayout visibility）与项目内自有方法，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-06 逐版本增量复核（v1.3.6）
+- 范围：MainActivity.kt 新增内部类 FoldSmoother（Choreographer 逐帧指数趋近、帧率无关、65ms 时间常数）与 homeFold/subFold 两个平滑器；renderHomeFold/renderSubFold 按平滑进度绘制标题位移/字号/透明度/顶栏实底；滚动监听改 chaseTo、openSubMenu 复位改 snap。视觉上标题过渡与功率环同源的顺滑手感。
+- 复核方法：改动仅涉及 Android SDK 标准类（Choreographer/FrameCallback）与 Kotlin 标准库（kotlin.math），无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
