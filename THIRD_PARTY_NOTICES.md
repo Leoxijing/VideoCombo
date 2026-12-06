@@ -760,3 +760,7 @@
 - 范围：①桌面图标底色跟随主题色——activity-alias 方案：12 组自适应图标变体（4 预设精确色 + 8 个 45° 色相桶）由脚本生成（基于项目自有 ic_launcher_background 模板改渐变色相），Manifest 移除 MainActivity LAUNCHER 类别并新增 13 个别名，Theme.kt 新增 iconAliasKey/applyLauncherIcon（PackageManager.setComponentEnabledSetting 切换）。②预设色板 9→5、自定义区实时 HEX 预览、Dialogs.kt customView 内嵌 ScrollView 限高（修复按钮遮挡）。无新增外部依赖。
 - 复核方法：改动仅涉 Android 系统公开 API（PackageManager/ComponentName/ScrollView）与项目自有矢量资源变体，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+### 2026-12-07 逐版本增量复核（v1.4.7）
+- 范围：主页更新板块日志区高度自适应——MainActivity 更新板块的日志滚动容器由固定 150dp 改为按内容实测高度自适应（封顶 150dp 可滚动），新增 fitNoticeNotesHeight 辅助函数（View.measure 本地实测）。纯项目内自有 UI 布局调整，无新增外部依赖。
+- 复核方法：改动仅涉 Android 系统公开 API（ScrollView/View.measure）与项目自有视图代码，无新增第三方依赖库、无版权头、无外部链接、无第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

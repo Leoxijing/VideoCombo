@@ -1,7 +1,7 @@
 {
-  "versionCode": 137,
-  "versionName": "1.4.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.6/VideoCombo-1.4.6.apk",
-  "sha256": "2b708bdacefab5c472e7478715e5f9646af53c101bad1afbedac8fbcde92b049",
-  "notes": "新增 桌面图标底色跟随主题色（预设/莫奈/自定义均生效）；预设色板精简+自定义实时色值预览；修复主题色弹窗按钮被遮挡。"
+  "versionCode": 138,
+  "versionName": "1.4.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.7/VideoCombo-1.4.7.apk",
+  "sha256": "7ff71d5e012deb50a1d6f76fb48b6463ba28dcc8b2075926be5e8f14844fbcb7",
+  "notes": "优化 主页更新板块日志区留白：更新日志滚动区改为按内容自适应高度（封顶 150dp 可滚动），短日志不再出现大片空白。"
 }
