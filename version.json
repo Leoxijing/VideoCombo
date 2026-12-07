@@ -1,7 +1,7 @@
 {
-  "versionCode": 149,
-  "versionName": "1.5.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.5.8/VideoCombo-1.5.8.apk",
-  "sha256": "15a2e9d2b60e583817fdb701e32fd55df600210cc07cab56e170c9d4360baefa",
-  "notes": "新增 背屏全部数字滚动效果（上下边缘模糊）；电量环充电光波沿顺时针从 100% 位置流向当前电量；未充电流光从电量位置平滑滑出。"
+  "versionCode": 150,
+  "versionName": "1.5.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.5.9/VideoCombo-1.5.9.apk",
+  "sha256": "3cfc70aff2fd09b08847494d058d6036065802bc3cc574455a0f657f25577e38",
+  "notes": "修复 背屏页面闪退：数字滚动控件构造期空指针，现全程空安全处理；滚动、流光等效果保持不变。"
 }
