@@ -1,7 +1,7 @@
 {
-  "versionCode": 160,
-  "versionName": "1.6.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.9/VideoCombo-1.6.9.apk",
-  "sha256": "a174965d747aefd169da9d25fcaa0867037bbf47916568eecab38d7a259617ba",
-  "notes": "能量中枢整体视觉与主页统一：页面背景、卡片、描边、文字、强调色、仪表、功率曲线与系统栏全部使用全 App 主题令牌。"
+  "versionCode": 161,
+  "versionName": "1.7.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.0/VideoCombo-1.7.0.apk",
+  "sha256": "28aadf5dd38fc6afd25747a5158087b663dbba1d574294d65d90ee61629416fd",
+  "notes": "修复能量中枢数据栅格仍为纯黑卡片的问题，改为统一主题卡片；隐藏常驻滚动条。"
 }
