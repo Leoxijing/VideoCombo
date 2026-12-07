@@ -1,7 +1,7 @@
 {
-  "versionCode": 151,
-  "versionName": "1.6.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.0/VideoCombo-1.6.0.apk",
-  "sha256": "fb5e75b238a20cc9bd5b77eafa31c2bc6f6c99f7d42b7b3701d675dd201ca361",
-  "notes": "修复 背屏顶部大功率数字与电量百分比不显示（滚动控件未同步超类文本状态）；数字滚动、流光效果不变。"
+  "versionCode": 152,
+  "versionName": "1.6.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.1/VideoCombo-1.6.1.apk",
+  "sha256": "bfea955ee9e714e04effb4160aa97726a1d9be9e296141d42273e77a1bf6c15f",
+  "notes": "修复 背屏数值显示过暗（边缘渐隐改文字画笔渐变实现）；充电流光高亮化并流向当前电量位置平滑融入。"
 }
