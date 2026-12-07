@@ -1,38 +1,40 @@
-# VideoCombo — 视频分割·充电岛
+# VideoCombo <img alt="version" src="https://img.shields.io/badge/v1.7.0-161-blue?style=flat-square">
 
-一个 APP，两套核心能力：**视频无损分割**（VideoSplitter 8.6 全量功能）+ **充电进度岛**（ChargeIsland 全量功能），统一玻璃拟态 UI、独立功能入口。
+**视频无损分割 + 实时充电岛 + 小米背屏面板**，一个 APP，统一主题与功能入口。
+
+[下载最新版](../../releases/latest) · [更新日志](CHANGELOG.md) · [署名与声明](THIRD_PARTY_NOTICES.md)
+
+## 主要功能
+
+| 场景 | 能力 |
+| --- | --- |
+| 视频分割 | 关键帧对齐无损切割、长段自适应重切、删除原视频、分割历史与连续播放、存储分析、命名模板、状态栏进度 |
+| 充电监控 | 实时功率 / 电流 / 电压 / 温度 / 电量、充满与耗尽预估、功率曲线、会话统计、充电历史 |
+| 背屏面板 | 小米妙享背屏常驻面板、充电动画、相机避让、锁屏点亮未解锁时保持显示 |
+| 通知与自启 | 插电自动显示实时通知、拔电自动收起、开机自启、后台保活 |
+| 在线更新 | 启动静默检测、多源更新、SHA-256 校验、一键下载安装 |
+| 主题外观 | 预设主题 / 壁纸取色 / 自定义色、深浅色模式、桌面图标底色跟随主题 |
+
+包名 `com.tools.combo`，可与「视频分割」「充电岛」单功能版并存安装。
 
 ## 下载
 
-- 前往 [Releases](../../releases) 下载最新 `VideoCombo-x.y.apk` 直接安装
-- 包名 `com.tools.combo`，与「视频分割」「充电岛」单功能版并存安装，互不覆盖
+前往 [Releases](../../releases/latest) 下载最新 `VideoCombo-x.y.z.apk` 直接安装。
 
-## 功能
+<details>
+<summary>更新源与版本规则</summary>
 
-- **视频分割**：关键帧对齐无损切割、每段上限自适应重切、删除原视频、分割历史与连续播放、存储分析、命名模板、状态栏进度
-- **充电岛**：实时电量/功率/温度/电压、充满与耗尽预估、电量曲线、前台监控通知（Live Update 提升）、插电与开机自启、未充电常驻
-- **在线更新**：启动静默检查 + 关于页手动检查，下载、校验、一键安装，更新的是合并包、双功能不丢失
+应用内检查更新读取 Release 上的 `version.json`，直连失败时自动回退镜像源。字段说明：`versionCode`（整数递增）、`versionName`、`url`（APK 地址）、`notes`（更新说明）。
 
-## 更新源
+版本号 `vX.Y.Z (versionCode N)` 按小数位 0~9 循环，满 9 进位（如 `1.6.9 → 1.7.0`、`9.9.9 → 1.0.0.0`）；`versionCode` 每次发版 +1。
 
-应用内检查更新读取本仓库 Release 上的 `version.json`：
+</details>
 
-```
-https://github.com/Leoxijing/VideoCombo/releases/latest/download/version.json（GitHub 直连失败时自动回退 jsdelivr CDN：https://cdn.jsdelivr.net/gh/Leoxijing/VideoCombo@main/version.json）
-```
+<details>
+<summary>署名与声明</summary>
 
-字段：`versionCode`（整数，递增）、`versionName`、`url`（APK 下载地址）、`notes`（更新说明）。
-
-## 版本规则
-
-- 版本号 `vX.Y (versionCode N)`：小数位递增，达到 9.9 后进位为 1.0.0，依此类推
-- versionCode 每次发版 +1
-- 更新日志见 [CHANGELOG.md](CHANGELOG.md)，APP 内「更新日志」随包内置、离线可查
-
-## 署名
-
-第三方组件、参考机制与全版本核查记录见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)；引入任何第三方代码/库时必须同步更新署名区。
-
-## 声明
+第三方组件、参考机制与逐版本核查记录见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 纯免费，仅供个人使用，不做任何商用。
+
+</details>
