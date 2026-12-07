@@ -1,7 +1,7 @@
 {
-  "versionCode": 159,
-  "versionName": "1.6.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.8/VideoCombo-1.6.8.apk",
-  "sha256": "53b07c040b744347bc1bf09ed394fbef21cd7d91248dd2a2d4769837bd4a6d18",
-  "notes": "能量中枢配色跟随主题色：能量卡、仪表、充电状态文字与功率曲线均改用主题派生色；默认主题保持原琥珀观感。"
+  "versionCode": 160,
+  "versionName": "1.6.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.9/VideoCombo-1.6.9.apk",
+  "sha256": "a174965d747aefd169da9d25fcaa0867037bbf47916568eecab38d7a259617ba",
+  "notes": "能量中枢整体视觉与主页统一：页面背景、卡片、描边、文字、强调色、仪表、功率曲线与系统栏全部使用全 App 主题令牌。"
 }

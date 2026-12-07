@@ -863,3 +863,8 @@
 - 范围：能量中枢页面配色主题化——ChargeActivity 的 darkAccent 改为 panelAccent 派生，能量卡渐变/描边、返回胶囊与历史箭头改用主题色 alpha；BatteryGaugeView 渐变/端点/指针/光晕改用主题色；PowerCurveView 新增 setAccentColor 并由宿主注入主题色；充电状态文字改用 panelBattery。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
 - 复核方法：核查 ChargeActivity.kt、BatteryGaugeView.kt、PowerCurveView.java 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.6.9）
+- 范围：能量中枢从固定深色背屏风格整体迁移到全 App 主题令牌（Ui.bg/cardBg/line/accent/gray/body/ok/night），仪表与功率曲线跟随深浅主题，系统栏改走 Ui.edgeToEdge，按钮改程序化主题背景。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
+- 复核方法：核查 ChargeActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
