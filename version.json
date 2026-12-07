@@ -1,7 +1,7 @@
 {
-  "versionCode": 153,
-  "versionName": "1.6.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.2/VideoCombo-1.6.2.apk",
-  "sha256": "41f235bac366cb238ca77b384c174881be20dd8219d1505a823d16de70f45fee",
-  "notes": "修复 背屏数值黑字不可见（部分系统 TextView.setTextColor 不回写自绘画笔，改用显式绘制色）；标签加大至 13sp；滚动进度改时钟驱动。"
+  "versionCode": 154,
+  "versionName": "1.6.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.3/VideoCombo-1.6.3.apk",
+  "sha256": "f9b21fdf1d9932a65fc003cf7cebcfe6e0084c8772a44ad341be380c91b49205",
+  "notes": "修复 未充电时电量环流光丢失（充电/未充电均持续运行动画）；未充电记录时间统一为 00:00 格式（1 小时内分:秒，满 1 小时后时:分）。"
 }

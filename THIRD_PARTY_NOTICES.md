@@ -828,3 +828,13 @@
 - 范围：v1.6.2 修复背屏数值黑字不可见——本 ROM 上 TextView.setTextColor(int) 不回写 getPaint()，自绘 onDraw 拿到恒黑画笔；新增 RollTextView.drawColor 显式绘制色（accent/batteryColor/valueWhite 四处赋值），绘制时直接 paint.color = drawColor，边缘渐隐 shader 亦改用 drawColor 构建；滚动进度改 SystemClock wall-clock 驱动；标签字号 8.5→13sp。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
 - 复核方法：核查 RearScreenActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.6.2 收尾）
+- 范围：v1.6.2 收尾——滚动窗口高度系数 1.45→1.2、渐隐带 0.16→0.14，修复标签加大后顶部被父级裁切；纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
+- 复核方法：核查 RearScreenActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.6.3）
+- 范围：修复 BatteryRingView 未充电流光丢失——setCharging 不再在停止充电时取消动画，首次进入未充电页面也启动持续流光；onAttachedToWindow 恢复动画。新增 formatDuration 统一充放电记录时长格式。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
+- 复核方法：核查 RearScreenActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
