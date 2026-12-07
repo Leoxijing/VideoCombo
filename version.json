@@ -1,7 +1,7 @@
 {
-  "versionCode": 145,
-  "versionName": "1.5.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.5.4/VideoCombo-1.5.4.apk",
-  "sha256": "95641aa854a0eead598792cd44a03b6bbace2adccfa12afd7a211adfa9dbff62",
-  "notes": "优化 背屏顶部重排：电量%与功率同行右侧，上方无空余；功率数字加大（基准 70）；修复自适应底部裁切（口径修正+渲染余量）。"
+  "versionCode": 146,
+  "versionName": "1.5.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.5.5/VideoCombo-1.5.5.apk",
+  "sha256": "b48111e789f3aa925608997b4e3421437ea007ce1bf195ba640d52db5f19e7f8",
+  "notes": "优化 背屏栅格三行列宽统一（列起点对齐）；温度列加宽+字号微调，「41.0 °C」不再贴边裁切。"
 }
