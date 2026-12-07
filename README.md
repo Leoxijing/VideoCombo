@@ -1,6 +1,6 @@
 # VideoCombo <img alt="version" src="https://img.shields.io/badge/v1.7.0-161-blue?style=flat-square">
 
-**视频无损分割 + 实时充电岛 + 小米背屏面板**，一个 APP，统一主题与功能入口。
+**视频无损分割 + 充电监控 + 小米背屏面板**，一个 APP，统一主题与功能入口。
 
 [下载最新版](../../releases/latest) · [更新日志](CHANGELOG.md) · [署名与声明](THIRD_PARTY_NOTICES.md)
 
