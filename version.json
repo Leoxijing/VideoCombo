@@ -1,7 +1,7 @@
 {
-  "versionCode": 143,
-  "versionName": "1.5.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.5.2/VideoCombo-1.5.2.apk",
-  "sha256": "5717dc85bab7d70af55e8af202285c21e5789575080d120c9ee418a920fba857",
-  "notes": "优化 背屏字号再放大（自适应上限 1.30，真机实测无截断）；右上角电量%加大（基准 21→30）更醒目。"
+  "versionCode": 144,
+  "versionName": "1.5.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.5.3/VideoCombo-1.5.3.apk",
+  "sha256": "a1ebf8794bd480e15dc2708c902289f8b627162a9b5e01e3092886020d275a88",
+  "notes": "优化 背屏数值观感大幅加大：字号配比调整（数值 24/电量 32/功率 62，标签 8.5 退辅助），数值与电量实际显示显著变大，真机实测无截断。"
 }
