@@ -800,3 +800,7 @@
 - 范围：①能量中枢背屏同款面板移除顶部电量%/电量环/功率块（ChargeActivity 删 pTop/pMid 构建与 panelPct/panelWatts/panelRing 字段及刷新引用）；②已充时长格式超 1 小时改时:分（RearScreenActivity 与 ChargeActivity 两处同步）。纯项目自有 UI 调整，无新增外部依赖。
 - 复核方法：无新增第三方依赖库、版权头、外部链接、第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+### 2026-12-07 逐版本增量复核（v1.5.7）
+- 范围：背屏电量环充电动画——BatteryRingView 新增 setCharging（充电时 ValueAnimator 无限循环驱动 flowPhase，onDraw 沿 PathMeasure 轨道画流光弧段；onDetachedFromWindow 取消）与进度平滑过渡（setProgress 450ms ValueAnimator）。纯项目自有绘制逻辑（Android 系统 API ValueAnimator/PathMeasure），无新增外部依赖。
+- 复核方法：无新增第三方依赖库、版权头、外部链接、第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

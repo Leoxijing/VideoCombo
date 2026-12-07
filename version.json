@@ -1,7 +1,7 @@
 {
-  "versionCode": 147,
-  "versionName": "1.5.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.5.6/VideoCombo-1.5.6.apk",
-  "sha256": "ba2505dfbdfa832c1e9f329bd4f5549a7c0d5f8f950b2a37df6e2563fb0be212",
-  "notes": "优化 能量中枢背屏同款面板精简（移除顶部电量%/功率块）；已充时长超 1 小时自动改「时:分」格式。"
+  "versionCode": 148,
+  "versionName": "1.5.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.5.7/VideoCombo-1.5.7.apk",
+  "sha256": "63e4e5872029c87927dce172b87620629ff9fdbaececb1858986d5ccad4fb80e",
+  "notes": "新增 背屏电量环充电动画：充电时流光沿环持续流动；电量进度平滑过渡不跳变。"
 }
