@@ -1,7 +1,7 @@
 {
-  "versionCode": 139,
-  "versionName": "1.4.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.8/VideoCombo-1.4.8.apk",
-  "sha256": "cc7b1f2af4c5b1a9031dd8551bfc81cf10acecf04181ebd0c2606e7ef9319f3e",
-  "notes": "优化 背屏面板整体放大：功率、单位、电量与栅格字号全面加大，边距略收紧，内容更饱满占满背屏可显示区域。"
+  "versionCode": 140,
+  "versionName": "1.4.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.4.9/VideoCombo-1.4.9.apk",
+  "sha256": "b22a9726e2171b4ba2ba1c846025029288ce0ae2b8574b384bd9f9daf42bba4c",
+  "notes": "修复 背屏面板放大后底部显示不完整（字号适度回调+行高收紧）；新增 主页更新板块版本号标题与跨版本合并日志（一次列出中间每个版本）。"
 }
