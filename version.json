@@ -1,7 +1,7 @@
 {
-  "versionCode": 157,
-  "versionName": "1.6.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.6/VideoCombo-1.6.6.apk",
-  "sha256": "75e9e50251a9de75448eac93decdf87261ed5617d981f60871faf4b0e628ddc3",
-  "notes": "未充电流光从进度弧边缘逐段生长，逆时针绕完未点亮弧后渐隐重置。"
+  "versionCode": 158,
+  "versionName": "1.6.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.7/VideoCombo-1.6.7.apk",
+  "sha256": "a5b1630a108b323da1770a9f9f95d8e21673f3d94e5d539f82183883386fa0e9",
+  "notes": "修复主屏锁屏点亮未解锁时背屏无法恢复；相机退出不再闪出应用主页（保留面板任务、独立 task、补监听 SCREEN_ON）。"
 }

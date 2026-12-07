@@ -853,3 +853,8 @@
 - 范围：未充电流光改为从进度弧边缘逐段生长、逆时针绕未点亮弧、100% 端渐隐重置；纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
 - 复核方法：核查 RearScreenActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.6.7）
+- 范围：真机定位锁屏点亮未解锁时背屏无法恢复——相机占用/前台/shell 探测三条让出路径均不再 finish 面板、仅暂停抢占并保留任务；screenOffReceiver 增加 ACTION_SCREEN_ON 延时重投；AndroidManifest 为 RearScreenActivity 增加独立 task（singleTask + taskAffinity）与 showWhenLocked/turnScreenOn 属性，修复相机退出瞬间背屏闪出应用主页。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
+- 复核方法：核查 AndroidManifest.xml、RearScreen.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
