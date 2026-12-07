@@ -804,3 +804,7 @@
 - 范围：背屏电量环充电动画——BatteryRingView 新增 setCharging（充电时 ValueAnimator 无限循环驱动 flowPhase，onDraw 沿 PathMeasure 轨道画流光弧段；onDetachedFromWindow 取消）与进度平滑过渡（setProgress 450ms ValueAnimator）。纯项目自有绘制逻辑（Android 系统 API ValueAnimator/PathMeasure），无新增外部依赖。
 - 复核方法：无新增第三方依赖库、版权头、外部链接、第三方素材引入。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+### 2026-12-07 逐版本增量复核（v1.5.8）
+- 范围：①背屏数字滚动——RearScreenActivity 新增 RollTextView（继承 TextView，覆写 setText 触发 260ms 上下滚动切换，onDraw 自绘双行 + DST_IN 渐变遮罩上下边缘模糊；onMeasure 按 fontMetrics 撑高），替换功率/电量/全部栅格数值控件，兼容 fitPanelTexts 缩放。②电量环充电光波重做——充电时三段光波沿顺时针从未充满端流向进度头覆盖未充入弧段，未充电时为进度头渐隐流光；进度平滑过渡保留。纯项目自有绘制逻辑（Android 系统 API ValueAnimator/PathMeasure/PorterDuff），无新增外部依赖。
+- 复核方法：无新增第三方依赖库、版权头、外部链接、第三方素材引入。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
