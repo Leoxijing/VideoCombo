@@ -1,7 +1,7 @@
 {
-  "versionCode": 155,
-  "versionName": "1.6.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.4/VideoCombo-1.6.4.apk",
-  "sha256": "fc998d0e7af0bc787305146181b468f1af3a735fe5f6799eb9e78b8616261bb8",
-  "notes": "预计充满与预计耗尽统一为 00:00（时:分）格式；未充电电量环改为整体贯穿式扫光。"
+  "versionCode": 156,
+  "versionName": "1.6.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.5/VideoCombo-1.6.5.apk",
+  "sha256": "fbedd30181a92b159287c97b9d31d9b2417c97fe79e83559ee3f38f58244a6e2",
+  "notes": "未充电流光只在未点亮弧内移动，不覆盖进度弧；充电状态文案去掉「中」字。"
 }
