@@ -823,3 +823,8 @@
 - 范围：v1.6.1 修复 RollTextView 边缘渐隐改用文字画笔垂直渐变 shader（弃用 saveLayer+DST_IN，规避 HyperOS 硬件渲染整层压暗），增加 clipRect 窗口裁剪；充电流光高亮化（全亮电量色+白色高光芯）并改为流向当前电量位置 smoothstep 渐隐融入。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
 - 复核方法：核查 RearScreenActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.6.2）
+- 范围：v1.6.2 修复背屏数值黑字不可见——本 ROM 上 TextView.setTextColor(int) 不回写 getPaint()，自绘 onDraw 拿到恒黑画笔；新增 RollTextView.drawColor 显式绘制色（accent/batteryColor/valueWhite 四处赋值），绘制时直接 paint.color = drawColor，边缘渐隐 shader 亦改用 drawColor 构建；滚动进度改 SystemClock wall-clock 驱动；标签字号 8.5→13sp。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
+- 复核方法：核查 RearScreenActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
