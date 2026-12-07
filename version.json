@@ -1,7 +1,7 @@
 {
-  "versionCode": 161,
-  "versionName": "1.7.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.0/VideoCombo-1.7.0.apk",
-  "sha256": "28aadf5dd38fc6afd25747a5158087b663dbba1d574294d65d90ee61629416fd",
-  "notes": "修复能量中枢数据栅格仍为纯黑卡片的问题，改为统一主题卡片；隐藏常驻滚动条。"
+  "versionCode": 162,
+  "versionName": "1.7.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.1/VideoCombo-1.7.1.apk",
+  "sha256": "0dbbf808f6b3f0d6037bd141bf5170e0edeadbd513c89b72f99b8c9623a7d490",
+  "notes": "能量中枢功率仪表重构为双针半圆仪表，刻度逐段点亮、指针弹性追随；功率曲线平滑生长、探针与浮层读数跟随、支持拖动回看。"
 }
