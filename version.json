@@ -1,7 +1,7 @@
 {
-  "versionCode": 158,
-  "versionName": "1.6.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.7/VideoCombo-1.6.7.apk",
-  "sha256": "a5b1630a108b323da1770a9f9f95d8e21673f3d94e5d539f82183883386fa0e9",
-  "notes": "修复主屏锁屏点亮未解锁时背屏无法恢复；相机退出不再闪出应用主页（保留面板任务、独立 task、补监听 SCREEN_ON）。"
+  "versionCode": 159,
+  "versionName": "1.6.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.8/VideoCombo-1.6.8.apk",
+  "sha256": "53b07c040b744347bc1bf09ed394fbef21cd7d91248dd2a2d4769837bd4a6d18",
+  "notes": "能量中枢配色跟随主题色：能量卡、仪表、充电状态文字与功率曲线均改用主题派生色；默认主题保持原琥珀观感。"
 }

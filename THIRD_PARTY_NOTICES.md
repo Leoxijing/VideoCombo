@@ -858,3 +858,8 @@
 - 范围：真机定位锁屏点亮未解锁时背屏无法恢复——相机占用/前台/shell 探测三条让出路径均不再 finish 面板、仅暂停抢占并保留任务；screenOffReceiver 增加 ACTION_SCREEN_ON 延时重投；AndroidManifest 为 RearScreenActivity 增加独立 task（singleTask + taskAffinity）与 showWhenLocked/turnScreenOn 属性，修复相机退出瞬间背屏闪出应用主页。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
 - 复核方法：核查 AndroidManifest.xml、RearScreen.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-07 逐版本增量复核（v1.6.8）
+- 范围：能量中枢页面配色主题化——ChargeActivity 的 darkAccent 改为 panelAccent 派生，能量卡渐变/描边、返回胶囊与历史箭头改用主题色 alpha；BatteryGaugeView 渐变/端点/指针/光晕改用主题色；PowerCurveView 新增 setAccentColor 并由宿主注入主题色；充电状态文字改用 panelBattery。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
+- 复核方法：核查 ChargeActivity.kt、BatteryGaugeView.kt、PowerCurveView.java 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
