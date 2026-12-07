@@ -1,7 +1,7 @@
 {
-  "versionCode": 154,
-  "versionName": "1.6.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.3/VideoCombo-1.6.3.apk",
-  "sha256": "f9b21fdf1d9932a65fc003cf7cebcfe6e0084c8772a44ad341be380c91b49205",
-  "notes": "修复 未充电时电量环流光丢失（充电/未充电均持续运行动画）；未充电记录时间统一为 00:00 格式（1 小时内分:秒，满 1 小时后时:分）。"
+  "versionCode": 155,
+  "versionName": "1.6.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.6.4/VideoCombo-1.6.4.apk",
+  "sha256": "fc998d0e7af0bc787305146181b468f1af3a735fe5f6799eb9e78b8616261bb8",
+  "notes": "预计充满与预计耗尽统一为 00:00（时:分）格式；未充电电量环改为整体贯穿式扫光。"
 }
