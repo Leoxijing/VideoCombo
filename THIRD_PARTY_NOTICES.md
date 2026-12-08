@@ -883,3 +883,8 @@
 - 范围：双针仪表手感与布局优化——BatteryGaugeView 弹簧刚度/阻尼调软（k 110→42、c 13→7.2，滑行过渡约 1.2s）；ChargeActivity 仪表放大至 300dp（gaugeBox/gaugeWrap/stage 三处同步、收起态 minScale 0.28→0.22），大数字单独居中半圆内部、副标题移至枢纽下方独立展示（bottomMargin 70dp）。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
 - 复核方法：核查 BatteryGaugeView.kt、ChargeActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-08 逐版本增量复核（v1.7.3）
+- 范围：仪表与曲线优化——BatteryGaugeView 移除目标针/实际针/枢纽圆及相关 Paint/Path，刻度小格改为按覆盖比例连续渐变点亮（lerpColor 增加 alpha 插值）；PowerCurveView 曲线数据过滤到最近 3 分钟（180s）、纵轴上限改取窗口内峰值、空态文案调整。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
+- 复核方法：核查 BatteryGaugeView.kt、PowerCurveView.java 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
