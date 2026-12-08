@@ -1,7 +1,7 @@
 {
-  "versionCode": 164,
-  "versionName": "1.7.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.3/VideoCombo-1.7.3.apk",
-  "sha256": "7574f667d7ebb4fe6e9c8d8c3c01fd61d051bfca10baec521a4ca190f7141094",
-  "notes": "半圆刻度小格平滑过渡、移除双针；功率曲线只显示最近 3 分钟并按窗口峰值自适应。"
+  "versionCode": 165,
+  "versionName": "1.7.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.4/VideoCombo-1.7.4.apk",
+  "sha256": "832a8763d05ab8d3904893e0ace3279a5875f3ad5970429932cb1fef6b569a3c",
+  "notes": "功率曲线只显示最近 10 秒；能量卡顶部留白收窄，仪表整体贴近卡片顶部。"
 }

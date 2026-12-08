@@ -888,3 +888,8 @@
 - 范围：仪表与曲线优化——BatteryGaugeView 移除目标针/实际针/枢纽圆及相关 Paint/Path，刻度小格改为按覆盖比例连续渐变点亮（lerpColor 增加 alpha 插值）；PowerCurveView 曲线数据过滤到最近 3 分钟（180s）、纵轴上限改取窗口内峰值、空态文案调整。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
 - 复核方法：核查 BatteryGaugeView.kt、PowerCurveView.java 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-08 逐版本增量复核（v1.7.4）
+- 范围：功率曲线窗口 3 分钟→10 秒（PowerCurveView 过滤阈值与空态文案）；能量卡顶部留白收窄（BatteryGaugeView 圆心 cy 0.62h→0.52h，ChargeActivity 数字 translationY -40→-70dp、副标题 bottomMargin 70→100dp）。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
+- 复核方法：核查 BatteryGaugeView.kt、ChargeActivity.kt、PowerCurveView.java 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
