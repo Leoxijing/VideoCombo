@@ -2,6 +2,6 @@
   "versionCode": 176,
   "versionName": "1.8.5",
   "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.5/VideoCombo-1.8.5.apk",
-  "sha256": "e2bf81d90f7717fe99ec39474100c2ab99d0698d5d2dc621e1ab56e93ebe5a3e",
+  "sha256": "5fb098657804d51c0d5126f8f29030131555f40f60742bc01417a341420d2431",
   "notes": "修复多段合成仍复制素材的问题：改为解析源视频在媒体库的真实路径直接交给 ffmpeg 连续切段（零复制、不产生中间文件），只有拿不到路径的源才用 SAF 参数占位。"
 }
