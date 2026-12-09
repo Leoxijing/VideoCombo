@@ -1,7 +1,7 @@
 {
-  "versionCode": 165,
-  "versionName": "1.7.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.4/VideoCombo-1.7.4.apk",
-  "sha256": "832a8763d05ab8d3904893e0ace3279a5875f3ad5970429932cb1fef6b569a3c",
-  "notes": "功率曲线只显示最近 10 秒；能量卡顶部留白收窄，仪表整体贴近卡片顶部。"
+  "versionCode": 166,
+  "versionName": "1.7.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.5/VideoCombo-1.7.5.apk",
+  "sha256": "ab9c13e9ff4166adbe1dece6e06ce5eba9eb93b586ba59cde47710a782406000",
+  "notes": "曲线动画平滑化：时间基缓动、坐标轴不突变、路径不跳变、无重复动画与状态切换闪烁。"
 }

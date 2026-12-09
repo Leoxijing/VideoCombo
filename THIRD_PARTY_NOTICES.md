@@ -893,3 +893,8 @@
 - 范围：功率曲线窗口 3 分钟→10 秒（PowerCurveView 过滤阈值与空态文案）；能量卡顶部留白收窄（BatteryGaugeView 圆心 cy 0.62h→0.52h，ChargeActivity 数字 translationY -40→-70dp、副标题 bottomMargin 70→100dp）。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
 - 复核方法：核查 BatteryGaugeView.kt、ChargeActivity.kt、PowerCurveView.java 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-09 逐版本增量复核（v1.7.5）
+- 范围：PowerCurveView 曲线动画平滑化重构——时间基缓动（lastAnimMs + dt 驱动，帧率无关）、纵轴上限指数平滑（shownMaxW 升快降慢）、固定 10 秒窗口 + 平滑右边界（shownWindowEndMs）、空态不重置生长状态避免重复动画、状态切换不清空 shader 避免闪烁、拖动索引改按时间戳二分匹配。样式/数据结构/交互均未改。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
+- 复核方法：核查 PowerCurveView.java 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
