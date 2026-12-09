@@ -1,7 +1,7 @@
 {
-  "versionCode": 175,
-  "versionName": "1.8.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.4/VideoCombo-1.8.4.apk",
-  "sha256": "f15960cd91eba2f76980dab62f2ca9a6607f9019c667e5d6f298bdcb01c758fc",
-  "notes": "多段合成分段改为直接从媒体库读取、零落盘：不再复制源视频，可用空间不再翻倍；拍摄时间直接取源视频在媒体库的原始时间，不再丢失。进度与结果统一为「连续切段」。"
+  "versionCode": 176,
+  "versionName": "1.8.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.5/VideoCombo-1.8.5.apk",
+  "sha256": "e2bf81d90f7717fe99ec39474100c2ab99d0698d5d2dc621e1ab56e93ebe5a3e",
+  "notes": "修复多段合成仍复制素材的问题：改为解析源视频在媒体库的真实路径直接交给 ffmpeg 连续切段（零复制、不产生中间文件），只有拿不到路径的源才用 SAF 参数占位。"
 }

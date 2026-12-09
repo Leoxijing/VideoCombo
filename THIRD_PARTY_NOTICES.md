@@ -943,3 +943,8 @@
 - 范围：①SAF 直读零落盘——MainActivity 新增 mediaSpecUri（从 content uri 读编码规格），startMerge 改用 FFmpegKitConfig.getSafParameterForRead 生成 saf:N 参数写入 concat 清单，不再复制源视频；复制落盘降为编码不兼容时的回退通道。②拍摄时间——baseTaken 直接取自第一段源视频在媒体库的 DATE_TAKEN，不依赖临时副本。全部使用 ffmpeg-kit（既有依赖，已署名 LGPL-3.0）、Android SDK 与项目自有代码，无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MainActivity.kt 本版全部改动与依赖声明，ffmpeg-kit SAF API 为既有依赖内置能力，无需新增署名。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-09 逐版本增量复核（v1.8.5）
+- 范围：①直读通道修复——MainActivity 新增 resolveReadablePath（媒体库 uri 折算 + DATA 列解析 + raw: documentId 解析 + 可读性校验，复用 MediaFiles.stateOf/localFileOf），startMerge 的 concat 清单改为写真实绝对路径，SAF 参数仅作个别源的占位；未超上限分支改为按原路径 runConcat 直接拼接导出。全部使用 Android SDK（MediaStore / DocumentsContract）与 ffmpeg-kit（既有依赖，已署名 LGPL-3.0），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MainActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
