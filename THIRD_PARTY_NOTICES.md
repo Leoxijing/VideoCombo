@@ -928,3 +928,8 @@
 - 范围：①多段合成错误线程修复——MainActivity 新增 applyPhaseUi（后台线程统一切回主线程刷新阶段控件），startMerge 两处阶段切换改用之；runConcat 增加 CountDownLatch 超时兜底。②删除后仍在回收站修复——MediaFiles 新增 DeleteResult/MediaState/toMediaUri（MediaStore.getMediaUri 折算 picker/documents uri）/stateOf（_ID、IS_TRASHED、OWNER_PACKAGE_NAME、DATA）/deleteOwned/purgeIfTrashed，deleteUri 改为按 owner 选通道并删除后复核，delete(path) 增加删除前记录 _ID、删除后复核与同目录 .trashed-* 残留清理；MainActivity 新增 verifyDeleted、PlayerActivity 系统确认后复核。全部使用 Android SDK 既有 API（MediaStore/DocumentsContract/FileProvider/FFmpegKit 既有依赖），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MediaFiles.kt、MainActivity.kt、PlayerActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-09 逐版本增量复核（v1.8.2）
+- 范围：①FileProvider 删除修复——MediaFiles 新增 localFileOf（file_paths.xml 私有目录白名单映射），deleteUri/doDelete/uriToPath 支持本应用 content uri 直接删真实文件；MainActivity/PlayerActivity 的系统删除确认加白名单守卫，避免把非媒体库 uri 交给 createDeleteRequest。②合成分段拍摄时间——splitOne 新增 takenOverride/sourceCleaned 参数，startMerge 取第一段源视频 takenTimeMs 作为基准并传入，report 结果卡区分临时文件已清理。③中间文件清理——startMerge finally 与 App.onCreate 清理 merge_work。全部为 Android SDK / androidx 既有 API 与项目自有代码，无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MediaFiles.kt、MainActivity.kt、PlayerActivity.kt、App.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

@@ -4,6 +4,11 @@
 
 ---
 
+## v1.8.2 (versionCode 173)
+- 修复 本地预览删除失败：合成产物走 FileProvider content uri，不是媒体库项，交给系统删除确认会抛「All requested items must be referenced by specific ID」。现按 file_paths.xml 白名单（merge_work/update/charge_export）把本应用 FileProvider uri 折算成私有文件直接删除，主页结果卡与播放页共用该通道。
+- 修复 合成后分段的拍摄时间：以第一段源视频的 DATE_TAKEN 为基准，按分段顺序累加各段实测时长写入 MediaStore.DATE_TAKEN，与单视频分割完全同一套规则；合成未超上限直接导出时也沿用该基准。
+- 优化 合成中间文件自动清理：导出成功后立即删除 merge_work 下的 merged.mp4 / input_* / concat.txt，进程启动时再清一次上次残留（旧版本删除失败会留下几十 GB）；结果卡改为「✓ 临时合成文件已自动清理」，无需再手动删除。
+
 ## v1.8.1 (versionCode 172)
 - 修复 多段合成失败：合成流程在后台线程直接切换阶段并操作界面控件，触发「Only the original thread that created a view hierarchy can touch its views」异常而中断；现统一切回主线程刷新界面，并给 ffmpeg 拼接增加超时兜底，避免异常时卡死。
 - 修复 删除后视频仍留在相册回收站：部分 ROM（含 HyperOS）把删除实现为「移入回收站」（标记 IS_TRASHED，30 天后才清），旧版把这种结果当成删除成功。现在删除后一律按媒体库状态复核，只认「记录真的没了」；非本应用拥有的视频改走系统删除确认（永久删除语义），已进回收站的自动尝试清空，清不掉会明确提示去相册回收站清理。
