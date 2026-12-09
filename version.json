@@ -1,7 +1,7 @@
 {
-  "versionCode": 171,
-  "versionName": "1.8.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.0/VideoCombo-1.8.0.apk",
-  "sha256": "6c9badb6ac846940716b75ea9a2e4bc29cb4797d4504f864fa7629149654211c",
-  "notes": "修复删除原视频静默失败（媒体库直删+系统确认+明确反馈）；新增多段合成再按大小分段（运动相机优化）。"
+  "versionCode": 172,
+  "versionName": "1.8.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.1/VideoCombo-1.8.1.apk",
+  "sha256": "255c37bfd9adc4b25694d34af6a62e4d52ed77500f8cf4fb23fe6ed42e66e3a5",
+  "notes": "修复多段合成的线程错误（合成不再中断）；修复删除后视频仍在相册回收站的问题（按媒体库状态复核，非自有视频走系统永久删除，回收站残留自动清理）。"
 }

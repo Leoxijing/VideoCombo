@@ -923,3 +923,8 @@
 - 范围：①删除链路修复——MainActivity doDelete 改为媒体库 content uri 直删为主、失败转系统删除确认（createDeleteRequest），deleteByPath 走 MediaFiles.delete 统一通道，新增 onActivityResult 的 REQ_SYS_DELETE 回调与明确 UI 反馈；MediaFiles.deleteUri 增加 SAF document uri（DocumentsContract.deleteDocument）支持与删除后校验。②多段合成功能——MainActivity 新增选片/确认/无损拼接（FFmpegKit concat demuxer，-c copy）/复用 splitOne 切段/FileProvider 路径配置（file_paths.xml merge_work）；使用 JDK 与 AndroidX FileProvider / FFmpegKit 既有依赖。纯项目自有代码修改，无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MainActivity.kt、MediaFiles.kt、file_paths.xml、build.gradle.kts、changelog 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-09 逐版本增量复核（v1.8.1）
+- 范围：①多段合成错误线程修复——MainActivity 新增 applyPhaseUi（后台线程统一切回主线程刷新阶段控件），startMerge 两处阶段切换改用之；runConcat 增加 CountDownLatch 超时兜底。②删除后仍在回收站修复——MediaFiles 新增 DeleteResult/MediaState/toMediaUri（MediaStore.getMediaUri 折算 picker/documents uri）/stateOf（_ID、IS_TRASHED、OWNER_PACKAGE_NAME、DATA）/deleteOwned/purgeIfTrashed，deleteUri 改为按 owner 选通道并删除后复核，delete(path) 增加删除前记录 _ID、删除后复核与同目录 .trashed-* 残留清理；MainActivity 新增 verifyDeleted、PlayerActivity 系统确认后复核。全部使用 Android SDK 既有 API（MediaStore/DocumentsContract/FileProvider/FFmpegKit 既有依赖），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MediaFiles.kt、MainActivity.kt、PlayerActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

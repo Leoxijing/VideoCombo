@@ -4,6 +4,11 @@
 
 ---
 
+## v1.8.1 (versionCode 172)
+- 修复 多段合成失败：合成流程在后台线程直接切换阶段并操作界面控件，触发「Only the original thread that created a view hierarchy can touch its views」异常而中断；现统一切回主线程刷新界面，并给 ffmpeg 拼接增加超时兜底，避免异常时卡死。
+- 修复 删除后视频仍留在相册回收站：部分 ROM（含 HyperOS）把删除实现为「移入回收站」（标记 IS_TRASHED，30 天后才清），旧版把这种结果当成删除成功。现在删除后一律按媒体库状态复核，只认「记录真的没了」；非本应用拥有的视频改走系统删除确认（永久删除语义），已进回收站的自动尝试清空，清不掉会明确提示去相册回收站清理。
+- 加固 统一删除工具补上删除前记录 ID、删除后复核与同目录 .trashed-* 残留清理，播放页/历史页/清理页共用同一判定标准。
+
 ## v1.8.0 (versionCode 171)
 - 修复 删除原视频"触发了但没删掉"：旧版先解析真实路径，Android 13+ 下 _data 列废弃导致解析失败即静默返回、界面无反馈；新版改为媒体库 content uri 直删为主，失败转系统删除确认（createDeleteRequest），成功/取消/失败均有按钮状态与提示。
 - 加固 统一删除工具支持 SAF document uri（DocumentsContract.deleteDocument）并做删除后校验，覆盖相册/文件管理器选择的视频。
