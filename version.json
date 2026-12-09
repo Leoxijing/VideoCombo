@@ -1,7 +1,7 @@
 {
-  "versionCode": 168,
-  "versionName": "1.7.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.7/VideoCombo-1.7.7.apk",
-  "sha256": "6cbe8f408f11eee418c462dc3d513f5b92492f0503e29e6b317651b38ceffb06",
-  "notes": "曲线窗口右边界匀速推进速率 dt×1000ms 调整为 dt×88ms，滚动更平缓。"
+  "versionCode": 169,
+  "versionName": "1.7.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.8/VideoCombo-1.7.8.apk",
+  "sha256": "0f691798717d2181e48cdd493d75f7180381929bd6a301dd9eb32b9fa331c57c",
+  "notes": "功率曲线改为静态快照：进入界面取最近 1 分钟数据渲染一次，去动画，保留拖动与真实读数。"
 }
