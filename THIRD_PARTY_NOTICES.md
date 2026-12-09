@@ -918,3 +918,8 @@
 - 范围：视频分段拍摄时间处理——MainActivity 新增 takenTimeMs（MediaStore DATE_TAKEN → 容器 creation_time 兜底）、segmentTakenTimes（按分段顺序累加各段实际时长），exportParts 写入 MediaStore.DATE_TAKEN 并在写流后 update 补写；import 新增 SimpleDateFormat/Date（JDK 标准库）。样式/数据结构/交互不变。纯项目自有代码修改，无新增第三方依赖、版权头或外部链接。
 - 复核方法：核查 MainActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-09 逐版本增量复核（v1.8.0）
+- 范围：①删除链路修复——MainActivity doDelete 改为媒体库 content uri 直删为主、失败转系统删除确认（createDeleteRequest），deleteByPath 走 MediaFiles.delete 统一通道，新增 onActivityResult 的 REQ_SYS_DELETE 回调与明确 UI 反馈；MediaFiles.deleteUri 增加 SAF document uri（DocumentsContract.deleteDocument）支持与删除后校验。②多段合成功能——MainActivity 新增选片/确认/无损拼接（FFmpegKit concat demuxer，-c copy）/复用 splitOne 切段/FileProvider 路径配置（file_paths.xml merge_work）；使用 JDK 与 AndroidX FileProvider / FFmpegKit 既有依赖。纯项目自有代码修改，无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MainActivity.kt、MediaFiles.kt、file_paths.xml、build.gradle.kts、changelog 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

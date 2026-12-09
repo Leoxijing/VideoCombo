@@ -1,7 +1,7 @@
 {
-  "versionCode": 170,
-  "versionName": "1.7.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.9/VideoCombo-1.7.9.apk",
-  "sha256": "62d5ba6f9495a863bfa526b9743dd067bd07a33053cb3ee9108cdf7e189889ed",
-  "notes": "视频分段拍摄时间按原视频时间基准与各段累计时长写入，相册元数据可用。"
+  "versionCode": 171,
+  "versionName": "1.8.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.0/VideoCombo-1.8.0.apk",
+  "sha256": "6c9badb6ac846940716b75ea9a2e4bc29cb4797d4504f864fa7629149654211c",
+  "notes": "修复删除原视频静默失败（媒体库直删+系统确认+明确反馈）；新增多段合成再按大小分段（运动相机优化）。"
 }

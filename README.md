@@ -1,4 +1,4 @@
-# 三重奏 <img alt="version" src="https://img.shields.io/badge/v1.7.9-170-blue?style=flat-square">
+# 三重奏 <img alt="version" src="https://img.shields.io/badge/v1.8.0-171-blue?style=flat-square">
 
 **视频无损分割 + 充电监控 + 小米背屏面板**，一个 APP，统一主题与功能入口。
 
