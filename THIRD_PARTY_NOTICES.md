@@ -938,3 +938,8 @@
 - 范围：①合成分割思路重构——MainActivity 新增 splitConcatDirect（ffmpeg concat demuxer + segment muxer 一次成段，按总时长/总量换算 segment_time，-c copy 不重编码，尾段自动接续下一段视频），startMerge 改为优先连续切段、失败回退原 runConcat+splitOne；showMergeConfirm 文案同步。②存储治理——App.onCreate 清理 merge_work 与 split_output 半成品；结果卡 sourceCleanedText 区分「源视频未修改」。全部为项目自有代码与 ffmpeg-kit 既有依赖，无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MainActivity.kt、App.kt、build.gradle.kts、changelog 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-09 逐版本增量复核（v1.8.4）
+- 范围：①SAF 直读零落盘——MainActivity 新增 mediaSpecUri（从 content uri 读编码规格），startMerge 改用 FFmpegKitConfig.getSafParameterForRead 生成 saf:N 参数写入 concat 清单，不再复制源视频；复制落盘降为编码不兼容时的回退通道。②拍摄时间——baseTaken 直接取自第一段源视频在媒体库的 DATE_TAKEN，不依赖临时副本。全部使用 ffmpeg-kit（既有依赖，已署名 LGPL-3.0）、Android SDK 与项目自有代码，无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MainActivity.kt 本版全部改动与依赖声明，ffmpeg-kit SAF API 为既有依赖内置能力，无需新增署名。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

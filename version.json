@@ -1,7 +1,7 @@
 {
-  "versionCode": 174,
-  "versionName": "1.8.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.3/VideoCombo-1.8.3.apk",
-  "sha256": "5acf1ac0d28a1e173fbd23da8ceec0fc62ef5b3fb4c093ef9bd0f20a4f304e7a",
-  "notes": "合成分割改为跨视频连续切段：前一段尾部不足的部分自动接上下一段视频开头继续切，按大小切段且不重新编码；不再生成几十 GB 中间文件，存储占用恢复正常。"
+  "versionCode": 175,
+  "versionName": "1.8.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.4/VideoCombo-1.8.4.apk",
+  "sha256": "f15960cd91eba2f76980dab62f2ca9a6607f9019c667e5d6f298bdcb01c758fc",
+  "notes": "多段合成分段改为直接从媒体库读取、零落盘：不再复制源视频，可用空间不再翻倍；拍摄时间直接取源视频在媒体库的原始时间，不再丢失。进度与结果统一为「连续切段」。"
 }
