@@ -913,3 +913,8 @@
 - 范围：功率曲线改为静态快照——PowerCurveView 全量重写为静态绘制（去掉生长/窗口跟随/探针缓动/纵轴过渡等动画状态，窗口 10s→60s，探针取采样原值），ChargeActivity render() 不再每 500ms invalidate 曲线、仅 onResume 进入时刷新一次（post 补首帧）。样式/数据结构/拖动交互保留。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
 - 复核方法：核查 PowerCurveView.java、ChargeActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-09 逐版本增量复核（v1.7.9）
+- 范围：视频分段拍摄时间处理——MainActivity 新增 takenTimeMs（MediaStore DATE_TAKEN → 容器 creation_time 兜底）、segmentTakenTimes（按分段顺序累加各段实际时长），exportParts 写入 MediaStore.DATE_TAKEN 并在写流后 update 补写；import 新增 SimpleDateFormat/Date（JDK 标准库）。样式/数据结构/交互不变。纯项目自有代码修改，无新增第三方依赖、版权头或外部链接。
+- 复核方法：核查 MainActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
