@@ -2,6 +2,6 @@
   "versionCode": 172,
   "versionName": "1.8.1",
   "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.1/VideoCombo-1.8.1.apk",
-  "sha256": "255c37bfd9adc4b25694d34af6a62e4d52ed77500f8cf4fb23fe6ed42e66e3a5",
+  "sha256": "825d250c3faefc6e394413ea2fa5d99d85bf32b1dbc63bea7c79ec66e3deeca5",
   "notes": "修复多段合成的线程错误（合成不再中断）；修复删除后视频仍在相册回收站的问题（按媒体库状态复核，非自有视频走系统永久删除，回收站残留自动清理）。"
 }
