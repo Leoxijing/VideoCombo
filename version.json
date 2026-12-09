@@ -1,7 +1,7 @@
 {
-  "versionCode": 167,
-  "versionName": "1.7.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.6/VideoCombo-1.7.6.apk",
-  "sha256": "35f90bae13a8e9bd1a04315c35b9d07a39f741fed4bfbed1c09a68d3dc46cd34",
-  "notes": "纵轴改稳定档位+滞回，窗口匀速跟随，探针读数取真实采样值插值；数据更新更稳定清晰。"
+  "versionCode": 168,
+  "versionName": "1.7.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.7.7/VideoCombo-1.7.7.apk",
+  "sha256": "6cbe8f408f11eee418c462dc3d513f5b92492f0503e29e6b317651b38ceffb06",
+  "notes": "曲线窗口右边界匀速推进速率 dt×1000ms 调整为 dt×88ms，滚动更平缓。"
 }

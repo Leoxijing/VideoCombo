@@ -903,3 +903,8 @@
 - 范围：曲线数据更新稳定性优化——纵轴改离散档位 + 升/降滞回（NICE_MAXES / AXIS_HEADROOM / AXIS_UP_HOLD_MS / AXIS_DOWN_HOLD_MS），窗口右边界匀速跟随（WINDOW_CATCHUP_DIVISOR），探针读数改 trueWattsAt 真实采样值插值（替代 maxW × 曲线 y 反算），新增 niceLevelFor 助手。样式/数据结构/交互不变。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
 - 复核方法：核查 PowerCurveView.java 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-09 逐版本增量复核（v1.7.7）
+- 范围：PowerCurveView 窗口右边界匀速推进速率由 dt×1000ms 调整为 dt×88ms（新增 WINDOW_SCROLL_RATE_MS 常量），追平机制不变。纯项目自有代码修改，无新增 import、依赖、版权头或外部链接。
+- 复核方法：核查 PowerCurveView.java 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
