@@ -1,7 +1,7 @@
 {
-  "versionCode": 173,
-  "versionName": "1.8.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.2/VideoCombo-1.8.2.apk",
-  "sha256": "454d9db1b8edb79eb76a4836824e2ddb2a3aa5c8265020d3e000481e64a1c6c2",
-  "notes": "修复本地预览删除合成产物失败（FileProvider uri 折算为私有文件直删）；合成后分段拍摄时间对齐单视频分割规则；合成中间文件导出后自动清理，避免几十 GB 占用。"
+  "versionCode": 174,
+  "versionName": "1.8.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.3/VideoCombo-1.8.3.apk",
+  "sha256": "5acf1ac0d28a1e173fbd23da8ceec0fc62ef5b3fb4c093ef9bd0f20a4f304e7a",
+  "notes": "合成分割改为跨视频连续切段：前一段尾部不足的部分自动接上下一段视频开头继续切，按大小切段且不重新编码；不再生成几十 GB 中间文件，存储占用恢复正常。"
 }

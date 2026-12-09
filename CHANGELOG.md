@@ -4,6 +4,11 @@
 
 ---
 
+## v1.8.3 (versionCode 174)
+- 优化 多段合成分割改为「跨视频连续切段」：用 concat demuxer 把所选视频当作一条连续流，直接按大小换算的时长切段——前一段视频尾部不足一段的部分自动接上下一段视频的开头继续切（例：首段视频切 3G×3 后剩 1G，自动接第二段视频开头补满 3G，余下继续按 3G 切），全程 -c copy 不重新编码。
+- 优化 不再生成几十 GB 的 merged.mp4 中间文件：直接输出片段到 split_output 并导出相册，导出后立即清理；进程启动时也会清理上次中断残留的 merge_work 与半成品片段，APP 存储占用不再暴涨。
+- 加固 连续切段遇到 ffmpeg 兼容问题（如源编码差异过大）自动回退到「先无损拼接再切段」通道，保证功能可用；结果卡明确标注源视频未被修改。
+
 ## v1.8.2 (versionCode 173)
 - 修复 本地预览删除失败：合成产物走 FileProvider content uri，不是媒体库项，交给系统删除确认会抛「All requested items must be referenced by specific ID」。现按 file_paths.xml 白名单（merge_work/update/charge_export）把本应用 FileProvider uri 折算成私有文件直接删除，主页结果卡与播放页共用该通道。
 - 修复 合成后分段的拍摄时间：以第一段源视频的 DATE_TAKEN 为基准，按分段顺序累加各段实测时长写入 MediaStore.DATE_TAKEN，与单视频分割完全同一套规则；合成未超上限直接导出时也沿用该基准。
