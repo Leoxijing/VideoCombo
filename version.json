@@ -1,7 +1,7 @@
 {
-  "versionCode": 181,
-  "versionName": "1.9.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.0/VideoCombo-1.9.0.apk",
-  "sha256": "23fc54b9bac62dfea34e3c9debfe880694130b4f9a53cf83fdc73b5c9c3db33b",
-  "notes": "彻底清除删除后的回收站残片：同时清理 .trashed-* 与 .VID_* 点前缀隐藏文件及对应媒体库记录；清理页新增「回收站残片 / 隐藏残片」分类，可一次性勾选删除。"
+  "versionCode": 182,
+  "versionName": "1.9.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.1/VideoCombo-1.9.1.apk",
+  "sha256": "e0e9c052242da66cea452272ff870fd0839e870d7b846107052a63d3a217df55",
+  "notes": "新增「隐藏视频」页：扫描点开头的残留视频，带封面预览、连续播放与批量删除；清理原视频页恢复只列有分割记录的视频，并支持点条目预览。"
 }

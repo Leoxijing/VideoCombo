@@ -973,3 +973,13 @@
 - 范围：①MediaFiles 回收站残留清理加固——trashResiduesOf 同时识别 `.trashed-<到期>-<原名>` 与 `.<原名>`（点前缀隐藏副本），clearTrashedResidue 改为带 context 并重试 3 轮（应对 ROM 异步改名），逐条 dropRecordOf 清除改名后的媒体库记录；②DeleteActivity 残片全量扫描——scanTrashed 增加点前缀视频文件识别（videoExts 白名单），scan 取消「必须有分割记录」的短路并新增「回收站残片 / 隐藏残片」分类与排序。全部为项目自有代码与 Android SDK（MediaStore / File），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MediaFiles.kt、DeleteActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-10 逐版本增量复核（v1.9.1）
+- 范围：①新增 HiddenVideosActivity——递归扫描公共目录下点前缀视频文件（videoExts 白名单），列表展示第一帧封面 / 大小 / 所在目录 / 回收站或隐藏类型，支持全选批量永久删除；点击条目以整份列表为序列进入 PlayerActivity 连续播放；复用「所有文件访问」授权门控与 glassDialog 确认。②MainActivity 片段库新增「隐藏视频」入口，AndroidManifest 注册 activity；PlayerActivity.doDeleteGallery 支持绝对路径来源（隐藏视频页送的是路径而非 content uri）。全部为项目自有代码与 Android SDK（MediaMetadataRetriever / Environment），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 HiddenVideosActivity.kt、MainActivity.kt、PlayerActivity.kt、AndroidManifest.xml 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-10 逐版本增量复核（v1.9.1 追加）
+- 范围：DeleteActivity 收窄范围——恢复「无分割记录即返回」闸门、移除无关残片分类（残片交给 HiddenVideosActivity），并新增 playFrom 预览入口（以本页列表为播放序列跳转 PlayerActivity，返回后自动重扫）。全部为项目自有代码与 Android SDK，无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 DeleteActivity.kt 本版改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
