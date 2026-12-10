@@ -968,3 +968,8 @@
 - 范围：①MediaFiles.deleteUri 新增 deleteByAllFilesAccess——非自有媒体项在已获「所有文件访问」时直接删底层文件（DATA 列路径），再按 _ID 清媒体库记录并 MediaScannerConnection.scanFile 触发刷新，回收站残留（.trashed-*）一并清理，彻底绕开部分 ROM 会立即回 cancelled 的系统删除确认弹窗；②PlayerActivity.requestSystemDelete 把 content uri 统一折算为「带 _ID 的媒体库 uri」并记录发起失败的异常信息；onActivityResult 记录返回码。全部为项目自有代码与 Android SDK（Environment / MediaStore / MediaScannerConnection），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MediaFiles.kt、PlayerActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-10 逐版本增量复核（v1.9.0）
+- 范围：①MediaFiles 回收站残留清理加固——trashResiduesOf 同时识别 `.trashed-<到期>-<原名>` 与 `.<原名>`（点前缀隐藏副本），clearTrashedResidue 改为带 context 并重试 3 轮（应对 ROM 异步改名），逐条 dropRecordOf 清除改名后的媒体库记录；②DeleteActivity 残片全量扫描——scanTrashed 增加点前缀视频文件识别（videoExts 白名单），scan 取消「必须有分割记录」的短路并新增「回收站残片 / 隐藏残片」分类与排序。全部为项目自有代码与 Android SDK（MediaStore / File），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MediaFiles.kt、DeleteActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
