@@ -1,7 +1,7 @@
 {
-  "versionCode": 177,
-  "versionName": "1.8.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.6/VideoCombo-1.8.6.apk",
-  "sha256": "020d7f96b62e824794994c3a6cb99c16b2f8827c6fabbc5932da5751127a721c",
-  "notes": "修复分段拍摄时间显示成导出时刻：按段改写 MP4 容器 creation_time 为「源视频拍摄时间 + 累计时长」；拍摄时间基准改为媒体库 DATE_TAKEN，导出后回读复核。"
+  "versionCode": 178,
+  "versionName": "1.8.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.7/VideoCombo-1.8.7.apk",
+  "sha256": "974ad056d7f1890b78c60a68086d11e24c249d2b892599b02f8acc79cceca8a6",
+  "notes": "新增拍摄时间自动校验：分割/合成分段导出后逐段核对「计划时间 / 相册记录 / 文件容器」三者是否一致，不一致自动修正；结果卡可查看明细并随时重新校验。"
 }

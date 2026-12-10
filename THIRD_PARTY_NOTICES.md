@@ -953,3 +953,8 @@
 - 范围：①拍摄时间修复——MainActivity 新增 patchMp4CreationTime（自写的 MP4 box 遍历，仅改写 mvhd/tkhd/mdhd 的 creation_time/modification_time 定长字段，不触碰媒体数据、不重编码、不增加体积），在 splitConcatDirect / splitOne / 未超上限单文件导出三处按段调用；takenTimeMs 增加媒体库 uri 折算查询 DATE_TAKEN、带时区 creation_time 解析、文件修改时间兜底；exportParts 增加 DATE_TAKEN 回读复核与重写。②全部为项目自有代码 + Android SDK（MediaStore/DocumentsContract/RandomAccessFile），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MainActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-10 逐版本增量复核（v1.8.7）
+- 范围：①拍摄时间自检——MainActivity 新增 TimeCheck、selfCheckTakenTimes（逐段比对计划值 / 相册 DATE_TAKEN / 容器 creation_time，3 秒容差，不一致就地修正后复读）、containerTakenMs、albumTakenMs、parseContainerDate（把原 takenTimeMs 内的容器时间解析抽为单一函数，保证两处判定口径一致）；exportParts 末尾统一触发自检，结果存入 lastTimeChecks；report 结果卡新增校验结论行与「查看 / 重新校验拍摄时间」入口；showTimeCheckDialog（逐段明细 + 复制）与 recheckTakenTimes（工作线程重校验）。全部为项目自有代码与 Android SDK（MediaStore / MediaMetadataRetriever / ClipboardManager），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MainActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
