@@ -1,7 +1,7 @@
 {
-  "versionCode": 179,
-  "versionName": "1.8.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.8/VideoCombo-1.8.8.apk",
-  "sha256": "c3a2d4bedddccbde62e18327a874a5d43b2e1827c862a0a3939700f93fb3d955",
-  "notes": "切割/合成分割期间保持屏幕常亮，无任务时自动恢复息屏；合成分割的源视频纳入「清理原视频」；合成分割命名与普通切割统一（原名_partNNN.mp4）。"
+  "versionCode": 180,
+  "versionName": "1.8.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.9/VideoCombo-1.8.9.apk",
+  "sha256": "49357ff4fc776c1062869e56f333186711b8143c9ddb91e60a544eeab9d5207a",
+  "notes": "修复播放页删除本地视频无法完成：已获「所有文件访问」时直接删除底层文件并清理媒体库记录，不再依赖会被部分 ROM 立即取消的系统删除弹窗。"
 }

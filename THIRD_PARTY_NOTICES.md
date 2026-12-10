@@ -963,3 +963,8 @@
 - 范围：①切割期间阻止息屏——MainActivity 新增 updateKeepScreenOn（按 splitting / merging 状态 addFlags / clearFlags FLAG_KEEP_SCREEN_ON），在 startMerge、splitOne 起止、onResume 接入，无任务时立即恢复系统息屏。②合成源纳入清理页——新增 recordMergeSources（把合成用到的源片按 displayName + querySize 登记到 SplitRecords），startMerge 三条导出分支统一登记；DeleteActivity 文案补充「合成分割的源视频」。③合成命名统一——新增 mergeStem（取第一个源视频文件名套命名模板 + uniqueStem 去重），splitConcatDirect 与未超上限单文件导出改用它，splitOne 新增 nameOverride 参数（兼容模式中间文件 merged.mp4 不再当输出名）。全部为项目自有代码与 Android SDK（WindowManager / MediaStore），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MainActivity.kt、DeleteActivity.kt、SplitRecords 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-10 逐版本增量复核（v1.8.9）
+- 范围：①MediaFiles.deleteUri 新增 deleteByAllFilesAccess——非自有媒体项在已获「所有文件访问」时直接删底层文件（DATA 列路径），再按 _ID 清媒体库记录并 MediaScannerConnection.scanFile 触发刷新，回收站残留（.trashed-*）一并清理，彻底绕开部分 ROM 会立即回 cancelled 的系统删除确认弹窗；②PlayerActivity.requestSystemDelete 把 content uri 统一折算为「带 _ID 的媒体库 uri」并记录发起失败的异常信息；onActivityResult 记录返回码。全部为项目自有代码与 Android SDK（Environment / MediaStore / MediaScannerConnection），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MediaFiles.kt、PlayerActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
