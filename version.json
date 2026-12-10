@@ -1,7 +1,7 @@
 {
-  "versionCode": 178,
-  "versionName": "1.8.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.7/VideoCombo-1.8.7.apk",
-  "sha256": "974ad056d7f1890b78c60a68086d11e24c249d2b892599b02f8acc79cceca8a6",
-  "notes": "新增拍摄时间自动校验：分割/合成分段导出后逐段核对「计划时间 / 相册记录 / 文件容器」三者是否一致，不一致自动修正；结果卡可查看明细并随时重新校验。"
+  "versionCode": 179,
+  "versionName": "1.8.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.8/VideoCombo-1.8.8.apk",
+  "sha256": "c3a2d4bedddccbde62e18327a874a5d43b2e1827c862a0a3939700f93fb3d955",
+  "notes": "切割/合成分割期间保持屏幕常亮，无任务时自动恢复息屏；合成分割的源视频纳入「清理原视频」；合成分割命名与普通切割统一（原名_partNNN.mp4）。"
 }

@@ -958,3 +958,8 @@
 - 范围：①拍摄时间自检——MainActivity 新增 TimeCheck、selfCheckTakenTimes（逐段比对计划值 / 相册 DATE_TAKEN / 容器 creation_time，3 秒容差，不一致就地修正后复读）、containerTakenMs、albumTakenMs、parseContainerDate（把原 takenTimeMs 内的容器时间解析抽为单一函数，保证两处判定口径一致）；exportParts 末尾统一触发自检，结果存入 lastTimeChecks；report 结果卡新增校验结论行与「查看 / 重新校验拍摄时间」入口；showTimeCheckDialog（逐段明细 + 复制）与 recheckTakenTimes（工作线程重校验）。全部为项目自有代码与 Android SDK（MediaStore / MediaMetadataRetriever / ClipboardManager），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MainActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-10 逐版本增量复核（v1.8.8）
+- 范围：①切割期间阻止息屏——MainActivity 新增 updateKeepScreenOn（按 splitting / merging 状态 addFlags / clearFlags FLAG_KEEP_SCREEN_ON），在 startMerge、splitOne 起止、onResume 接入，无任务时立即恢复系统息屏。②合成源纳入清理页——新增 recordMergeSources（把合成用到的源片按 displayName + querySize 登记到 SplitRecords），startMerge 三条导出分支统一登记；DeleteActivity 文案补充「合成分割的源视频」。③合成命名统一——新增 mergeStem（取第一个源视频文件名套命名模板 + uniqueStem 去重），splitConcatDirect 与未超上限单文件导出改用它，splitOne 新增 nameOverride 参数（兼容模式中间文件 merged.mp4 不再当输出名）。全部为项目自有代码与 Android SDK（WindowManager / MediaStore），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MainActivity.kt、DeleteActivity.kt、SplitRecords 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
