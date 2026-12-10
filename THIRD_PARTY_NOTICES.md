@@ -948,3 +948,8 @@
 - 范围：①直读通道修复——MainActivity 新增 resolveReadablePath（媒体库 uri 折算 + DATA 列解析 + raw: documentId 解析 + 可读性校验，复用 MediaFiles.stateOf/localFileOf），startMerge 的 concat 清单改为写真实绝对路径，SAF 参数仅作个别源的占位；未超上限分支改为按原路径 runConcat 直接拼接导出。全部使用 Android SDK（MediaStore / DocumentsContract）与 ffmpeg-kit（既有依赖，已署名 LGPL-3.0），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MainActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-09 逐版本增量复核（v1.8.6）
+- 范围：①拍摄时间修复——MainActivity 新增 patchMp4CreationTime（自写的 MP4 box 遍历，仅改写 mvhd/tkhd/mdhd 的 creation_time/modification_time 定长字段，不触碰媒体数据、不重编码、不增加体积），在 splitConcatDirect / splitOne / 未超上限单文件导出三处按段调用；takenTimeMs 增加媒体库 uri 折算查询 DATE_TAKEN、带时区 creation_time 解析、文件修改时间兜底；exportParts 增加 DATE_TAKEN 回读复核与重写。②全部为项目自有代码 + Android SDK（MediaStore/DocumentsContract/RandomAccessFile），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MainActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

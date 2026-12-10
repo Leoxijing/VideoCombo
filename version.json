@@ -1,7 +1,7 @@
 {
-  "versionCode": 176,
-  "versionName": "1.8.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.5/VideoCombo-1.8.5.apk",
-  "sha256": "5fb098657804d51c0d5126f8f29030131555f40f60742bc01417a341420d2431",
-  "notes": "修复多段合成仍复制素材的问题：改为解析源视频在媒体库的真实路径直接交给 ffmpeg 连续切段（零复制、不产生中间文件），只有拿不到路径的源才用 SAF 参数占位。"
+  "versionCode": 177,
+  "versionName": "1.8.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.8.6/VideoCombo-1.8.6.apk",
+  "sha256": "020d7f96b62e824794994c3a6cb99c16b2f8827c6fabbc5932da5751127a721c",
+  "notes": "修复分段拍摄时间显示成导出时刻：按段改写 MP4 容器 creation_time 为「源视频拍摄时间 + 累计时长」；拍摄时间基准改为媒体库 DATE_TAKEN，导出后回读复核。"
 }
