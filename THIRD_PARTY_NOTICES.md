@@ -1003,3 +1003,8 @@
 - 范围：①Ui 新增 WCAG 对比度工具（relative luminance / ensureContrast）与按底色自适应的浅色文字色（toneGray/toneSub/toneBtn/toneAccent，按 base+night 缓存）；②夜间自定义主题的 title/accent/sub/btnText/deepAccent/primaryBtn 改用 Theme.soft 的绝对明度派生；③新增 Ui.drawable(context, resId)：按用户锁定的深浅色覆写 uiMode 后再取带 -night 限定符的资源，替换全项目 glass_btn / glass_card / bg_gradient 的取图点（MainActivity / HistoryActivity / HiddenVideosActivity / DeleteActivity / IntegrityActivity / ChargeHistoryActivity / LogActivity）；④MainActivity.primaryBtnBg 渐变起点改用 Ui.primaryBtn；⑤Ui.arrowChip 透明度 0x99→0xC0；⑥MediaFiles 残片扫描扩展为 trashDirsOf/allResiduesOf（逐级向上 6 层覆盖 .globalTrash 等跨目录回收站）。全部为项目自有代码与 Android SDK（android.graphics.Color 的 HSV 转换、android.content.res.Configuration、Context.createConfigurationContext），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 Ui.kt / MainActivity.kt / MediaFiles.kt 及六个页面的本版改动与依赖声明（新增 import 逐一比对 Android SDK 归属），无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-12 逐版本增量复核（v1.9.6）
+- 范围：①MainActivity 新增 `signatureMismatch(apk)`：用 `PackageManager.getPackageArchiveInfo(path, GET_SIGNING_CERTIFICATES)` 取待安装包签名，与 `getPackageInfo(packageName, GET_SIGNING_CERTIFICATES)` 取到的自身签名比对（`apkContentsSigners` 按 toCharsString 排序后比较），不一致则中止安装并给出处理办法；②InstallResultReceiver 新增顶层函数 `humanizeInstallFailure(raw)`，把 `PackageInstaller.EXTRA_STATUS_MESSAGE` 的技术原因映射为可操作文案，并写入 Prefs 由主页 onResume 弹窗；③Prefs 新增 installFail / clearInstallFail。
+- 依赖核查：仅使用 Android SDK（android.content.pm.PackageManager、PackageInstaller、android.content.pm.Signature），无新增第三方库、素材、版权头或外部链接。
+- 结论：**无未署名项**；本条为逐版本核查留痕。

@@ -1,7 +1,7 @@
 {
-  "versionCode": 186,
-  "versionName": "1.9.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.5/VideoCombo-1.9.5.apk",
-  "sha256": "b4a8453ab9c7b7abdf6885891c0d156e8f1e4fa7b7379be5ab231756ea77a552",
-  "notes": "莫奈取色/自定义主题的文字对比度整体校准：浅色辅助文字按实际底色自动加深到 WCAG AA（2.5:1→5.5~7.4:1），深色主标题不再发灰，锁定深浅色时背景与卡片按钮不再错配；跨目录系统回收站（DCIM/.globalTrash）残片一并彻底清除。"
+  "versionCode": 187,
+  "versionName": "1.9.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.6/VideoCombo-1.9.6.apk",
+  "sha256": "9af5ff844083af11093916e40971f67619461949fa90b08352656991b4e3bb72",
+  "notes": "应用内更新加固：安装前先校验签名，不一致时直接说明原因与处理办法；安装失败会把技术原因翻译成可照做的提示（签名不一致/版本降级/空间不足/安装包损坏/被安全策略拦截）。"
 }
