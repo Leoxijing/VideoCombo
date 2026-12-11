@@ -988,3 +988,8 @@
 - 范围：新增共享工具 VideoSort（统一排序偏好持久化到 Prefs.videoSortMode、统一拍摄时间读取与格式化、统一分段切换控件），五个视频入口（GalleryActivity / HiddenVideosActivity / DeleteActivity / HistoryActivity / StorageActivity）接入排序选项并在每条展示拍摄时间与文件大小。全部为项目自有代码与 Android SDK（MediaStore.DATE_TAKEN / MediaMetadataRetriever.METADATA_KEY_DATE / DateFormat），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 VideoSort.kt、Prefs.kt 及五个页面本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-11 逐版本增量复核（v1.9.3）
+- 范围：①Prefs 新增 video_sort_asc 全局方向偏好（默认 false=降序，保持旧行为）；②VideoSort 新增 asc/setAsc、通用有序比较器 comparator（空值 key<=0 恒排末尾、相同值按 tie 名称次级排序、方向只作用于非空值）、sortBar 改为字段按钮与方向按钮互不干扰；③五个视频入口（GalleryActivity / HiddenVideosActivity / DeleteActivity / HistoryActivity / StorageActivity）排序逻辑统一改用 comparator，DeleteActivity 抽取 sortedTargets 让 scan 与切换共用一套逻辑。全部为项目自有代码与 Android SDK（kotlin.collections.sortedWith / Comparator），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 VideoSort.kt、Prefs.kt 及五个页面本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。

@@ -1,7 +1,7 @@
 {
-  "versionCode": 183,
-  "versionName": "1.9.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.2/VideoCombo-1.9.2.apk",
-  "sha256": "eca5b54a4a814ea07d66442339f3689d94b524e8ac12fffb955dccec38cbac53",
-  "notes": "五个视频入口统一增加「按文件大小/按拍摄时间」排序，条目同时展示拍摄时间与文件大小，排序全应用生效且即时刷新。"
+  "versionCode": 184,
+  "versionName": "1.9.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.3/VideoCombo-1.9.3.apk",
+  "sha256": "76b3d6659e5744f61675b89d52174280d20b935463fdc96803ecf75d1ccbcbdc",
+  "notes": "所有排序方式支持升降序双向切换，字段与方向互不干扰、全应用共享；统一比较器处理空值与重复值，排序结果稳定可复现。"
 }
