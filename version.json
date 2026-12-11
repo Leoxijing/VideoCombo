@@ -1,7 +1,7 @@
 {
-  "versionCode": 184,
-  "versionName": "1.9.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.3/VideoCombo-1.9.3.apk",
-  "sha256": "76b3d6659e5744f61675b89d52174280d20b935463fdc96803ecf75d1ccbcbdc",
-  "notes": "所有排序方式支持升降序双向切换，字段与方向互不干扰、全应用共享；统一比较器处理空值与重复值，排序结果稳定可复现。"
+  "versionCode": 185,
+  "versionName": "1.9.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.4/VideoCombo-1.9.4.apk",
+  "sha256": "aae2f26e901b11e91a43cfc9b18e31cd5cdb3b36755750accff6ea33e98bff4a",
+  "notes": "重构统一永久删除内核：先删物理文件再清媒体库并多轮清除全部点前缀残片，覆盖所有删除入口，彻底不再移入系统回收站或留下隐藏文件。"
 }

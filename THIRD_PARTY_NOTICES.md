@@ -993,3 +993,8 @@
 - 范围：①Prefs 新增 video_sort_asc 全局方向偏好（默认 false=降序，保持旧行为）；②VideoSort 新增 asc/setAsc、通用有序比较器 comparator（空值 key<=0 恒排末尾、相同值按 tie 名称次级排序、方向只作用于非空值）、sortBar 改为字段按钮与方向按钮互不干扰；③五个视频入口（GalleryActivity / HiddenVideosActivity / DeleteActivity / HistoryActivity / StorageActivity）排序逻辑统一改用 comparator，DeleteActivity 抽取 sortedTargets 让 scan 与切换共用一套逻辑。全部为项目自有代码与 Android SDK（kotlin.collections.sortedWith / Comparator），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 VideoSort.kt、Prefs.kt 及五个页面本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-11 逐版本增量复核（v1.9.4）
+- 范围：①重构 MediaFiles 统一永久删除内核 deletePermanently——先 unlink 物理文件本体（绕过 MediaStore 的「移入回收站/改名」语义）、再按 _ID/DATA/DISPLAY_NAME 三路清媒体库记录、触发媒体扫描、多轮清除 .trashed-* 与 .<原名> 点前缀残片及其媒体库记录，最后校验本体与残片均不存在；②所有删除入口（Gallery/HiddenVideos/Delete/History/Storage/Player/MainActivity）统一收敛到该内核；③移除 MainActivity 与 PlayerActivity 的 createDeleteRequest 系统删除确认（=移入回收站语义），改为引导「所有文件访问」授权后由内核重试。全部为项目自有代码与 Android SDK（File.delete / MediaStore / MediaScannerConnection / Environment.isExternalStorageManager），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 MediaFiles.kt、MainActivity.kt、PlayerActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
