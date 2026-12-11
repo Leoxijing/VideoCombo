@@ -998,3 +998,8 @@
 - 范围：①重构 MediaFiles 统一永久删除内核 deletePermanently——先 unlink 物理文件本体（绕过 MediaStore 的「移入回收站/改名」语义）、再按 _ID/DATA/DISPLAY_NAME 三路清媒体库记录、触发媒体扫描、多轮清除 .trashed-* 与 .<原名> 点前缀残片及其媒体库记录，最后校验本体与残片均不存在；②所有删除入口（Gallery/HiddenVideos/Delete/History/Storage/Player/MainActivity）统一收敛到该内核；③移除 MainActivity 与 PlayerActivity 的 createDeleteRequest 系统删除确认（=移入回收站语义），改为引导「所有文件访问」授权后由内核重试。全部为项目自有代码与 Android SDK（File.delete / MediaStore / MediaScannerConnection / Environment.isExternalStorageManager），无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 MediaFiles.kt、MainActivity.kt、PlayerActivity.kt 本版全部改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-12 逐版本增量复核（v1.9.5）
+- 范围：①Ui 新增 WCAG 对比度工具（relative luminance / ensureContrast）与按底色自适应的浅色文字色（toneGray/toneSub/toneBtn/toneAccent，按 base+night 缓存）；②夜间自定义主题的 title/accent/sub/btnText/deepAccent/primaryBtn 改用 Theme.soft 的绝对明度派生；③新增 Ui.drawable(context, resId)：按用户锁定的深浅色覆写 uiMode 后再取带 -night 限定符的资源，替换全项目 glass_btn / glass_card / bg_gradient 的取图点（MainActivity / HistoryActivity / HiddenVideosActivity / DeleteActivity / IntegrityActivity / ChargeHistoryActivity / LogActivity）；④MainActivity.primaryBtnBg 渐变起点改用 Ui.primaryBtn；⑤Ui.arrowChip 透明度 0x99→0xC0；⑥MediaFiles 残片扫描扩展为 trashDirsOf/allResiduesOf（逐级向上 6 层覆盖 .globalTrash 等跨目录回收站）。全部为项目自有代码与 Android SDK（android.graphics.Color 的 HSV 转换、android.content.res.Configuration、Context.createConfigurationContext），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 Ui.kt / MainActivity.kt / MediaFiles.kt 及六个页面的本版改动与依赖声明（新增 import 逐一比对 Android SDK 归属），无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
