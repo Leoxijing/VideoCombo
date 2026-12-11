@@ -1,7 +1,7 @@
 {
-  "versionCode": 182,
-  "versionName": "1.9.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.1/VideoCombo-1.9.1.apk",
-  "sha256": "e0e9c052242da66cea452272ff870fd0839e870d7b846107052a63d3a217df55",
-  "notes": "新增「隐藏视频」页：扫描点开头的残留视频，带封面预览、连续播放与批量删除；清理原视频页恢复只列有分割记录的视频，并支持点条目预览。"
+  "versionCode": 183,
+  "versionName": "1.9.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.2/VideoCombo-1.9.2.apk",
+  "sha256": "eca5b54a4a814ea07d66442339f3689d94b524e8ac12fffb955dccec38cbac53",
+  "notes": "五个视频入口统一增加「按文件大小/按拍摄时间」排序，条目同时展示拍摄时间与文件大小，排序全应用生效且即时刷新。"
 }

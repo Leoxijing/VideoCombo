@@ -983,3 +983,8 @@
 - 范围：DeleteActivity 收窄范围——恢复「无分割记录即返回」闸门、移除无关残片分类（残片交给 HiddenVideosActivity），并新增 playFrom 预览入口（以本页列表为播放序列跳转 PlayerActivity，返回后自动重扫）。全部为项目自有代码与 Android SDK，无新增第三方库、素材、版权头或外部链接。
 - 复核方法：核查 DeleteActivity.kt 本版改动与依赖声明，无新增第三方引用。
 - 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-11 逐版本增量复核（v1.9.2）
+- 范围：新增共享工具 VideoSort（统一排序偏好持久化到 Prefs.videoSortMode、统一拍摄时间读取与格式化、统一分段切换控件），五个视频入口（GalleryActivity / HiddenVideosActivity / DeleteActivity / HistoryActivity / StorageActivity）接入排序选项并在每条展示拍摄时间与文件大小。全部为项目自有代码与 Android SDK（MediaStore.DATE_TAKEN / MediaMetadataRetriever.METADATA_KEY_DATE / DateFormat），无新增第三方库、素材、版权头或外部链接。
+- 复核方法：核查 VideoSort.kt、Prefs.kt 及五个页面本版全部改动与依赖声明，无新增第三方引用。
+- 结论：未引入新的第三方代码、库、素材或需署名的随包组件，**无未署名项**；本条为逐版本核查留痕。
