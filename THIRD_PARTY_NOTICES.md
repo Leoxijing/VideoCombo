@@ -1008,3 +1008,8 @@
 - 范围：①MainActivity 新增 `signatureMismatch(apk)`：用 `PackageManager.getPackageArchiveInfo(path, GET_SIGNING_CERTIFICATES)` 取待安装包签名，与 `getPackageInfo(packageName, GET_SIGNING_CERTIFICATES)` 取到的自身签名比对（`apkContentsSigners` 按 toCharsString 排序后比较），不一致则中止安装并给出处理办法；②InstallResultReceiver 新增顶层函数 `humanizeInstallFailure(raw)`，把 `PackageInstaller.EXTRA_STATUS_MESSAGE` 的技术原因映射为可操作文案，并写入 Prefs 由主页 onResume 弹窗；③Prefs 新增 installFail / clearInstallFail。
 - 依赖核查：仅使用 Android SDK（android.content.pm.PackageManager、PackageInstaller、android.content.pm.Signature），无新增第三方库、素材、版权头或外部链接。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-12 逐版本增量复核（v1.9.7）
+- 范围：MediaFiles.trashDirsOf(f) 在原有「源文件祖先链逐级向上找回收站」的基础上，追加存储根（Environment.getExternalStorageDirectory / /storage/emulated/0 / /sdcard）下各已知回收站位置，重点纳入 HyperOS 固定全局回收站 `<root>/DCIM/.globalTrash`；改用 LinkedHashMap 按绝对路径去重，allResiduesOf/clearResidues/删除校验自动受益。未改任何对外签名。
+- 依赖核查：仅使用 Android SDK（android.os.Environment、java.io.File、java.util.LinkedHashMap/ArrayList），无新增第三方库、素材、版权头或外部链接。
+- 结论：**无未署名项**；本条为逐版本核查留痕。

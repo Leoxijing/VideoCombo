@@ -1,7 +1,7 @@
 {
-  "versionCode": 187,
-  "versionName": "1.9.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.6/VideoCombo-1.9.6.apk",
-  "sha256": "9af5ff844083af11093916e40971f67619461949fa90b08352656991b4e3bb72",
-  "notes": "应用内更新加固：安装前先校验签名，不一致时直接说明原因与处理办法；安装失败会把技术原因翻译成可照做的提示（签名不一致/版本降级/空间不足/安装包损坏/被安全策略拦截）。"
+  "versionCode": 188,
+  "versionName": "1.9.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.7/VideoCombo-1.9.7.apk",
+  "sha256": "8b443ae392af7661db28b35395903a2b062c1942f4baa782271bb1a61cf307dc",
+  "notes": "修复从 Movies/Download/Pictures 等目录删除的视频残片滞留在 DCIM/.globalTrash 而被隐藏视频页重新扫出的问题：回收站扫描纳入全局固定位置并按绝对路径去重。"
 }
