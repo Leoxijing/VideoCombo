@@ -1,7 +1,7 @@
 {
-  "versionCode": 190,
-  "versionName": "1.9.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.9/VideoCombo-1.9.9.apk",
-  "sha256": "446d7ba67a831cbc5389209046a7d74af67635255c75bd3abea2608eb2715a8e",
-  "notes": "「隐藏视频」页按来源拆成「系统回收站」与「隐藏文件」两组，各自显示数量与占用并可「全选本组」一键清理，解决在本地视频预览删完视频后仍看到同名条目、误以为没删干净的问题；总数统计单列回收站占用（如「回收站 15 个 / 141.5M」）。真机复核删除内核无误：DCIM、Pictures 子目录、300MB 大文件删除后均无任何残片。"
+  "versionCode": 191,
+  "versionName": "2.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.0/VideoCombo-2.0.apk",
+  "sha256": "3b3aa2b692f02c0a54e15b3efabee2b51d251c0e19c920788a59ca451c99d3e9",
+  "notes": "「片段库」六个界面统一排版：新增全库唯一栅格（左右内边距 18dp、内容最大 560dp 居中、卡片间距 10dp、分组间距 22dp、列表首尾留白），四级文字体系（主标题 20sp / 区块标题 15sp / 正文 13.5sp / 辅助 12sp），卡片统一 16:9 缩略图 + 16dp 圆角 + 1dp 描边 + 2 行标题 + 固定位置元信息；列表首尾与分组之间留出呼吸间距，所有操作命中区不小于 48dp；空态/加载/异常三态均为图形化排版。仅改视觉层，排序、扫描、删除与点击逻辑未动。"
 }

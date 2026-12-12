@@ -1023,3 +1023,9 @@
 - 范围：①MediaFiles 把回收站目录名抽为 `trashNames` 常量并新增公开方法 `trashDirPaths()`，供扫描侧判断条目是否位于系统回收站目录，原有 `trashDirsOf()` 改为复用同一常量；②HiddenVideosActivity 的 `Item` 增加 `inTrash` 字段，`scan()` 标记回收站来源，`render()` 拆分为「系统回收站」与「隐藏文件」两组并抽出 `groupHeader()` / `itemRow()`，`playFrom()` 改为按 Item 定位索引。新增 import `android.graphics.Typeface`（Android SDK）。未改任何对外签名。
 - 依赖核查：新增 import 全部来自 Android SDK / Kotlin 标准库，无新增第三方库、素材、版权头或外部链接。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-13 逐版本增量复核（v2.0）
+- 范围：①Ui.kt 新增 `Grid` 栅格令牌（maxContent 560 / side 18 / gap 10 / groupGap 22 / listTop 6 / listBottom 28 / cardPad 12 / touch 48 / thumbAspect 16:9）与 `sidePad()` / `thumbHeight()` / `libCard()` / `libThumb()`；②新增四级文字角色 `textPage()` / `textSection()` / `textBody()` / `textMeta()`，`emptyState()` 增加 `tone` 参数并新增 `loadingState()` / `errorState()`；③GalleryActivity、HistoryActivity、HiddenVideosActivity、StorageActivity、DeleteActivity、MainActivity 二级菜单改用上述令牌与组件，仅调整布局与样式，未改任何数据查询、排序、扫描、删除与点击逻辑。新增 import：`android.widget.ProgressBar`（以全限定名使用）、`android.graphics.drawable.GradientDrawable`，均来自 Android SDK。
+- 依赖核查：无新增第三方库、字体、图标或位图素材；所有缩略图/图标仍为项目原有资源。
+- 设计参考：栅格与触控尺度参考 Google Material Design 3 公开规范（https://m3.material.io ，文档 CC BY 4.0），仅借鉴原则，未复制其代码或素材。
+- 结论：**无未署名项**；本条为逐版本核查留痕。

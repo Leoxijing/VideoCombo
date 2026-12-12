@@ -1,4 +1,4 @@
-# 三重奏 <img alt="version" src="https://img.shields.io/badge/v1.9.9-190-blue?style=flat-square">
+# 三重奏 <img alt="version" src="https://img.shields.io/badge/v2.0-191-blue?style=flat-square">
 
 **视频无损分割 + 充电监控 + 小米背屏面板**，一个 APP，统一主题与功能入口。
 
@@ -34,6 +34,8 @@
 <summary>署名与声明</summary>
 
 第三方组件、参考机制与逐版本核查记录见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+「片段库」界面栅格（8dp 基准间距、48dp 最小触控目标、四级文字层级）参考 **Google Material Design 3** 的公开设计规范（https://m3.material.io ，文档授权 CC BY 4.0），仅借鉴设计原则，未引用其代码、字体或图标素材；本项目排版实现全部自研。
 
 纯免费，仅供个人使用，不做任何商用。
 
