@@ -1013,3 +1013,8 @@
 - 范围：MediaFiles.trashDirsOf(f) 在原有「源文件祖先链逐级向上找回收站」的基础上，追加存储根（Environment.getExternalStorageDirectory / /storage/emulated/0 / /sdcard）下各已知回收站位置，重点纳入 HyperOS 固定全局回收站 `<root>/DCIM/.globalTrash`；改用 LinkedHashMap 按绝对路径去重，allResiduesOf/clearResidues/删除校验自动受益。未改任何对外签名。
 - 依赖核查：仅使用 Android SDK（android.os.Environment、java.io.File、java.util.LinkedHashMap/ArrayList），无新增第三方库、素材、版权头或外部链接。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-12 逐版本增量复核（v1.9.8）
+- 范围：①App.kt 新增 Application.ActivityLifecycleCallbacks 统计「本应用主屏 Activity 是否 resumed」，以区分用户是否在其他应用（如游戏）主屏；②RearScreen.cameraSessionViaShell() 在该状态且面板在屏、摄像头未占用时跳过 `dumpsys activity activities` 探测，其余后台场景 8 秒内复用上次结果；③RearScreen.attempt() 在面板已可见时跳过心跳式跨屏 `am start`；④local.properties 的 sdk.dir 改为 ASCII 别名 `D:/VCTool/sdk`。未改任何对外签名。
+- 依赖核查：新增 import 全部来自 Android SDK / Kotlin 标准库（android.app.Activity、android.app.Application.ActivityLifecycleCallbacks、android.os.Bundle），无新增第三方库、素材、版权头或外部链接。
+- 结论：**无未署名项**；本条为逐版本核查留痕。

@@ -1,7 +1,7 @@
 {
-  "versionCode": 188,
-  "versionName": "1.9.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.7/VideoCombo-1.9.7.apk",
-  "sha256": "8b443ae392af7661db28b35395903a2b062c1942f4baa782271bb1a61cf307dc",
-  "notes": "修复从 Movies/Download/Pictures 等目录删除的视频残片滞留在 DCIM/.globalTrash 而被隐藏视频页重新扫出的问题：回收站扫描纳入全局固定位置并按绝对路径去重。"
+  "versionCode": 189,
+  "versionName": "1.9.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v1.9.8/VideoCombo-1.9.8.apk",
+  "sha256": "de1c93fbab8e55153200630f69ffd0ae3f3087154d8cd1b0f0a37814f6c59dc0",
+  "notes": "优化主屏玩游戏时的触控跟手度：背屏面板已在屏时不再每 4 秒执行 dumpsys 相机探测、每 8 秒执行跨屏 am start 心跳，避免 system_server 抢占与跨 display 启动抢焦点造成点击滑动延迟；修正目录整理后 local.properties 的 SDK 路径。"
 }

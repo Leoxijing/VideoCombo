@@ -4,6 +4,10 @@
 
 ---
 
+## v1.9.8 (versionCode 189)
+- 优化 主屏玩游戏等场景下点击、滑动偶发发涩：背屏面板已正常在屏且主屏由其他应用占用时，不再每 4 秒通过 Shizuku 执行 `dumpsys activity activities` 相机探测，也不再每 8 秒执行一次跨屏 `am start` 心跳，避免 system_server 被反复占用与跨 display 启动短暂抢焦点造成的触控延迟抖动；摄像头真正打开仍由 CameraManager 占用回调即时让出背屏，相机避让与背屏常驻显示不受影响。
+- 修复 项目目录重新分类后 Android 工程的 `local.properties` 仍指向旧工具链路径，导致找不到 Android SDK：统一改用 ASCII 别名 `D:/VCTool/sdk`，中文路径与目录搬迁都不再影响构建。
+
 ## v1.9.7 (versionCode 188)
 - 修复 在「本地视频预览」删除 Movies/Download/Pictures 等目录下的视频后，残片仍被「隐藏视频」页扫出：早先回收站扫描只沿被删文件的祖先目录逐级查找，而 HyperOS 把任意目录删除的视频统一改名进固定的 `DCIM/.globalTrash`，跨目录时漏扫。本次将存储根下所有已知全局回收站位置（含 `DCIM/.globalTrash`）纳入扫描并按绝对路径去重，删除与校验同时覆盖。
 
