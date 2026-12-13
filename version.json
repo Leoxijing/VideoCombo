@@ -1,7 +1,7 @@
 {
-  "versionCode": 193,
-  "versionName": "2.0.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.0.2/VideoCombo-2.0.2.apk",
-  "sha256": "28758b8aeb533bdf6c8f8000cf045864d574f2d4064dd25cb9ef4cad402548f4",
-  "notes": "修复 更新提醒收不到：上一版把版本号改回三段式时没有递增 versionCode，v2.1 与 v2.0.1 同为 192，已装过前者的设备被判定为「已是最新」，更新横条永远不出现；本版 versionCode 提到 193。修复 多源 versionCode 相同时可能选中 CDN 缓存：jsDelivr 曾缓存已撤回的 v2.1 条目，其下载地址指向已删除的 Release；现在同版本号时按 raw 主源优先，并把版本名纳入一致性校验。优化 静默检测补漏：启动瞬间无网会让整轮检测无声失败，现在回前台且距上次检测超过 10 分钟会再查一次。优化 双摄圆环按定位图实拍校准：镜头圆心实测约 (150,152)/(150,447)、外缘半径约 132px，旧参数半径仅 121px 导致整圈藏在镜头玻璃下；现在环完整套住镜头，两环间隙 31px。"
+  "versionCode": 194,
+  "versionName": "2.0.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.0.3/VideoCombo-2.0.3.apk",
+  "sha256": "ecc2bcec6236e200c14847164d7cb3d77caf7a05590db24062e6d74e6b8f4be9",
+  "notes": "优化 背屏双摄圆环放大到两环相切：半径不再取「竖条宽度×0.446」，改为「(下环心−上环心)/2 − 半个描边」，上下两环外缘正好紧挨（本机 R 132px → 142px，两环间空隙 31px → 0），并用屏幕四边兜底防止出界。圆心沿用 v2.0.2 实拍校准比例，环上配色、映射、流光与右侧数据全部未动。"
 }
