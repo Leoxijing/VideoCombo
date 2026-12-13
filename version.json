@@ -2,6 +2,6 @@
   "versionCode": 192,
   "versionName": "2.1",
   "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1/VideoCombo-2.1.apk",
-  "sha256": "f816afe5cad8e9778a4f96ba740267561de715a7925093d5f2b2cb1cc419d695",
+  "sha256": "cf9c9f273d1a0ae5410211f2d1ed69a9b961695c031b9f478d7a4059a802af1a",
   "notes": "背屏新增「双摄圆环」：上环电量（12 点顺时针，满圈 100%）、下环左侧电池温度（自 6 点沿左侧向上，20~55℃ 映射半圈，43℃ 起转琥珀、48℃ 起转警示红）、下环右侧充电功率（自 6 点沿右侧向上，0~100W 开平方映射）。圆环几何按背屏挖孔区推算并夹取在竖条内；数值改真实时间插值，充电时电量环高光循环、拔电即停。右侧功率、数据栅格与全部采样统计逻辑未改。"
 }
