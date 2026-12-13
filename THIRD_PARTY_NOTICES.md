@@ -1035,3 +1035,9 @@
 - 另：本版新增「背屏定位图」开关（`Prefs.rearCalibEnabled`）与 `CalibView` 覆盖层（坐标网格 + 当前圆环几何，Canvas 自绘），以及 `ChargeActivity` 的一行设置项；全部为项目自有代码，无新增 import、依赖或素材。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
 
+### 2026-12-13 逐版本增量复核（v2.0.2）
+- 范围：只改更新检查链路。`UpdateManager` 的 `SourceProbe` 增加 `versionName` 字段（同 versionCode 时参与多源一致性校验），新增 `priorityOf()` 按 `UPDATE_URLS` 顺序选源（raw 主源优先，避免选中 CDN 里已撤回发布、下载地址失效的旧条目），`readInfo` 结果增加 versionCode 回校验；`MainActivity` 增加 `lastSilentCheckAt` 与回前台 10 分钟限频的静默补检，静默检测在已有待提示版本时直接跳过。
+- 另：`RearScreenActivity` 只调整 `DualRingView` 的三个几何比例常量（环心 x、环半径、上下环心 y），未新增绘制逻辑与依赖。
+- 依赖核查：未新增任何 import、第三方库、字体、图标、位图素材或外部链接；网络仍用平台自带 `HttpURLConnection`，解析仍用平台 `org.json`。
+- 结论：**无未署名项**；本条为逐版本核查留痕。
+
