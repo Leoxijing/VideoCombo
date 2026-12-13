@@ -1029,8 +1029,9 @@
 - 依赖核查：无新增第三方库、字体、图标或位图素材；所有缩略图/图标仍为项目原有资源。
 - 设计参考：栅格与触控尺度参考 Google Material Design 3 公开规范（https://m3.material.io ，文档 CC BY 4.0），仅借鉴原则，未复制其代码或素材。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
-### 2026-12-13 逐版本增量复核（v2.1）
+### 2026-12-13 逐版本增量复核（v2.0.1）
 - 范围：RearScreenActivity 背屏面板左侧圆环重写——原 `BatteryRingView`（沿摄像头竖条画整圈圆角矩形路径、PathMeasure 分段、充电流光）整体替换为 `DualRingView`：上环电量、下环左侧温度、下环右侧功率三路 Canvas 圆弧，环心与半径按 `Display.cutout` 挖孔矩形推算（本机 0,0-296,596）并夹取在竖条内，绘制值改由 wall-clock 帧间插值。同时移除 `android.graphics.Path`、`android.graphics.drawable.GradientDrawable` 两个已不再使用的 import；未新增任何 import、依赖或资源。右侧功率、数据栅格与采样统计逻辑未改。
 - 依赖核查：无新增第三方库、字体、图标、位图素材或外部链接；圆弧、光晕、配色全部由项目自有代码绘制，无第三方绘制库（未使用 MPAndroidChart 等）。
+- 另：本版新增「背屏定位图」开关（`Prefs.rearCalibEnabled`）与 `CalibView` 覆盖层（坐标网格 + 当前圆环几何，Canvas 自绘），以及 `ChargeActivity` 的一行设置项；全部为项目自有代码，无新增 import、依赖或素材。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
 
