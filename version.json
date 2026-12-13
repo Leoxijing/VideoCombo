@@ -1,7 +1,7 @@
 {
-  "versionCode": 198,
-  "versionName": "2.0.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.0.7/VideoCombo-2.0.7.apk",
-  "sha256": "78af08cad8c2ef9dc7e5c25f815252eb24bc5209030fa31e26067101afe34748",
-  "notes": "新增 首页「背屏」分类卡，背屏投放/背屏预览（定位图）两行从能量中枢收拢到该卡二级菜单。新增 背屏效果预览：总开关统一控制，开启后背屏以演示数据逐个点亮所选灯效，关闭恢复实时数据；电量环/充电绿点/温度正常/超温红闪/低温蓝闪/功率环/定位网格共 8 项独立开关，温度三档互斥。预览只叠加在灯效层，不动采样/会话/右侧读数。"
+  "versionCode": 199,
+  "versionName": "2.0.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.0.8/VideoCombo-2.0.8.apk",
+  "sha256": "f08c270abb539b2d4bd21227e6b390c9e48462fe4d288c1cc83e31ef955c6003",
+  "notes": "优化 背屏设置开关改为 iOS 风格拨动开关（轨道+白色滑块，220ms 缓动），点名称/说明/开关统一为整行单一点击，不再双触冲突。优化 效果预览总开关门控：关闭时全部分项同步关闭并置灰不可点，重新打开恢复默认灯效。修复 互斥切换后统一刷新全部开关行，温度三档（正常/超温红闪/低温蓝闪）互斥关闭的另两行 UI 同步更新。"
 }

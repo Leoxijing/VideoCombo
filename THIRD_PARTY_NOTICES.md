@@ -1065,3 +1065,8 @@
 - 范围：① `Prefs` 新增背屏效果预览总开关与分项 bitmask 常量/读写；② `MainActivity` 首页新增「背屏」分类卡，`openSubMenu` 条目改为 Any 并新增 SwitchEntry 开关行与 `buildSwitchTile`/`buildRearMenuEntries`；③ `ChargeActivity` 移除能量中枢里背屏投放/定位图两行及其状态胶囊字段与刷新方法；④ `RearScreenActivity.DualRingView.setValues` 增加掩码参数、onDraw 绿点受 dotsEnabled 控制、`refresh()` 预览模式注入演示数据。
 - 依赖核查：未新增任何 import 语句、第三方库、字体、图标、位图素材或外部链接；开关行仍用平台 `TextView`/`ImageView`/`GradientDrawable` 自绘，图标复用已有 `R.drawable.*` 资源。位运算为 Kotlin 标准库。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-13 逐版本增量复核（v2.0.8）
+- 范围：仅 `MainActivity`——`SwitchEntry` 增加 `enabled` 门控；`buildSwitchTile` 由文字状态胶囊改为 iOS 拨动开关（`FrameLayout` + 两个 `View` + `GradientDrawable`，`ValueAnimator` 驱动 thumb 平移与 track 颜色 `lerp`），整行单一 `OnClickListener`；`buildRearMenuEntries` 总开关联动清空/恢复 mask、分项开关增 `enabled` 守卫；`openSubMenu` 收集刷新闭包统一重绘。
+- 依赖核查：未新增任何 import（`ValueAnimator`/`DecelerateInterpolator`/`Color`/`FrameLayout`/`View`/`GradientDrawable`/`ViewOutlineProvider` 均为已导入或平台/android.graphics 全限定调用）、无第三方库、字体、图标、位图素材或外部链接；开关完全由平台 View 与 Drawable 自绘。
+- 结论：**无未署名项**；本条为逐版本核查留痕。
