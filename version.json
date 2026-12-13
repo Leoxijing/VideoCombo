@@ -1,7 +1,7 @@
 {
-  "versionCode": 197,
-  "versionName": "2.0.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.0.6/VideoCombo-2.0.6.apk",
-  "sha256": "4ba765062e57200e22dc3fde52b65ad755bf2ad20117ae11d9a1fa4818c38d96",
-  "notes": "优化 充电动画改为三个绿色亮点：沿电量环等分 120° 匀速旋转（2.4s/圈），只在环上叠亮点；取消拖尾与渐隐，亮点为实心圆（外光晕+偏白亮核），副屏掉帧也不会拖影断续。优化 电量填充色回归主题，充电时不再整体转绿，只由亮点表达充电状态。优化 双摄圈整体提亮：三路圆弧只抬明度（HSV V×1.10+0.03、S×0.90）色相不变，灰轨 12%→18%、光晕 46→56，深底更清晰。"
+  "versionCode": 198,
+  "versionName": "2.0.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.0.7/VideoCombo-2.0.7.apk",
+  "sha256": "78af08cad8c2ef9dc7e5c25f815252eb24bc5209030fa31e26067101afe34748",
+  "notes": "新增 首页「背屏」分类卡，背屏投放/背屏预览（定位图）两行从能量中枢收拢到该卡二级菜单。新增 背屏效果预览：总开关统一控制，开启后背屏以演示数据逐个点亮所选灯效，关闭恢复实时数据；电量环/充电绿点/温度正常/超温红闪/低温蓝闪/功率环/定位网格共 8 项独立开关，温度三档互斥。预览只叠加在灯效层，不动采样/会话/右侧读数。"
 }

@@ -1060,3 +1060,8 @@
 - 范围：仍只改 `RearScreenActivity` 的 `DualRingView`——充电动画由「SweepGradient 彗星流光」改为 `drawChargeDots()`：三个绿色亮点沿电量环等分 120° 匀速旋转，实心圆（外光晕 + 偏白亮核），无拖尾、无渐变；删除 `flowShader()`/`flowShaderRef`/`flowShaderTail`/`flowMatrix`/`chargeFade`/`battColorTween` 与 `chargeGreen` 常量，电量填充色回归主题 `batteryColor`；新增 `ringBright()` 用平台 `android.graphics.Color.colorToHSV/HSVToColor` 提亮三路圆弧（色相不变），轨道透明度 12%→18%。
 - 依赖核查：未新增任何 import 语句（`Color` 早已在文件头导入，`Math.toRadians` 来自 JDK `java.lang`）、无第三方库、字体、图标、位图素材或外部链接；圆弧仍由平台 `Canvas.drawArc` 自绘，亮点为 `Canvas.drawCircle`。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-13 逐版本增量复核（v2.0.7）
+- 范围：① `Prefs` 新增背屏效果预览总开关与分项 bitmask 常量/读写；② `MainActivity` 首页新增「背屏」分类卡，`openSubMenu` 条目改为 Any 并新增 SwitchEntry 开关行与 `buildSwitchTile`/`buildRearMenuEntries`；③ `ChargeActivity` 移除能量中枢里背屏投放/定位图两行及其状态胶囊字段与刷新方法；④ `RearScreenActivity.DualRingView.setValues` 增加掩码参数、onDraw 绿点受 dotsEnabled 控制、`refresh()` 预览模式注入演示数据。
+- 依赖核查：未新增任何 import 语句、第三方库、字体、图标、位图素材或外部链接；开关行仍用平台 `TextView`/`ImageView`/`GradientDrawable` 自绘，图标复用已有 `R.drawable.*` 资源。位运算为 Kotlin 标准库。
+- 结论：**无未署名项**；本条为逐版本核查留痕。
