@@ -1051,3 +1051,7 @@
 - 依赖核查：未新增 import（`SystemClock`/`pow` 均以全限定名或纯算术实现）、无第三方库、字体、图标、位图素材或外部链接；圆弧仍由平台 `Canvas.drawArc` 自绘。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
 
+### 2026-12-13 逐版本增量复核（v2.0.5）
+- 范围：仍只改 `RearScreenActivity` 的 `DualRingView`——温度环量程由「本次会话上下限」改为固定 30~45℃，新增文件级 `private enum TempBand`（Kotlin 不允许在 inner class 内定义 enum）与 `tempPalette()`/`tempFlashDim()`：越界时整半圈点亮并按余弦包络呼吸；`arc()` 增加 `dim` 亮度系数，主弧与光晕同比缩放；新增 `ColorTween`（300ms smoothstep）为温度弧与电量环做颜色过渡；`drawFlow()` 改名 `drawChargeFlow()`，改为沿整圈匀速转动的 SweepGradient 彗星并新增 `chargeFade` 淡入淡出；`setValues` 去掉温度上下限两个参数，`refresh()` 移除会话温度极值统计。
+- 依赖核查：未新增任何 import 语句、第三方库、字体、图标、位图素材或外部链接（`kotlin.math.cos`/`PI` 为 Kotlin 标准库全限定调用，与在用的 `kotlin.math.sqrt` 同源）；圆弧仍由平台 `Canvas.drawArc` 自绘，流光仍用平台 `SweepGradient`。
+- 结论：**无未署名项**；本条为逐版本核查留痕。
