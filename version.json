@@ -2,6 +2,6 @@
   "versionCode": 195,
   "versionName": "2.0.4",
   "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.0.4/VideoCombo-2.0.4.apk",
-  "sha256": "a3155e6e629b048f0d1155109c043e6ac51e6d02ded822595cbc81aee84040da",
+  "sha256": "a753db840937cb4646abd2806fb8f4a7e427ffbc682d3a56fb88ce28ce1b1e0a",
   "notes": "优化 电量环流光保留并搬到上环重做：沿已点亮区间循环推进的彗星高光（头部亮白、尾巴 t³ 渐隐回电量绿 + 同色光晕），充电时流动、拔电即停。优化 圆环进度动画改按真实时间驱动（easeInOutCubic 补间 + 16ms 自驱重绘），启动/变化/收尾都连续平滑，副屏掉帧也不跳变、不跳过中间进度、不停在中间态。优化 量程改为本次会话实测极值：功率环峰值取会话功率峰值，温度环取会话温度下限峰值~上限峰值（单读数时给 4℃ 最小跨度）。"
 }
