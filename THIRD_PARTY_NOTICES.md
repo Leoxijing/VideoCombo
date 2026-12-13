@@ -1046,3 +1046,8 @@
 - 依赖核查：未新增任何 import、第三方库、字体、图标、位图素材或外部链接；圆弧仍由平台 `Canvas.drawArc` 自绘。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
 
+### 2026-12-13 逐版本增量复核（v2.0.4）
+- 范围：只改 `RearScreenActivity` 背屏面板的圆环绘制——`DualRingView` 新增 `Tween`（wall-clock + easeInOutCubic 补间）、`ticker`（16ms 自驱重绘）、`drawFlow()`（上环彗星流光，10 段渐隐短弧 + 同色光晕 + `mixColor()` 两色插值），并把流光的 `ValueAnimator` 换成 wall-clock 相位；`setValues` 增加温度上下限与会话功率峰值三个量程参数；`refresh()` 增加会话级温度上下限统计（随 `ChargeDataStore.sessionStartMs` 复位）。未新增任何依赖。
+- 依赖核查：未新增 import（`SystemClock`/`pow` 均以全限定名或纯算术实现）、无第三方库、字体、图标、位图素材或外部链接；圆弧仍由平台 `Canvas.drawArc` 自绘。
+- 结论：**无未署名项**；本条为逐版本核查留痕。
+
