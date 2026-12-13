@@ -1070,3 +1070,8 @@
 - 范围：仅 `MainActivity`——`SwitchEntry` 增加 `enabled` 门控；`buildSwitchTile` 由文字状态胶囊改为 iOS 拨动开关（`FrameLayout` + 两个 `View` + `GradientDrawable`，`ValueAnimator` 驱动 thumb 平移与 track 颜色 `lerp`），整行单一 `OnClickListener`；`buildRearMenuEntries` 总开关联动清空/恢复 mask、分项开关增 `enabled` 守卫；`openSubMenu` 收集刷新闭包统一重绘。
 - 依赖核查：未新增任何 import（`ValueAnimator`/`DecelerateInterpolator`/`Color`/`FrameLayout`/`View`/`GradientDrawable`/`ViewOutlineProvider` 均为已导入或平台/android.graphics 全限定调用）、无第三方库、字体、图标、位图素材或外部链接；开关完全由平台 View 与 Drawable 自绘。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
+
+### 2026-12-13 逐版本增量复核（v2.0.9）
+- 范围：仅 `MainActivity.buildRearMenuEntries` 与 `Prefs`、`RearScreenActivity.refresh`——背屏预览与效果预览互斥（onToggle 里互相关闭对方）；删除效果预览里的「定位网格」分项与 `EFF_GRID`/`EFF_ALL` 常量，`wantCalib` 简化为只读 `rearCalibEnabled`；打开效果预览不再回填 `EFF_ALL`，`rearEffectMask` 默认值改 0。
+- 依赖核查：未新增任何 import、第三方库、字体、图标、位图素材或外部链接；改动均为 Prefs 读写与布尔/位运算（Kotlin 标准库）。
+- 结论：**无未署名项**；本条为逐版本核查留痕。
