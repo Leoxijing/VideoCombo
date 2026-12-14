@@ -1,7 +1,7 @@
 {
-  "versionCode": 200,
-  "versionName": "2.0.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.0.9/VideoCombo-2.0.9.apk",
-  "sha256": "d7423bd45081bb8f3920a39ec9ed104856cad2c5b0b72f678717d80253b13773",
-  "notes": "新增 背屏预览与效果预览互斥：开一个自动关另一个（含状态同步刷新）。剔除 效果预览里的「定位网格」分项——与背屏预览是同一功能，统一由背屏预览控制，灯效项 7→6。优化 打开效果预览不再自动全开灯效：分项默认全关，按需逐项点亮。修复 二级菜单底部大片空白：删除 v1.3.0 遗留的 240dp 滚动占位，菜单一整页铺满。真机实测：开关交互/互斥/联动/菜单布局/充电动画均通过。"
+  "versionCode": 201,
+  "versionName": "2.1.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.0/VideoCombo-2.1.0.apk",
+  "sha256": "afba264160c0e9292c59cbd1b5dc705378f24b7aebe09fd65d96b3f22d5d8834",
+  "notes": "新增 全局禁用总闸：首页顶部独立横幅，确认开启后停止并解绑全部后台能力（背屏抢占、Shizuku、看门狗、Alarm、保活/充电/更新/分割服务、广播接收器、后台任务与驻留），撤销 Doze 白名单并清除通知。开启后进入全屏禁用页（仅保留「恢复应用」按钮），其余界面一律拦截。状态持久化，重启后继续生效，各入口早退阻止自动恢复；关闭后按原有子开关状态恢复。"
 }
