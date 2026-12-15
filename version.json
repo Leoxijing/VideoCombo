@@ -1,7 +1,7 @@
 {
-  "versionCode": 202,
-  "versionName": "2.1.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.1/VideoCombo-2.1.1.apk",
-  "sha256": "4c2fd7579b57b49536a53a70a533921d5016b15b286597896153c1ee48ba4a4f",
-  "notes": "UI 视觉一致性优化：hero 页头字号收口到全局 TypeScale，首页功能区与页脚之间补细分隔线；设计系统新增状态胶囊/统计块/细分隔线通用组件，统一状态反馈与数据概览视觉。纯视觉改动，功能、数据结构与核心交互均不变。"
+  "versionCode": 203,
+  "versionName": "2.1.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.2/VideoCombo-2.1.2.apk",
+  "sha256": "d8148a60b7a2aed87a2e59c7c54907d6456b5a26494608a0f26beccf0a43bc36",
+  "notes": "背屏温度环量程由 30~45℃ 改为 30~39℃：弧在 39℃ 长满、39~40℃ 维持满格琥珀不闪，超过 40℃ 才触发整半圈红快闪、低于 30℃ 触发浅蓝慢闪；配色色标同步为 30℃ 浅蓝→34.5℃ 青→39℃ 琥珀，效果预览描述同步更新。"
 }
