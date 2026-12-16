@@ -1,7 +1,7 @@
 {
-  "versionCode": 204,
-  "versionName": "2.1.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.3/VideoCombo-2.1.3.apk",
-  "sha256": "70ed4c28f1cc86fed3f6d6b063cc6b322dccf6cc229c3771c21cd4eff5b7082a",
-  "notes": "温度越界警示更醒目：上限(>40℃)用高对比警示红#FF3B30、下限(<30℃)用高饱和亮青蓝#00B4FF；越界温度弧叠加来回扫动的流光高光带(SweepGradient一次绘制+量化缓存,独立Paint不污染其它环),闪烁最低亮度0.42→0.55。量程/阈值/布局/功能均不变。"
+  "versionCode": 205,
+  "versionName": "2.1.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.4/VideoCombo-2.1.4.apk",
+  "sha256": "4697a44e0ed3b12fc37c820710cd1530a54607daacf5d84862a2ce56dd555dec",
+  "notes": "背屏三环配色统一：电量环与功率环改用同一套饱和度/明度基准(S0.60/V0.90)只靠色相区分,风格一致、每色一眼可辨;功率环在自定义/莫奈主题下强制与电量环拉开150°,修复两环同从主题基色派生撞色问题。量程/警示/流光/充电绿点/几何/功能均不变。"
 }
