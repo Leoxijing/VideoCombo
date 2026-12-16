@@ -1,7 +1,7 @@
 {
-  "versionCode": 203,
-  "versionName": "2.1.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.2/VideoCombo-2.1.2.apk",
-  "sha256": "d8148a60b7a2aed87a2e59c7c54907d6456b5a26494608a0f26beccf0a43bc36",
-  "notes": "背屏温度环量程由 30~45℃ 改为 30~39℃：弧在 39℃ 长满、39~40℃ 维持满格琥珀不闪，超过 40℃ 才触发整半圈红快闪、低于 30℃ 触发浅蓝慢闪；配色色标同步为 30℃ 浅蓝→34.5℃ 青→39℃ 琥珀，效果预览描述同步更新。"
+  "versionCode": 204,
+  "versionName": "2.1.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.3/VideoCombo-2.1.3.apk",
+  "sha256": "70ed4c28f1cc86fed3f6d6b063cc6b322dccf6cc229c3771c21cd4eff5b7082a",
+  "notes": "温度越界警示更醒目：上限(>40℃)用高对比警示红#FF3B30、下限(<30℃)用高饱和亮青蓝#00B4FF；越界温度弧叠加来回扫动的流光高光带(SweepGradient一次绘制+量化缓存,独立Paint不污染其它环),闪烁最低亮度0.42→0.55。量程/阈值/布局/功能均不变。"
 }
