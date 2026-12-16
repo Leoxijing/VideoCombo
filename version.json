@@ -1,7 +1,7 @@
 {
-  "versionCode": 207,
-  "versionName": "2.1.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.6/VideoCombo-2.1.6.apk",
-  "sha256": "6a51d2365124c796826462fde9c1132d6047b903bb653f43dc92aed5daeef214",
-  "notes": "背屏数值与圆环同色对应:大号功率读数、W单位与本次峰值/3秒均值/会话均值统一改用功率弧色;温度读数随温度弧实时取色(量程渐变与越界警示色同步渐变);电量%同步上环弧色。仅调整取色,其余未改动。"
+  "versionCode": 208,
+  "versionName": "2.1.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.7/VideoCombo-2.1.7.apk",
+  "sha256": "719c64294c192caf3bc0928b67c3fb736d1a7281f4da70ac884c72ab7278b58d",
+  "notes": "背屏数值逐位滚轮动画:新旧数值按右端对齐逐位比较,仅变化数位滚动,未变化数位原位保留不重置;数字变大向上滚、变小向下滚;等宽数字固定列宽,滚动全程宽度位置不抖动;380ms cubic-out减速停住,连续快速更新可中断衔接。仅改背屏数值绘制,其余未改动。"
 }
