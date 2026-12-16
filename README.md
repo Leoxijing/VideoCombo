@@ -1,4 +1,4 @@
-# 三重奏 <img alt="version" src="https://img.shields.io/badge/v2.0-191-blue?style=flat-square">
+# 三重奏 <img alt="version" src="https://img.shields.io/badge/v2.1.8-191-blue?style=flat-square">
 
 **视频无损分割 + 充电监控 + 小米背屏面板**，一个 APP，统一主题与功能入口。
 
@@ -19,7 +19,20 @@
 
 ## 下载
 
-前往 [Releases](../../releases/latest) 下载最新 `VideoCombo-x.y.z.apk` 直接安装。
+前往 [Releases](../../releases/latest) 下载最新 `VideoCombo-x.y.z.apk` 直接安装。Release 是唯一的正式下载渠道，每个版本都附有 SHA-256 校验信息。
+
+## 仓库结构
+
+根目录只保留最新版与文档/元数据，历史安装包已归档，避免文件列表冗长：
+
+| 路径 | 说明 |
+| --- | --- |
+| `VideoCombo-2.1.8.apk` | 最新 Android 安装包（对应 versionCode 209） |
+| `version.json` | Android 应用内更新元数据 |
+| `desktop-version.json` | 桌面端更新元数据 |
+| `CHANGELOG.md` | 全版本更新日志 |
+| `THIRD_PARTY_NOTICES.md` | 第三方组件与署名声明 |
+| `archive/apk/` | 历史 Android 安装包归档（仅作留档；下载请一律使用 Releases） |
 
 <details>
 <summary>更新源与版本规则</summary>
