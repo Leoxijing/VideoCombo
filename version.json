@@ -1,7 +1,7 @@
 {
-  "versionCode": 209,
-  "versionName": "2.1.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.8/VideoCombo-2.1.8.apk",
-  "sha256": "d02c5a393ddb0b86b72ae5d2d611a47d14af694e6e372283cd3e1d3390324b10",
-  "notes": "修复主屏息屏后背屏约2分钟定格在同一帧:新增数据刷新/绘制帧/数值变化三条心跳,以帧冻结判据替代只看窗口可见;看门狗与Doze Alarm双通道分级自愈——6秒补刷并独立唤醒背屏、14秒绕节流重投、26秒重建Surface。仅改背屏保活自愈,其余功能未改动。"
+  "versionCode": 210,
+  "versionName": "2.1.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.9/VideoCombo-2.1.9.apk",
+  "sha256": "357cfcf7b15a931e1ef1e6a63c4de4363c68cc68a21f3c3a8d606cee4b00fef4",
+  "notes": "背屏圆环更醒目：三环基准饱和度0.60→0.72、明度0.90→0.96，提亮环节饱和度由降10%改为升8%;温度环正常态三档渐变提饱和提亮,警示配色与色相阶梯不变;未点亮轨道0x2E→0x46、光晕56→76,深色背景对比更强。弧与读数仍严格同色,其余功能未改动。"
 }
