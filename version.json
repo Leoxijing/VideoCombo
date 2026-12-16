@@ -1,7 +1,7 @@
 {
-  "versionCode": 206,
-  "versionName": "2.1.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.5/VideoCombo-2.1.5.apk",
-  "sha256": "c59ce02d90655a1d621e2bc0c991f8275c0a79adc39070a1a9c28b30c7904b6b",
-  "notes": "新增设置→镜像源巡检(逐源延迟/可用性诊断);充电历史页导出CSV(UTF-8 BOM);完整性校验新增分割前后时长一致性报告(>2%预警);移除合并版遗留的chargeisland更新服务/检查器/安装回传三个无调用类。视频内核与背屏圆环未改动。"
+  "versionCode": 207,
+  "versionName": "2.1.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.6/VideoCombo-2.1.6.apk",
+  "sha256": "6a51d2365124c796826462fde9c1132d6047b903bb653f43dc92aed5daeef214",
+  "notes": "背屏数值与圆环同色对应:大号功率读数、W单位与本次峰值/3秒均值/会话均值统一改用功率弧色;温度读数随温度弧实时取色(量程渐变与越界警示色同步渐变);电量%同步上环弧色。仅调整取色,其余未改动。"
 }
