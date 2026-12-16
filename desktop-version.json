@@ -1,7 +1,7 @@
 {
-  "versionCode": 10,
-  "versionName": "1.0.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/desktop-v1.0.9/VideoCombo-v1.0.9-win64.zip",
-  "sha256": "ac74d098c157ac2ef073e9894eff69de2013f590dd064b4b1175e86063b20d06",
-  "notes": "新增检查更新(下载zip+SHA-256校验+逐源诊断);完整性校验页(时长/大小/SHA-256/时长一致性/导出清单);充电历史CSV导出;片段重命名与命名模板。核心分割/合成逻辑未改动。"
+  "versionCode": 11,
+  "versionName": "1.1.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/desktop-v1.1.0/VideoCombo-v1.1.0-win64.zip",
+  "sha256": "dbc4035b35b02ce90358da2da8d57c91f55a61cfbac80fbdb9acb0f6160b8ae6",
+  "notes": "充电监控融合 Pulse(MIT)电池检测模型: 原生Win32接口读电量/方向/功率(未知不写0W), 插电放电识别(10s确认/5s保持), 30s平滑预计(剩余/充满/到20%/每小时变化), 拔电后平均功率, 电池健康度与循环次数, 电源计划/电源模式/节电模式; 取数改为JNA直调不再拉起外部进程; 自检56项全通过。"
 }

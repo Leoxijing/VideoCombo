@@ -1075,3 +1075,53 @@
 - 范围：仅 `MainActivity.buildRearMenuEntries` 与 `Prefs`、`RearScreenActivity.refresh`——背屏预览与效果预览互斥（onToggle 里互相关闭对方）；删除效果预览里的「定位网格」分项与 `EFF_GRID`/`EFF_ALL` 常量，`wantCalib` 简化为只读 `rearCalibEnabled`；打开效果预览不再回填 `EFF_ALL`，`rearEffectMask` 默认值改 0。
 - 依赖核查：未新增任何 import、第三方库、字体、图标、位图素材或外部链接；改动均为 Prefs 读写与布尔/位运算（Kotlin 标准库）。
 - 结论：**无未署名项**；本条为逐版本核查留痕。
+
+## 七、桌面端（VideoComboDesktop）第三方组件与代码署名
+
+> 本节随桌面端 v1.1.0 新增。Android 端不包含下列桌面端组件，本署名文件各副本保持同一份内容。
+
+### Pulse（yftx888/Pulse）— 充电检测模型移植
+- 来源：https://github.com/yftx888/Pulse
+- 原作者：yftx（Copyright (c) 2026 yftx）
+- 许可：MIT License（许可全文见下）
+- 用途：桌面端「充电监控」的电池/充电检测模型移植自其 `src/power_state.h`（ClassifyBattery / AcDischargeDebounce / BatteryRateKnown）与 `src/metrics.cpp`（ReadBattery / UpdateBattery）：
+  - `src/main/kotlin/com/tools/desktop/PulsePower.kt`：按原规则逐条改写为 Kotlin（方向冲突、插电放电、未知速率、纯电池判定、去抖时序），仅做语言移植与可空/命名调整，未改变判定分支与阈值
+  - `src/main/kotlin/com/tools/desktop/Battery.kt`：按 UpdateBattery 流程实现 30s 指数平滑、剩余/充满/到 20% 估算、拔电后平均功率（离电积分）与系统续航兜底
+  - `src/main/kotlin/com/tools/desktop/PulseNative.kt`：对齐其取数路径，用 Win32 电源 API（CallNtPowerInformation / GetSystemPowerStatus / PowerGetActiveScheme / PowerReadFriendlyName / PowerGetEffectiveOverlayScheme）读取原始数据
+- 未包含：Pulse 的界面渲染、网络延迟探测、Energy Meter/GPU 功耗、帧数（ETW）、任务栏嵌入等其余模块
+- MIT 许可全文（原样保留）：
+
+```
+MIT License
+
+Copyright (c) 2026 yftx
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+### JNA（net.java.dev.jna:jna:5.14.0）
+- 来源：https://github.com/java-native-access/jna
+- 原作者：Todd Fast、Timothy Wall 及 JNA 贡献者
+- 许可：Apache-2.0 或 LGPL-2.1-or-later（双许可，任选其一；本项目按 Apache-2.0 署名）
+- 用途：在 JVM 中直接调用 Win32 电源 API（powrprof.dll / kernel32.dll）；随桌面端可执行 jar 分发
+
+### 桌面端既有组件（仅列出，不随 Android 分发）
+- JavaFX / OpenJFX 21.0.2 — https://openjfx.io/ — Oracle / OpenJFX 社区 — GPL-2.0 with Classpath Exception — 随 jpackage 产物分发
+- Kotlin 标准库 1.9.24 — https://kotlinlang.org/ — JetBrains s.r.o. — Apache-2.0
+- FFmpeg — https://ffmpeg.org/ — FFmpeg Team — LGPL-2.1-or-later — 以外部命令行程序方式调用，不随包分发二进制
