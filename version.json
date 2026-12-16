@@ -1,7 +1,7 @@
 {
-  "versionCode": 208,
-  "versionName": "2.1.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.7/VideoCombo-2.1.7.apk",
-  "sha256": "719c64294c192caf3bc0928b67c3fb736d1a7281f4da70ac884c72ab7278b58d",
-  "notes": "背屏数值逐位滚轮动画:新旧数值按右端对齐逐位比较,仅变化数位滚动,未变化数位原位保留不重置;数字变大向上滚、变小向下滚;等宽数字固定列宽,滚动全程宽度位置不抖动;380ms cubic-out减速停住,连续快速更新可中断衔接。仅改背屏数值绘制,其余未改动。"
+  "versionCode": 209,
+  "versionName": "2.1.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.8/VideoCombo-2.1.8.apk",
+  "sha256": "d02c5a393ddb0b86b72ae5d2d611a47d14af694e6e372283cd3e1d3390324b10",
+  "notes": "修复主屏息屏后背屏约2分钟定格在同一帧:新增数据刷新/绘制帧/数值变化三条心跳,以帧冻结判据替代只看窗口可见;看门狗与Doze Alarm双通道分级自愈——6秒补刷并独立唤醒背屏、14秒绕节流重投、26秒重建Surface。仅改背屏保活自愈,其余功能未改动。"
 }
