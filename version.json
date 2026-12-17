@@ -1,7 +1,7 @@
 {
-  "versionCode": 210,
-  "versionName": "2.1.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.1.9/VideoCombo-2.1.9.apk",
-  "sha256": "357cfcf7b15a931e1ef1e6a63c4de4363c68cc68a21f3c3a8d606cee4b00fef4",
-  "notes": "背屏圆环更醒目：三环基准饱和度0.60→0.72、明度0.90→0.96，提亮环节饱和度由降10%改为升8%;温度环正常态三档渐变提饱和提亮,警示配色与色相阶梯不变;未点亮轨道0x2E→0x46、光晕56→76,深色背景对比更强。弧与读数仍严格同色,其余功能未改动。"
+  "versionCode": 211,
+  "versionName": "2.2.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.0/VideoCombo-2.2.0.apk",
+  "sha256": "2a10499ef18dd329073d7d92e6224e49372203c0c78354ae8797f12118006eb6",
+  "notes": "修复全局禁用态下返回键/手势会关掉禁用页：handleRootBack 先判禁用开关，禁用态一律吞掉返回，只能通过「恢复应用」解除;全局禁用开关读取异常改 fail-closed(异常按已禁用处理),避免漏放后台。仅改两处守卫,其余功能未动。"
 }
