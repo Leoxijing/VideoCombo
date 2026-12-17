@@ -1,7 +1,7 @@
 {
-  "versionCode": 215,
-  "versionName": "2.2.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.4/VideoCombo-2.2.4.apk",
-  "sha256": "c18d7e02336d6375010dbc45821e52e208e78094f34c87b8e34571e420145b6b",
-  "notes": "背屏五套主题配色重新设计：电光蓝/湖蓝/青碧/琥珀/玫红逐套指定主色(电量环)、辅色(功率环)、强调色(充电状态文字)三色，替换原固定+150°派生；强调色落地到充电状态文字。中性骨架与温度语义色全版本锁定，莫奈/自定义保持原逻辑。"
+  "versionCode": 216,
+  "versionName": "2.2.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.5/VideoCombo-2.2.5.apk",
+  "sha256": "1b8f5c77161dcf25e1899f231cc3845c3dfd755c237541d787b2c3d1c160fd5e",
+  "notes": "修复主屏切换主题色后背屏看着跟没换一样：主题变化后主动通知常驻背屏对齐修订号并强制重绘一帧，电量环/功率读数/状态文字即时换上新配色。五套配色内容、温度语义色与动画均未改动。"
 }
