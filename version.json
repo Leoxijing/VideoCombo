@@ -1,7 +1,7 @@
 {
-  "versionCode": 211,
-  "versionName": "2.2.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.0/VideoCombo-2.2.0.apk",
-  "sha256": "2a10499ef18dd329073d7d92e6224e49372203c0c78354ae8797f12118006eb6",
-  "notes": "修复全局禁用态下返回键/手势会关掉禁用页：handleRootBack 先判禁用开关，禁用态一律吞掉返回，只能通过「恢复应用」解除;全局禁用开关读取异常改 fail-closed(异常按已禁用处理),避免漏放后台。仅改两处守卫,其余功能未动。"
+  "versionCode": 212,
+  "versionName": "2.2.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.1/VideoCombo-2.2.1.apk",
+  "sha256": "2076fc09bd512224709c1129a3cc31bc9a50dab7d0d210c630392d3a809352ed",
+  "notes": "统一清理源码冗余注释：删除48行纯直译注释(如「进度条」下方即进度条控件)与无信息纯分隔标签,涉及13个文件;保留业务规则/复杂逻辑/接口约束/风险提示类注释及全部带版本号注释。仅删注释行,代码结构、命名、运行逻辑未改动,编译通过。"
 }
