@@ -1,7 +1,7 @@
 {
-  "versionCode": 216,
-  "versionName": "2.2.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.5/VideoCombo-2.2.5.apk",
-  "sha256": "1b8f5c77161dcf25e1899f231cc3845c3dfd755c237541d787b2c3d1c160fd5e",
-  "notes": "修复主屏切换主题色后背屏看着跟没换一样：主题变化后主动通知常驻背屏对齐修订号并强制重绘一帧，电量环/功率读数/状态文字即时换上新配色。五套配色内容、温度语义色与动画均未改动。"
+  "versionCode": 217,
+  "versionName": "2.2.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.6/VideoCombo-2.2.6.apk",
+  "sha256": "92327f1f4dd9d976d0b18cf89b7e99dd9b1d9566a60abc24b7bab573275e48aa",
+  "notes": "修复手机无操作/空闲或主屏息屏后背屏画面定格：心跳加 try-finally 无条件续链防异常永久停摆；Alarm 唤醒广播同步补帧绕开冻结队列；回前台立即补一帧。五套配色、温度语义色、动画铁律均未改动。"
 }
