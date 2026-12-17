@@ -1,7 +1,7 @@
 {
-  "versionCode": 212,
-  "versionName": "2.2.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.1/VideoCombo-2.2.1.apk",
-  "sha256": "2076fc09bd512224709c1129a3cc31bc9a50dab7d0d210c630392d3a809352ed",
-  "notes": "统一清理源码冗余注释：删除48行纯直译注释(如「进度条」下方即进度条控件)与无信息纯分隔标签,涉及13个文件;保留业务规则/复杂逻辑/接口约束/风险提示类注释及全部带版本号注释。仅删注释行,代码结构、命名、运行逻辑未改动,编译通过。"
+  "versionCode": 213,
+  "versionName": "2.2.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.2/VideoCombo-2.2.2.apk",
+  "sha256": "8d95f5437af8bd35cd7431159df91040fc8ec0847301c098941bf078324c6231",
+  "notes": "移除设置页「更新日志」副标题及更新日志页/开源许可页顶栏的「已内置/离线可查」冗余描述(只说明内容存在形式、点进去即知);保留数据来源区分与空状态引导等有价值文案。仅调4处界面文案,功能未改动。"
 }
