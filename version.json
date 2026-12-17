@@ -1,7 +1,7 @@
 {
-  "versionCode": 213,
-  "versionName": "2.2.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.2/VideoCombo-2.2.2.apk",
-  "sha256": "8d95f5437af8bd35cd7431159df91040fc8ec0847301c098941bf078324c6231",
-  "notes": "移除设置页「更新日志」副标题及更新日志页/开源许可页顶栏的「已内置/离线可查」冗余描述(只说明内容存在形式、点进去即知);保留数据来源区分与空状态引导等有价值文案。仅调4处界面文案,功能未改动。"
+  "versionCode": 214,
+  "versionName": "2.2.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.3/VideoCombo-2.2.3.apk",
+  "sha256": "a5a6331d6760d6cd0c558dcdd8eca7080e99bfc1d93cb0906d882b0d797042f6",
+  "notes": "背屏超温警示更醒目：红色底弧呼吸亮度下限由 0.55 抬到 0.72（暗点也醒目）；超温流光高光改为纯白、亮带加宽、透明度与呼吸解耦（暗点仍是亮白带）。仅调整超温（>40℃）灯效，低温/常态渐变/其余功能不变。"
 }
