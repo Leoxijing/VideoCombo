@@ -1,7 +1,7 @@
 {
-  "versionCode": 218,
-  "versionName": "2.2.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.7/VideoCombo-2.2.7.apk",
-  "sha256": "4bc4aee4213aebf35cdc80b1b0b06a1b325b18568235102c197c9d7550a3b876",
-  "notes": "全 APP 数值变化统一逐位滚轮动画：背屏滚轮提取为通用组件，推广到充电页实时读数、播放时间、分割/合成进度百分比；仅变化位滚动、未变位不重置、增大向上减小向下、等宽不抖、380ms 减速、快速更新中断平滑衔接。中文复合文案与背屏配色未改动。"
+  "versionCode": 219,
+  "versionName": "2.2.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.8/VideoCombo-2.2.8.apk",
+  "sha256": "4dad785634627f7b1531203691e837c4b1d048d6a963293e65fd5fb7b6719f6d",
+  "notes": "移除首页「能量中枢」分类卡，功能区由 3 类精简为 2 类（片段库/背屏）。能量中枢页与充电历史页保留，仍可从充电通知栏进入；背屏设置继续在首页「背屏」二级菜单。其余功能未改动。"
 }
