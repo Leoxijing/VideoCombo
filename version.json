@@ -1,7 +1,7 @@
 {
-  "versionCode": 219,
-  "versionName": "2.2.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.8/VideoCombo-2.2.8.apk",
-  "sha256": "4dad785634627f7b1531203691e837c4b1d048d6a963293e65fd5fb7b6719f6d",
-  "notes": "移除首页「能量中枢」分类卡，功能区由 3 类精简为 2 类（片段库/背屏）。能量中枢页与充电历史页保留，仍可从充电通知栏进入；背屏设置继续在首页「背屏」二级菜单。其余功能未改动。"
+  "versionCode": 220,
+  "versionName": "2.2.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.9/VideoCombo-2.2.9.apk",
+  "sha256": "7b4f9732fd0e25bcf483711544cdf57b4101fb6c092774c548bb188fd8c1459c",
+  "notes": "修复背屏静置（主屏息屏/折叠待机）后画面定格不刷新：改为按真实绘制帧判定停摆，连续 3 秒无新帧即向背屏补发唤醒键并触发看门狗自愈；同时修复待机后 Shizuku 死 binder 导致唤醒/重投静默失效。仅加固刷新与唤醒链路，其余未改动。"
 }
