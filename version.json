@@ -1,7 +1,7 @@
 {
-  "versionCode": 217,
-  "versionName": "2.2.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.6/VideoCombo-2.2.6.apk",
-  "sha256": "92327f1f4dd9d976d0b18cf89b7e99dd9b1d9566a60abc24b7bab573275e48aa",
-  "notes": "修复手机无操作/空闲或主屏息屏后背屏画面定格：心跳加 try-finally 无条件续链防异常永久停摆；Alarm 唤醒广播同步补帧绕开冻结队列；回前台立即补一帧。五套配色、温度语义色、动画铁律均未改动。"
+  "versionCode": 218,
+  "versionName": "2.2.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.7/VideoCombo-2.2.7.apk",
+  "sha256": "0dc5c3fd6b0f78bd2c9c86bb813ca6519b70b256e154dda92de05f06dfdaea77",
+  "notes": "全 APP 数值变化统一逐位滚轮动画：背屏滚轮提取为通用组件，推广到充电页实时读数、播放时间、分割/合成进度百分比；仅变化位滚动、未变位不重置、增大向上减小向下、等宽不抖、380ms 减速、快速更新中断平滑衔接。中文复合文案与背屏配色未改动。"
 }
