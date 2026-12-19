@@ -1,7 +1,7 @@
 {
-  "versionCode": 220,
-  "versionName": "2.2.9",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.2.9/VideoCombo-2.2.9.apk",
-  "sha256": "7b4f9732fd0e25bcf483711544cdf57b4101fb6c092774c548bb188fd8c1459c",
-  "notes": "修复背屏静置（主屏息屏/折叠待机）后画面定格不刷新：改为按真实绘制帧判定停摆，连续 3 秒无新帧即向背屏补发唤醒键并触发看门狗自愈；同时修复待机后 Shizuku 死 binder 导致唤醒/重投静默失效。仅加固刷新与唤醒链路，其余未改动。"
+  "versionCode": 221,
+  "versionName": "2.3.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.3.0/VideoCombo-2.3.0.apk",
+  "sha256": "a58904186c30a51a15510ff85778d1c38726efa0a5075333f7f12eafaae064d8",
+  "notes": "背屏数据栅格「本次峰值」改为「充入速率 / 耗电速率」（%/h）：充电取近 30 分钟电量回归斜率、未充电取近 60 分钟斜率，样本不足显示「— %/h」；数值字号收紧至 21sp 并限幅 999，列宽权重不变保持三列对齐，避免长数值裁切。其余未改动。"
 }
