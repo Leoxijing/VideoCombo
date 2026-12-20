@@ -1,7 +1,7 @@
 {
-  "versionCode": 324,
-  "versionName": "10.4.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.4.3/VideoCombo-10.4.3.apk",
-  "sha256": "a72b07e3b926f3fb77b6c63d41032e2d549503a2fb6f70ab1f59570200820098",
-  "notes": "修复背屏在电量 100%（或 99%）时「耗电速率」「预计耗尽」显示「—」：电量计推算满电容量边界写成 pct in 5..98，把 99/100% 排除在外，满电未充电时 fullUah=-1 → 速率估算直接返回 -1 → 速率空白、预计耗尽被门槛卡住也空白。两处边界改为 5..100（满电时 counter×100/pct 即满电容量，本就可用）。其余洗数口径、门槛、显示格式与其它背屏/充电逻辑未动。"
+  "versionCode": 325,
+  "versionName": "10.4.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.4.4/VideoCombo-10.4.4.apk",
+  "sha256": "73fd1672baf33879babc47326ae13d6a330d68845842ffe427f315935e5ba52f",
+  "notes": "背屏耗电速率与预计耗尽不再空白：①v10.4.3 修复 99/100% 电量时电量计被 pct in 5..98 排除（满电未充电 fullUah=-1 → 速率直接 -1 → 两格全「—」），两处边界改为 5..100；②v10.4.4 把显示门槛 0.1→0.05 %/min（3 %/h）、ETA 门槛 6.0→3.0 %/h 对齐，轻负载放电（1~2W → 约 0.08 %/min）也能正常出数。估算口径、EMA、显示格式与其它背屏/充电逻辑未动。"
 }
