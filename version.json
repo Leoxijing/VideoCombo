@@ -1,7 +1,7 @@
 {
-  "versionCode": 222,
-  "versionName": "2.3.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.3.1/VideoCombo-2.3.1.apk",
-  "sha256": "85a2ed8a0e347c0090970e138254fd527cf6005fefda8c80c8dd4b4b025a7711",
-  "notes": "背屏「会话均值」改时间加权并剔除握手/爬坡期 0W 读数，不再被拉低；「充入/耗电速率」改为功率换算即时估算（近 3 秒平均功率 ÷ 每 1% 电量能量，2.5 秒平滑），插电几秒即有读数、变化 3~5 秒跟上。其余未改动。"
+  "versionCode": 223,
+  "versionName": "2.3.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.3.2/VideoCombo-2.3.2.apk",
+  "sha256": "77820c12f9d58fec9de2267dfab5b4d1869347e1ba5a9cbe2e44e1ba924b0f1c",
+  "notes": "背屏「充入速率 / 耗电速率」单位由 %/h 改为 %/min：快充 200 %/h 换算后仅 3.3 %/min，不再出现超 100 的困惑；内部算法不变，仅显示层除以 60 并保留一位小数，字号收到 20sp 防长值串裁切。其余未改动。"
 }
