@@ -1,7 +1,7 @@
 {
-  "versionCode": 315,
-  "versionName": "10.1.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.1.6/VideoCombo-10.1.6.apk",
-  "sha256": "b53c1640ac8da80379f6d036220acc73f9ceaf19172f96e27cce6127d9023f8e",
-  "notes": "版本号规则改为三段式（主.次.修）：主版本仅架构级重构递增、次版本功能行为明显变化递增且修订归零、修订位小修复小调整递增，修满10进次、次满10进主。历史全部版本按此规则统一重排（315 个唯一版本/code），新旧映射见仓库「版本号重排映射表.md」；旧 Release/tag 保留，versionCode 按新体系重置为 1~315。其余功能未改动。"
+  "versionCode": 316,
+  "versionName": "10.1.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.1.7/VideoCombo-10.1.7.apk",
+  "sha256": "b1a06a44a8ced12f58dfc356b913446b381cecf0aeebc0ccd3454da46853280a",
+  "notes": "调整 背屏电量环（含右侧电量百分比读数）颜色由固定绿（HSV 102°，经 ringBright 提亮）改为精确的 #6ACD73，按指定色值严格显示；充电绿点动画、功率环/常态温度弧/所有功率读数的中性灰白、高低温越界警示色、圆环几何与动画铁律、数值滚轮、相机避让与全局禁用逻辑均未改动。"
 }

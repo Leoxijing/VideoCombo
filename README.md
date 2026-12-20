@@ -1,4 +1,4 @@
-# 三重奏 <img alt="version" src="https://img.shields.io/badge/v10.1.6-315-blue?style=flat-square">
+# 三重奏 <img alt="version" src="https://img.shields.io/badge/v10.1.7-316-blue?style=flat-square">
 
 **视频无损分割 + 充电监控 + 小米背屏面板**，一个 APP，统一主题与功能入口。
 
@@ -27,7 +27,7 @@
 
 | 路径 | 说明 |
 | --- | --- |
-| `VideoCombo-10.1.6.apk` | 最新 Android 安装包（对应 versionCode 315） |
+| `VideoCombo-10.1.7.apk` | 最新 Android 安装包（对应 versionCode 316） |
 | `version.json` | Android 应用内更新元数据 |
 | `desktop-version.json` | 桌面端更新元数据 |
 | `CHANGELOG.md` | 全版本更新日志 |
@@ -39,7 +39,7 @@
 
 应用内检查更新读取 Release 上的 `version.json`，直连失败时自动回退镜像源。字段说明：`versionCode`（整数递增）、`versionName`、`url`（APK 地址）、`notes`（更新说明）。
 
-版本号 `vX.Y.Z (versionCode N)` 按小数位 0~9 循环，满 9 进位（如 `1.6.9 → 1.7.0`、`9.9.9 → 1.0.0.0`）；`versionCode` 每次发版 +1。
+版本号 `v主.次.修 (versionCode N)` 为三段式语义化版本：主版本仅在架构级重构/起点递增（可超个位数）、次版本在功能/行为明显变化时递增且修订归零、修订位在小修复/小调整时递增；修订满 10 进次、次满 10 进主，次/修恒个位（如 `10.1.9 → 10.2.0 → 11.0.0`）；`versionCode` 每次发版 +1。历史版本已按此规则统一重排，新旧映射见仓库根目录「版本号重排映射表.md」。
 
 </details>
 
