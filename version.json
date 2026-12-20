@@ -1,7 +1,7 @@
 {
-  "versionCode": 224,
-  "versionName": "2.3.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.3.3/VideoCombo-2.3.3.apk",
-  "sha256": "1303d0f447778baed08da47255516ab90c6630d954364cc8dccfed304593b8aa",
-  "notes": "ETA 改为依据实时功率反推，与充入/耗电速率严格同源（共用 ratePctH），不再出现速率与预计时间自相矛盾；背屏改极简配色——唯一彩色是绿色电量环，功率环/常态温度弧/读数统一中性灰白，移除五套色板与主题联动。高低温越界的触发条件、文案、外观完全不变。其余未改动。"
+  "versionCode": 315,
+  "versionName": "10.1.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.1.6/VideoCombo-10.1.6.apk",
+  "sha256": "b53c1640ac8da80379f6d036220acc73f9ceaf19172f96e27cce6127d9023f8e",
+  "notes": "版本号规则改为三段式（主.次.修）：主版本仅架构级重构递增、次版本功能行为明显变化递增且修订归零、修订位小修复小调整递增，修满10进次、次满10进主。历史全部版本按此规则统一重排（315 个唯一版本/code），新旧映射见仓库「版本号重排映射表.md」；旧 Release/tag 保留，versionCode 按新体系重置为 1~315。其余功能未改动。"
 }
