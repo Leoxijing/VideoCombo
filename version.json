@@ -1,7 +1,7 @@
 {
-  "versionCode": 317,
-  "versionName": "10.1.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.1.8/VideoCombo-10.1.8.apk",
-  "sha256": "3ee89ccc985ab0662f5484cd81cfc2c51b241c4048a89897ab9252b36eee5e7f",
-  "notes": "修复 背屏在失焦/锁屏态冻结后自愈失效：看门狗与 Alarm 旧逻辑只在面板 sVisible==true 时做同步补帧与分级自愈，sVisible==false（面板被暂停/失焦但最后一帧仍留在背屏）时只调用 forceShow，而 single-top 对仍存活的冻结面板是空操作，既不补帧也不唤醒/重投/重建，画面可无限定格到用户手指戳屏才恢复。现两条链路均无条件评估冻结自愈——先按客观心跳/帧陈旧度分级（唤醒→重投→重建），再在具备前台豁免的 WAKEUP 广播主线程同步补一帧，绕过可能冻结的 postDelayed 队列；相机场景仍由 shouldYield 挡住。仅调整冻结自愈触发门控，未改动刷新取数、圆环几何/动画、数值滚轮、配色、充电绿点、相机避让与全局禁用逻辑。"
+  "versionCode": 318,
+  "versionName": "10.1.9",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.1.9/VideoCombo-10.1.9.apk",
+  "sha256": "5225ea99c1f6c521903a46b8ca9e488f6c8f9f2ac845d5a695e87c7c3e8d5d22",
+  "notes": "修复 深层 Doze 下背屏看门狗失效导致画面冻结：真机复现（充电 18~20 分钟后定格），抓帧与日志证实进程在深度 Doze 被冻结——PARTIAL_WAKE_LOCK 被系统禁用、日志断档 82~134s、每 10s 的看门狗 Alarm 停止触发，tick/看门狗线程/自愈代码全部停摆，只能靠用户按键 thaw 恢复。根因是看门狗 Alarm 用 setExactAndAllowWhileIdle，在 Android 12+ 受 allow-while-idle 每日配额限制，每 10s 注册会迅速耗尽配额，深度 Doze 期间 Alarm 彻底不触发；叠加 Doze 白名单在全局禁用恢复后未真正加回（旧逻辑仅凭 execShell 返回非 null 就判定成功，命令失败也返回文本，导致成功标志被误置而永久跳过重试）。修复：①看门狗 Alarm 改用 setAlarmClock（系统级最高优先级、不占配额、不受 Doze 节流、强制唤醒进程），用标准 UTC 时间基准；②Doze 白名单注入改为回读 deviceidle 白名单实际校验，未命中则保持未完成态交下一周期重试，直到真正加回。未改动刷新取数、圆环几何/动画铁律、数值滚轮、电量环/温度警示配色、充电绿点、相机避让与全局禁用逻辑。"
 }
