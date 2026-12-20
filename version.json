@@ -1,7 +1,7 @@
 {
-  "versionCode": 320,
-  "versionName": "10.3.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.3.0/VideoCombo-10.3.0.apk",
-  "sha256": "1896b7a672c37f4edf93cf6205174bda387ac15c60897aceca1b49f5c7e668c8",
-  "notes": "背屏充电动画由「三个绿色亮点沿上环整圈匀速旋转」改为「充电流光」：一道偏白亮绿高光带沿已充电量弧来回扫动，形成明暗流动，并叠加约 2 秒一轮的余弦呼吸，亮带扫过时明暗起伏而非匀速常亮。亮带仅沿已充弧段流动、不越过未充区域，扫到两端留边避免撞头。亮带用 SweepGradient 一次 drawArc 画完、靠 localMatrix 旋转到目标角度，呼吸量化到 1/24 才重建 shader；相位取 wall-clock，掉帧不拉长周期；独立 Paint 画完即置空 shader，不污染电量/功率环。电量环精确 #6ACD73、圆环几何/动画铁律、数值滚轮、温度越界警示、功率环/常态温度弧中性灰白、相机避让与全局禁用逻辑均未改动。"
+  "versionCode": 321,
+  "versionName": "10.4.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.4.0/VideoCombo-10.4.0.apk",
+  "sha256": "9e2a62fa20ca869ab81e3390fb4e578e5d750e9c640ba0fcf3878d62327bc94e",
+  "notes": "背屏温度环由常态固定中性灰白改为多档位跟随温度渐变：新增 27 档色表（蓝→红），30℃=#007bff、39℃=#ff0000，常态按当前温度在相邻档间线性插值取色，随温度升降平滑跟随。低温提醒色改为 #007bff、高温提醒色改为 #ff0000；越界时整条温度弧统一用纯警示色整条呼吸闪烁（非渐变、非局部），触发条件/文案/流光不变。温度弧与读数色改为精确取色表/警示色，不再经 ringBright 提亮（否则会偏色）。充电流光、电量环精确 #6ACD73、圆环几何/动画铁律、数值滚轮、功率环中性灰白、相机避让与全局禁用逻辑均未改动。"
 }
