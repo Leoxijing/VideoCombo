@@ -1,7 +1,7 @@
 {
-  "versionCode": 325,
-  "versionName": "10.4.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.4.4/VideoCombo-10.4.4.apk",
-  "sha256": "73fd1672baf33879babc47326ae13d6a330d68845842ffe427f315935e5ba52f",
-  "notes": "背屏耗电速率与预计耗尽不再空白：①v10.4.3 修复 99/100% 电量时电量计被 pct in 5..98 排除（满电未充电 fullUah=-1 → 速率直接 -1 → 两格全「—」），两处边界改为 5..100；②v10.4.4 把显示门槛 0.1→0.05 %/min（3 %/h）、ETA 门槛 6.0→3.0 %/h 对齐，轻负载放电（1~2W → 约 0.08 %/min）也能正常出数。估算口径、EMA、显示格式与其它背屏/充电逻辑未动。"
+  "versionCode": 326,
+  "versionName": "10.4.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.4.5/VideoCombo-10.4.5.apk",
+  "sha256": "bf2bf7c7363a9228c8d4a050228285e826fcba6ca540a3733bd6ba8d62f42ab1",
+  "notes": "修复国内网络「检查更新」三源全 ConnectException：更新源由 3 个扩到 10 个——保留 raw/GitHub Release/jsDelivr，新增 jsDelivr 备用边缘域名（fastly/gcore/testingcf）和 4 个公共 GitHub 代理前缀包一层 raw 主源；APK 下载源改为复用同一份镜像列表（原写死的 mirror.ghproxy.com/ghfast.top 已失效）；失败原因改中文短说明、弹窗按实际源数量提示。并行探测/取最高 versionCode/下载校验逻辑不变。"
 }

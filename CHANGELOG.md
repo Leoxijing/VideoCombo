@@ -4,6 +4,12 @@
 
 ---
 
+## v10.4.5 (versionCode 326)
+- 修复 国内网络下「检查更新」全部更新源不可用：原 3 个源（raw.githubusercontent.com / github.com / cdn.jsdelivr.net）都依赖 GitHub/jsDelivr，直连被拦时三个全 ConnectException。新增 jsDelivr 备用边缘域名（fastly/gcore/testingcf）与公共 GitHub 代理前缀（gh-proxy.com、ghfast.top、ghproxy.imciel.com、mirror.ghproxy.com 包一层 raw 主源），更新源 3→10 个；并行探测、取最高 versionCode、同版本按源优先级选主的逻辑不变。
+- 调整 APK 下载源复用同一份镜像前缀列表（原先写死 mirror.ghproxy.com/ghfast.top，已 502 失效），下载仍按测速排序、4 线程 Range 分段、SHA256 校验；镜像失败冷却逻辑覆盖全部代理前缀。
+- 调整 更新失败提示：单源失败原因由英文类名（ConnectException）改为中文短说明（连接失败/超时/域名解析失败/安全连接失败）；弹窗「三个更新源暂不可用」改为按实际源数量显示。
+- 说明 未改更新判定与安装逻辑；未引入第三方代码，仅新增公共镜像服务地址。
+
 ## v10.4.4 (versionCode 325)
 - 调整 背屏耗电速率/预计耗尽门槛放低：显示门槛 `perMin 0.1→0.05 %/min`（即 3 %/h），预计耗尽/预计充满 ETA 门槛 `ratePctH 6.0→3.0 %/h`，与显示门槛对齐。轻负载放电（1~2W，速率约 0.08 %/min）以前会一直显示「—」，现在正常出数（显示 0.1 %/min 与对应预计耗尽时间）。
 - 说明 与 v10.4.3 的 99/100% 电量计边界修复配套（满电与轻负载两种原本空白的场景都覆盖）；不改估算口径、EMA、显示格式，不动其它背屏/充电逻辑。
