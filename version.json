@@ -1,7 +1,7 @@
 {
-  "versionCode": 223,
-  "versionName": "2.3.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.3.2/VideoCombo-2.3.2.apk",
-  "sha256": "77820c12f9d58fec9de2267dfab5b4d1869347e1ba5a9cbe2e44e1ba924b0f1c",
-  "notes": "背屏「充入速率 / 耗电速率」单位由 %/h 改为 %/min：快充 200 %/h 换算后仅 3.3 %/min，不再出现超 100 的困惑；内部算法不变，仅显示层除以 60 并保留一位小数，字号收到 20sp 防长值串裁切。其余未改动。"
+  "versionCode": 224,
+  "versionName": "2.3.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v2.3.3/VideoCombo-2.3.3.apk",
+  "sha256": "1303d0f447778baed08da47255516ab90c6630d954364cc8dccfed304593b8aa",
+  "notes": "ETA 改为依据实时功率反推，与充入/耗电速率严格同源（共用 ratePctH），不再出现速率与预计时间自相矛盾；背屏改极简配色——唯一彩色是绿色电量环，功率环/常态温度弧/读数统一中性灰白，移除五套色板与主题联动。高低温越界的触发条件、文案、外观完全不变。其余未改动。"
 }
