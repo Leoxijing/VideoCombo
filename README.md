@@ -1,4 +1,4 @@
-# 三重奏 <img alt="version" src="https://img.shields.io/badge/v10.4.0-321-blue?style=flat-square">
+# 三重奏 <img alt="version" src="https://img.shields.io/badge/v10.4.1-322-blue?style=flat-square">
 
 **视频无损分割 + 充电监控 + 小米背屏面板**，一个 APP，统一主题与功能入口。
 
@@ -27,7 +27,7 @@
 
 | 路径 | 说明 |
 | --- | --- |
-| `VideoCombo-10.4.0.apk` | 最新 Android 安装包（对应 versionCode 321） |
+| `VideoCombo-10.4.1.apk` | 最新 Android 安装包（对应 versionCode 322） |
 | `version.json` | Android 应用内更新元数据 |
 | `desktop-version.json` | 桌面端更新元数据 |
 | `CHANGELOG.md` | 全版本更新日志 |
