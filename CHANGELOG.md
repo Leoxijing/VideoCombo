@@ -4,6 +4,10 @@
 
 ---
 
+## v10.2.0 (versionCode 319)
+- 修复 v10.1.9 引入的 Doze 白名单回读误判：白名单注入成功标志原靠回读整份 deviceidle 白名单判断，但 shell exec 输出被 take(600) 截断、包名排在末尾被截掉，导致永远误判「未命中」、每 4s 反复重试并刷屏日志，且成功标志无法稳定置位。改用注入命令自身回执（cmd deviceidle whitelist +包名 返回 Added/Already 且含包名）判定，短回执不会被截断；仅真失败时保留待重试日志交下一周期重试。setAlarmClock 主修复不变。
+- 修复 冻结监测日志出现「距上次绘制 9223372036854775s」荒谬值：面板未激活时 staleForMs 返回 Long.MAX_VALUE 哨兵值，打点前夹到合理上限；重投逻辑照常执行不受影响。
+- 说明 真机回归：用 cmd activity freeze 强制冻结 app 进程后，setAlarmClock 仍能每 10s 穿透唤醒进程、日志持续推进、数值 60%→61%，确认核心修复有效（旧 setExactAndAllowWhileIdle 在深度 Doze 下无法唤醒）。未改动刷新取数、圆环几何/动画铁律、数值滚轮、电量环/温度警示配色、充电绿点、相机避让与全局禁用逻辑。
 ## v10.1.9 (versionCode 318)
 - 修复 深层 Doze 下背屏看门狗失效导致画面冻结：真机复现（充电 18~20 分钟后、已充时长定格 18:53/20:53），抓帧与日志证实进程在深度 Doze 被冻结——PARTIAL_WAKE_LOCK 被系统禁用、日志断档 82~134s、每 10s 的看门狗 Alarm 停止触发，tick/看门狗线程/自愈代码全部停摆，只能靠用户按键 thaw 恢复。根因是看门狗 Alarm 用 setExactAndAllowWhileIdle，在 Android 12+ 受 allow-while-idle 每日配额限制，每 10s 注册会迅速耗尽配额，深度 Doze 期间 Alarm 彻底不触发；叠加 Doze 白名单在全局禁用恢复后未真正加回（旧逻辑仅凭 execShell 返回非 null 就判定成功，命令失败也返回文本，导致成功标志被误置而永久跳过重试）。
 - 修复 ①看门狗 Alarm 改用 setAlarmClock（系统级最高优先级、不占配额、不受 Doze 节流、强制唤醒进程），用标准 UTC 时间基准；②Doze 白名单注入改为回读 deviceidle 白名单实际校验，未命中则保持未完成态交下一周期重试，直到真正加回。未改动刷新取数、圆环几何/动画铁律、数值滚轮、电量环/温度警示配色、充电绿点、相机避让与全局禁用逻辑。
