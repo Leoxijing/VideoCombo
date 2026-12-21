@@ -1,7 +1,7 @@
 {
-  "versionCode": 326,
-  "versionName": "10.4.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.4.5/VideoCombo-10.4.5.apk",
-  "sha256": "bf2bf7c7363a9228c8d4a050228285e826fcba6ca540a3733bd6ba8d62f42ab1",
-  "notes": "修复国内网络「检查更新」三源全 ConnectException：更新源由 3 个扩到 10 个——保留 raw/GitHub Release/jsDelivr，新增 jsDelivr 备用边缘域名（fastly/gcore/testingcf）和 4 个公共 GitHub 代理前缀包一层 raw 主源；APK 下载源改为复用同一份镜像列表（原写死的 mirror.ghproxy.com/ghfast.top 已失效）；失败原因改中文短说明、弹窗按实际源数量提示。并行探测/取最高 versionCode/下载校验逻辑不变。"
+  "versionCode": 327,
+  "versionName": "10.4.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.4.6/VideoCombo-10.4.6.apk",
+  "sha256": "67b88aa6143317e7e343bf87e2396bc4789ba2a7d5f3ea7db13631d0e0b205d6",
+  "notes": "背屏温度读数固定为数值白 #EDEDEF，不再跟随温度弧变色（此前 37℃ 等常态后段读数偏红易被误读为高温告警，越界也会变红/蓝）；温度弧 27 档渐变与越界整条呼吸快闪不变。"
 }

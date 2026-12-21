@@ -4,6 +4,12 @@
 
 ---
 
+## v10.4.6 (versionCode 327)
+- 调整 背屏温度读数固定为数值白（中性灰白 #EDEDEF），不再随温度弧变色：此前读数复制温度弧当前色（常态渐变后段 37℃ 已偏红，易被误读为高温告警；越界时也跟着变红/蓝）；现与其他数值一致恒定，移除弧→读数的着色同步链路。
+- 说明 温度弧本身的 27 档蓝→红渐变、越界 #ff0000/#007bff 整条熄灭↔亮起呼吸快闪均不受影响；电量%绿、功率类读数中性色、充电流光等均未改动。
+
+---
+
 ## v10.4.5 (versionCode 326)
 - 修复 国内网络下「检查更新」全部更新源不可用：原 3 个源（raw.githubusercontent.com / github.com / cdn.jsdelivr.net）都依赖 GitHub/jsDelivr，直连被拦时三个全 ConnectException。新增 jsDelivr 备用边缘域名（fastly/gcore/testingcf）与公共 GitHub 代理前缀（gh-proxy.com、ghfast.top、ghproxy.imciel.com、mirror.ghproxy.com 包一层 raw 主源），更新源 3→10 个；并行探测、取最高 versionCode、同版本按源优先级选主的逻辑不变。
 - 调整 APK 下载源复用同一份镜像前缀列表（原先写死 mirror.ghproxy.com/ghfast.top，已 502 失效），下载仍按测速排序、4 线程 Range 分段、SHA256 校验；镜像失败冷却逻辑覆盖全部代理前缀。
