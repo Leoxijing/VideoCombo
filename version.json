@@ -1,7 +1,7 @@
 {
-  "versionCode": 330,
-  "versionName": "10.5.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.5.2/VideoCombo-10.5.2.apk",
-  "sha256": "bc82bb86e63e4fc569c97a6ef073d8c072b4f64213bda5368f49377b63a270fa",
-  "notes": "修复锁屏/息屏或主屏未进入 APP 时插拔电概率性丢失状态：联动状态机串行化、轮询改用 sticky 实值、监听服务标志同步复位并增加亮屏/解锁对账；全局禁用语义不变，未引入第三方代码。"
+  "versionCode": 332,
+  "versionName": "10.5.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.5.4/VideoCombo-10.5.4.apk",
+  "sha256": "1ab7e67e4022281286ab41a043a92139a58d2b66d8ca8e1f2361160abc86e523",
+  "notes": "修复背屏充电面板在 HyperOS 4/Android 17 上从未真正投放成功（am start --display 1 被系统 abort 102）→ 改用 am display move-stack 搬 task 上副屏；修复跨屏后比例异常（onConfigurationChanged 重建 UI）；修复锁屏副屏 DOZE_SUSPEND 休眠时 Display 宽高返回 0 导致找不到副屏；保留 v10.5.3 相机让出修复（人脸解锁误判）。真机 10 轮插拔：插电解除/副屏面板/拔电禁用均 10/10。"
 }

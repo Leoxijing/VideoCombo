@@ -4,6 +4,24 @@
 
 ---
 
+## v10.5.4 (versionCode 332)
+- **修复 背屏充电面板在这台机上从未真正投放成功（副屏一直显示系统桌面壁纸）**：真机 logcat 定位到 HyperOS 4 / Android 17 在 `ActivityStarterImpl` 硬编码禁止第三方 app 用 `am start --display 1` 上副屏（`aborted activity ... show on rear display`，返回码 102 START_ABORTED，对任何包名一视同仁）——旧代码所有投放路径用的正是该命令，日志"已投放 display=1"只是 am start 返回 Starting 的假象，面板从未进入副屏 task 栈。
+- 投放机制改为 `am display move-stack`：先用 shell 在主屏拉起面板 task（singleTask + 独立 affinity），解析其 taskId，再 `am display move-stack <taskId> 1` 把整个任务搬到副屏——这是 MIUI 副屏允许第三方上屏的唯一通道，同机型社区项目已验证。心跳投放与看门狗强制重投（含 force-stop 系统副屏桌面）两条路径均改用该方案。
+- 修复 面板被搬移到副屏后比例异常（右侧大字与读数被裁切、圆环偏左）：面板 task 跨屏时 manifest 的 configChanges 让系统不重建 Activity、只回调 onConfigurationChanged，而 View 仍按主屏 displayMetrics 布局。新增 onConfigurationChanged 在窗口宽度实际变化时重建 UI，按副屏 976px 重新测量摄像头区宽度、字号与圆环尺寸。
+- 修复 锁屏充电时副屏进入 DOZE_SUSPEND 休眠态，`Display.getWidth()/getHeight()` 返回 0，`findRearDisplay()` 误判「未发现背屏显示器」跳过投放——改用 `Display.getMode()` 物理尺寸判定（副屏 976×596 面积最小），锁屏休眠下也能找到副屏并投放。
+- 说明 相机让出（v10.5.3）与充电识别/联动（v10.5.1/2）逻辑不变；未引入第三方代码，背屏圆环/动画/采样逻辑未改。
+
+---
+
+## v10.5.3 (versionCode 331)
+- **修复 锁屏/主屏未进入 APP 充电时背屏一直跳画面、充电面板投不上去**：真机定位到小米 18 Pro Max 的人脸解锁服务 `com.miui.face` 在锁屏点亮/息屏时高频占用摄像头（device 1，CONNECT/DISCONNECT 每 1~3 秒一次），而旧逻辑把任意摄像头占用（CameraManager.AvailabilityCallback 的 `cameraBusy`）都当作「用户开相机取景」，直接 `shouldYield()` 让出背屏——导致背屏在「让出露壁纸」与「重投充电面板」间反复跳，锁屏充电场景几乎永远投不上。
+- 修复相机让出判定：`cameraBusy` 降级为触发 shell 复查的软信号，仅当同时确认相机 APP 会话存在（shell 探测相机 Activity resumed）才让出；人脸解锁等系统级摄像头占用无相机 Activity，不再误让出背屏。保留相机 APP 前台检测与宽限期机制，用户主动背屏自拍/录像仍正常让出。
+- 修复 shell 探测风暴：相机会话 shell 探测统一走 8 秒 TTL 缓存（原 cameraBusy 时绕过缓存），避免人脸解锁高频翻转导致每次判定都跑 dumpsys。
+- 修复重投风暴：摄像头释放不再立即 postDelayed forceShow（人脸解锁释放极频繁），交由看门狗正常周期恢复；相关日志措辞改为「摄像头被占用/已释放」，区分系统占用与相机 APP。
+- 说明 充电识别与联动解除链路不变（静默前台服务 + 双兜底）；未引入第三方代码，背屏圆环/动画/采样逻辑未改。
+
+---
+
 ## v10.5.2 (versionCode 330)
 - 修复 锁屏/息屏或主屏未进入 APP 时插拔电仍可能概率性丢失状态：广播快通道、1s 兜底轮询、首页开关三条入口会并发进入「充电联动解除/拔电回禁用」状态机，读写禁用态与联动标志交错，最终状态取决于线程时序。两处状态迁移整体串行化，保证「读状态 → 写标志 → 解除/回到禁用 → 广播通知」原子完成。
 - 修复 拔电瞬间 sticky 电池广播尚未刷新时，兜底轮询误用「广播已证明插电」快通道跳过复查，可能把已拔电误判为仍在充电、错误解除全局禁用；现在只有 ACTION_POWER_CONNECTED 广播快通道跳过 sticky 复查，轮询与亮屏对账一律读取 sticky 实值。
