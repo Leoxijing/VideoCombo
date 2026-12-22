@@ -1,7 +1,7 @@
 {
-  "versionCode": 328,
-  "versionName": "10.5.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.5.0/VideoCombo-10.5.0.apk",
-  "sha256": "53fb6666225d64a6b94c17bb4b09e079e8f60e0a2f559c65b85849b9f5e09cea",
-  "notes": "新增首页「全局禁用」横幅下的「充电自动解除禁用」开关：开启后，全局禁用期间插上充电器（确认确实在充电）→ 自动打开背屏投放并解除全局禁用；未充电保持禁用；结束充电后回到全局禁用；开关关闭不做任何操作。另修复禁用期间被自动解除后回到前台仍残留禁用页的问题。"
+  "versionCode": 329,
+  "versionName": "10.5.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.5.1/VideoCombo-10.5.1.apk",
+  "sha256": "baee78f25b1070fe760768ef053236dd1f6f8a0bfd4823246cf09dd3489e0f86",
+  "notes": "修复「充电自动解除禁用」真机无效：后台隐式充电广播被系统丢弃，改用静默前台服务监听（动态广播 + 1 秒兜底轮询，仅开关开启且禁用/联动解除期间存在）；锁屏、息屏（Doze）下插电自动解除、拔电回到全局禁用均可即时识别；补拔电回禁用兜底；手动恢复应用不再被误判为充电联动、拔电不再回禁用。"
 }
