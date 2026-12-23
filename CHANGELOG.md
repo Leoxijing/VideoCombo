@@ -4,6 +4,12 @@
 
 ---
 
+## v10.5.5 (versionCode 333)
+- **修复 副屏面板文字比例异常（大字重叠、读数被裁切）**：v10.5.4 在 onConfigurationChanged 里用 `setContentView(buildUi())` 局部重建，此时窗口/displayMetrics 尚处跨屏中间态（680px 而非最终 976px），`fitPanelTexts` 的自适应缩放失效，字号停留在设计基准 70sp×2.8125≈197px 溢出内容区；反复局部重建还会叠加中间态。改为完整 `recreate()`，并改为按 displayId 去重（onCreate 记录所在 display，仅真正跨屏 move-stack 时重建一次），让 Activity 基于副屏最终配置从零 inflate、测量与字号缩放。
+- 说明 相机会话让出、move-stack 投放、findRearDisplay 休眠屏适配与充电联动逻辑均不变；未引入第三方代码。
+
+---
+
 ## v10.5.4 (versionCode 332)
 - **修复 背屏充电面板在这台机上从未真正投放成功（副屏一直显示系统桌面壁纸）**：真机 logcat 定位到 HyperOS 4 / Android 17 在 `ActivityStarterImpl` 硬编码禁止第三方 app 用 `am start --display 1` 上副屏（`aborted activity ... show on rear display`，返回码 102 START_ABORTED，对任何包名一视同仁）——旧代码所有投放路径用的正是该命令，日志"已投放 display=1"只是 am start 返回 Starting 的假象，面板从未进入副屏 task 栈。
 - 投放机制改为 `am display move-stack`：先用 shell 在主屏拉起面板 task（singleTask + 独立 affinity），解析其 taskId，再 `am display move-stack <taskId> 1` 把整个任务搬到副屏——这是 MIUI 副屏允许第三方上屏的唯一通道，同机型社区项目已验证。心跳投放与看门狗强制重投（含 force-stop 系统副屏桌面）两条路径均改用该方案。

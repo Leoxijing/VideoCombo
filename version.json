@@ -1,7 +1,7 @@
 {
-  "versionCode": 332,
-  "versionName": "10.5.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.5.4/VideoCombo-10.5.4.apk",
-  "sha256": "1ab7e67e4022281286ab41a043a92139a58d2b66d8ca8e1f2361160abc86e523",
-  "notes": "修复背屏充电面板在 HyperOS 4/Android 17 上从未真正投放成功（am start --display 1 被系统 abort 102）→ 改用 am display move-stack 搬 task 上副屏；修复跨屏后比例异常（onConfigurationChanged 重建 UI）；修复锁屏副屏 DOZE_SUSPEND 休眠时 Display 宽高返回 0 导致找不到副屏；保留 v10.5.3 相机让出修复（人脸解锁误判）。真机 10 轮插拔：插电解除/副屏面板/拔电禁用均 10/10。"
+  "versionCode": 333,
+  "versionName": "10.5.5",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.5.5/VideoCombo-10.5.5.apk",
+  "sha256": "ceb5089f7312a8841661c14fb99c96173234a74236bcd9fc70e1f54a932e625b",
+  "notes": "修复副屏面板文字比例异常（大字重叠、读数被裁切）：v10.5.4 在 onConfigurationChanged 里局部重建 UI 时窗口/displayMetrics 尚处跨屏中间态（680px 而非最终 976px），fitPanelTexts 自适应缩放失效。改为按 displayId 去重并完整 recreate()，面板基于副屏最终配置从零 inflate、测量与字号缩放。move-stack 投放、相机让出、休眠屏适配与充电联动逻辑不变。"
 }
