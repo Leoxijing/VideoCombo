@@ -1,7 +1,7 @@
 {
-  "versionCode": 333,
-  "versionName": "10.5.5",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.5.5/VideoCombo-10.5.5.apk",
-  "sha256": "ceb5089f7312a8841661c14fb99c96173234a74236bcd9fc70e1f54a932e625b",
-  "notes": "修复副屏面板文字比例异常（大字重叠、读数被裁切）：v10.5.4 在 onConfigurationChanged 里局部重建 UI 时窗口/displayMetrics 尚处跨屏中间态（680px 而非最终 976px），fitPanelTexts 自适应缩放失效。改为按 displayId 去重并完整 recreate()，面板基于副屏最终配置从零 inflate、测量与字号缩放。move-stack 投放、相机让出、休眠屏适配与充电联动逻辑不变。"
+  "versionCode": 341,
+  "versionName": "10.7.0",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.7.0/VideoCombo-10.7.0.apk",
+  "sha256": "b2d75d5a9cca9ca8167eae45ebf13449d963c08df6aa052f5cdf6acc96c003a2",
+  "notes": "新增背屏外观页与圆环配色（极简/冰川/熔岩/紫霞）；新增圆环调试（背屏全屏调试画面：整体/上环/下环像素偏移与半径微调、重置/应用）；页头标题改为大号粗体固定不滚动；修复关闭全局禁用时主屏跳画面、点击出现全屏巨型涟漪圆。"
 }
