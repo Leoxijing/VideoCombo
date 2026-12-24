@@ -1,7 +1,7 @@
 {
-  "versionCode": 344,
-  "versionName": "10.7.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.7.3/VideoCombo-10.7.3.apk",
-  "sha256": "ab8f4983dba51e7420e71066b8138a9a541751fa00fc756bb904e6e0676c53fb",
-  "notes": "修复快速开关全局禁用时主屏残留背屏残影（根因：半透明主题在 move-stack 搬家+重建后 VRI Surface 成孤层，改回不透明主题+主屏过渡态窗口级透明）；fix 二级菜单滚动标题重影（同一标题飞入顶栏）；圆环配色弹窗改玻璃卡片并加四套色样预览；投放/直启主屏落点保护。"
+  "versionCode": 348,
+  "versionName": "10.7.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.7.7/VideoCombo-10.7.7.apk",
+  "sha256": "8dd5269dbbc5360d61789a3f7434e0e86482f8e1ac3e50d25e56f1aaa408b3c3",
+  "notes": "彻底修复快速开关全局禁用时背屏投放异常（挂起/恢复原窗口，零跨屏搬家，12 轮无线 ADB 压测零残影）；修复恢复后背屏文字错位裁切；保留 enter/exit 串行化与投放前旧面板清理。"
 }

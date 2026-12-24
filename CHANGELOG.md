@@ -4,6 +4,26 @@
 
 ---
 
+## v10.7.7 (versionCode 348)
+- **修复 全局禁用恢复后背屏文字错位/裁切**：v10.7.6 挂起恢复时重跑 fitPanelTexts 会在 moveTaskToBack 后的窗口中间态算出错误字号缩放，导致小标签被压扁、大字被裁。现挂起/恢复不改 View 层 alpha、不重算字号，只恢复窗口透明与心跳续链。
+
+---
+
+## v10.7.6 (versionCode 347)
+- **彻底修复 快速开关全局禁用时背屏投放异常（v10.7.3~v10.7.5 无线 ADB 压测均复现）**：真机 10 轮压测证实，每次禁用→恢复都重新 am start + move-stack 跨屏搬家，HyperOS SurfaceFlinger 会在 2~5 轮后把 976×596 面板 VRI 层遗留到主屏左上角、副屏全黑（串行化、延迟、去除 recreate 均只能推迟）。现改为「挂起/恢复」：全局禁用时隐藏窗口并 moveTaskToBack 退到副屏后台，保留原 task（无心跳/看门狗/唤醒锁）；恢复时原窗口直接点亮并续链，全程零跨屏搬家。
+
+---
+
+## v10.7.5 (versionCode 346)
+- **修复 快速开关全局禁用时主屏背屏孤层（v10.7.4 压测仍复现，根因锁定 recreate）**：无线 ADB 10 轮压测证实，单靠串行化与延迟无法消除——am display move-stack 后 onConfigurationChanged 立即 recreate 销毁旧窗口时，SurfaceFlinger 会把 976×596 面板 VRI 层留在主屏左上角、副屏全黑。现彻底移除跨屏 recreate，改在原窗口上按副屏最终配置重建 UI（等尺寸稳定后 fitPanelTexts + 补帧），窗口 token 全程唯一；冻结恢复指令同样改为原窗口重建。
+
+---
+
+## v10.7.4 (versionCode 345)
+- **修复 快速开关全局禁用时背屏面板残留主屏（无线 ADB 真机 3 轮复现）**：根因是旧面板 finish / onConfigurationChanged recreate 与新投放 am start + move-stack 并发交错，SurfaceFlinger 将 976×596 面板 VRI 层留在主屏左上角、副屏全黑。现①全局禁用 enter/exit 串行化；②hide 后 900ms 窗口销毁稳定期再投放；③投放前先广播收起旧面板并等待 0.25s；④跨屏 recreate 延后 150ms 并复核 display；⑤副屏实例不再做窗口 alpha 0→1 属性切换。
+
+---
+
 ## v10.7.3 (versionCode 344)
 - **修复 背屏残影层（根因：半透明主题 + move-stack）**：实测 SurfaceFlinger 里背屏窗口的 VRI Surface 在任务搬家/重建后变成孤层挂在 Offscreen Hierarchy（仍在实时绘制、被合成到主屏左上角 976×596）。把 `RearPanelTheme` 由半透明改回不透明全黑无动画主题（主屏过渡态仍靠窗口 alpha=0 完全隐形，不会闪现/跳画面），消除孤层产生的条件。
 
