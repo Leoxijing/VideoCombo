@@ -1,7 +1,7 @@
 {
-  "versionCode": 348,
-  "versionName": "10.7.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.7.7/VideoCombo-10.7.7.apk",
-  "sha256": "8dd5269dbbc5360d61789a3f7434e0e86482f8e1ac3e50d25e56f1aaa408b3c3",
-  "notes": "彻底修复快速开关全局禁用时背屏投放异常（挂起/恢复原窗口，零跨屏搬家，12 轮无线 ADB 压测零残影）；修复恢复后背屏文字错位裁切；保留 enter/exit 串行化与投放前旧面板清理。"
+  "versionCode": 349,
+  "versionName": "10.7.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v10.7.8/VideoCombo-10.7.8.apk",
+  "sha256": "e3265bc5a84272ef651e639ccdc890c8874bc75cd3db25698cdd2012919a4366",
+  "notes": "修复全局禁用态下背屏心跳仍每秒运行并刷屏（禁用态彻底停心跳、挂起幂等，恢复时重启）；延续 v10.7.7 挂起/恢复原窗口架构，12 轮无线 ADB 快速开关压测零残影、文字正常。"
 }
