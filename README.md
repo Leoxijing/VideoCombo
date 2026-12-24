@@ -1,4 +1,4 @@
-# 三重奏 <img alt="version" src="https://img.shields.io/badge/v10.7.8-349-blue?style=flat-square">
+# 三重奏 <img alt="version" src="https://img.shields.io/badge/v11.0.0-350-blue?style=flat-square">
 
 **视频无损分割 + 充电监控 + 小米背屏面板**，一个 APP，统一主题与功能入口。
 
@@ -27,7 +27,7 @@
 
 | 路径 | 说明 |
 | --- | --- |
-| `VideoCombo-10.7.8.apk` | 最新 Android 安装包（对应 versionCode 349） |
+| `VideoCombo-11.0.0.apk` | 最新 Android 安装包（对应 versionCode 350） |
 | `version.json` | Android 应用内更新元数据 |
 | `desktop-version.json` | 桌面端更新元数据 |
 | `CHANGELOG.md` | 全版本更新日志 |
@@ -47,6 +47,8 @@
 <summary>署名与声明</summary>
 
 第三方组件、参考机制与逐版本核查记录见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+v11.0.0 新增内置 ADB 客户端 **Kadb**（https://github.com/flyfishxu/Kadb ，原作者 Flyfish Xu，Apache-2.0），用于免 Shizuku 的系统无线调试配对与本机 shell 调用；完整第三方署名见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 「片段库」界面栅格（8dp 基准间距、48dp 最小触控目标、四级文字层级）参考 **Google Material Design 3** 的公开设计规范（https://m3.material.io ，文档授权 CC BY 4.0），仅借鉴设计原则，未引用其代码、字体或图标素材；本项目排版实现全部自研。
 

@@ -72,6 +72,14 @@
   - ic_video_placeholder.xml —— 缩略图缺失占位（播放三角）
 - 说明：上述每个文件头均标注了来源、出处、原作者与许可；其余矢量图标（ic_back、ic_changelog、ic_clean、ic_history、ic_limit、ic_logs、ic_theme、ic_update、ic_rename、ic_storage、ic_launcher_background、ic_launcher_foreground、ic_launcher_monochrome）为项目自绘，使用圆弧/贝塞尔曲线与自有坐标，不含第三方路径
 
+### Kadb（com.flyfishxu:kadb:2.1.1）
+- 来源：https://github.com/flyfishxu/Kadb
+- 原作者：Flyfish Xu（Flyfish Studio）
+- 许可：Apache-2.0（https://www.apache.org/licenses/LICENSE-2.0）
+- 用途：v11.0.0 新增「内置 ADB 授权」——APP 内置 ADB 客户端，通过系统无线调试配对码完成 SPAKE2 + TLS 1.3 认证并直连本机 adbd 执行 shell_v2 命令，无需安装、启动或依赖 Shizuku APP
+- 传递依赖：okio（https://github.com/square/okio ，Square，Apache-2.0）、spake2-java（https://github.com/Flyfish233/spake2-java ，Flyfish Xu，Apache-2.0）、bcprov-jdk18on（https://www.bouncycastle.org/ ，Bouncy Castle，MIT）
+- 说明：私钥由本应用通过 Android Keystore AES-GCM 加密后自行保管，未使用库默认明文存储；仅放行应用内部白名单命令
+
 ## 二、LGPL-3.0 合规说明
 
 - 本项目未修改 FFmpeg、ffmpeg-kit、smart-exception 的任何源码或二进制，仅通过公开 API 调用
