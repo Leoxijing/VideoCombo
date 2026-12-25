@@ -1,7 +1,7 @@
 {
-  "versionCode": 365,
-  "versionName": "11.3.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v11.3.3/VideoCombo-11.3.3.apk",
-  "sha256": "dc3e030d124ad03caafefc974b0f2e95b04831a7ad2745a60b50e95debf3515e",
-  "notes": "内置 ADB 授权改用 Priv Kit（免 Shizuku APP）：特权服务页仅保留 ADB 配对/启动，移除 Root/手动/静态端口与外部 Shizuku 入口；彻底修复背屏投放主屏残影与触摸被吞（特权 shell 直启 display 1，进程重启自动恢复）；背屏预览与全部灯效开关移入「背屏外观」。"
+  "versionCode": 366,
+  "versionName": "11.3.4",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v11.3.4/VideoCombo-11.3.4.apk",
+  "sha256": "84317a005171350115f56aef9676227437b560a7004f1ae77474106f06305382",
+  "notes": "修复插电且开启「充电自动解除」时点击「全局禁用」导致背屏面板被误关闭、副屏先露出系统充电界面 4~5 秒才恢复的问题；恢复挂起面板改为主线程同步点亮后再启动看门狗，消除首轮误判冻结的多余强制重投。"
 }
