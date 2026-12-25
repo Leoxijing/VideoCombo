@@ -4,6 +4,14 @@
 
 ---
 
+## v11.3.3 (versionCode 365)
+- **内置 ADB 授权改用 Priv Kit（免 Shizuku APP）**：移除 Kadb，改用 `priv-core 0.25.1` + HiddenApiBypass 4.3（均已署名），参考 GKD 1.13.2：系统无线调试配对码在应用内「无线调试配对」弹窗（分屏/小窗）输入，配对与启动分离；修复 Android 17 本地网络权限导致 mDNS 配对端口发现失败。
+- **精简特权服务页**：仅保留 ADB 标签与配对/启动，移除 Root、手动标签与静态端口卡片，移除设置页「内置 ADB 授权」副标题；不再提供外部 Shizuku 授权入口或背屏 shell 依赖。
+- **彻底修复 背屏投放异常（主屏左上角 976×596 残影 / 触摸被吞）**：旧链路 `am start` 主屏起 task 再 `am display move-stack` 跨屏搬家，在 HyperOS / Android 17 上 WindowManager 标 display 1 而 SurfaceFlinger 的 Task 仍挂主屏；改为特权 shell 直接 `am start --display 1 --activity-single-top`，Task 直接挂副屏、零跨屏搬家；进程重启 / force-stop 后自动恢复特权服务，保证背屏投放通道可用。
+- **背屏外观聚合全部预览与灯效开关**：原「背屏」菜单中的背屏预览、效果预览、电量环、充电流光、温度·正常 / 超温红闪 / 低温蓝闪、功率环全部移入「背屏外观」页；「背屏」菜单仅保留「背屏投放」与「背屏外观」入口；分项灯效受效果预览总开关门控，温度三档互斥。
+
+---
+
 ## v11.0.0 (versionCode 350)
 - **新增 内置 ADB 授权能力（免 Shizuku APP）**：APP 内置 ADB 客户端（Kadb，Apache-2.0，已署名），支持 Android 11+ 无线调试配对码 / 二维码配对、SPAKE2 + TLS 1.3 认证、NSD/mDNS 自动发现与手动 IP:端口降级，配对后直连本机 adbd 以 shell UID 2000 执行白名单命令；私钥存 Android Keystore AES-GCM 加密区；设置 → 内置 ADB 授权页提供状态、引导、配对、验证连接、撤销与权限边界说明。
 - **双通道兼容**：背屏投放优先 Shizuku，未安装/未授权时自动切换内置 ADB；保留原有前台服务兜底。全局禁用态下停止 NSD 发现与 shell 执行，恢复后复用既有密钥；授权成功自动重投背屏。

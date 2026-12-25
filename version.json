@@ -1,7 +1,7 @@
 {
-  "versionCode": 350,
-  "versionName": "11.0.0",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v11.0.0/VideoCombo-11.0.0.apk",
-  "sha256": "a060d4a7fc6e383e87c85c5e5059aad3f2cc6d4d118b5f1c4a556092fb16876a",
-  "notes": "新增内置 ADB 授权能力（APP 内置 Kadb，免安装/启动/依赖 Shizuku APP）：系统无线调试配对码完成 SPAKE2 + TLS 1.3 授权后直连本机 adbd；设置页提供配对引导、连接验证与撤销；背屏投放优先 Shizuku，缺失时自动切内置 ADB。"
+  "versionCode": 365,
+  "versionName": "11.3.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v11.3.3/VideoCombo-11.3.3.apk",
+  "sha256": "dc3e030d124ad03caafefc974b0f2e95b04831a7ad2745a60b50e95debf3515e",
+  "notes": "内置 ADB 授权改用 Priv Kit（免 Shizuku APP）：特权服务页仅保留 ADB 配对/启动，移除 Root/手动/静态端口与外部 Shizuku 入口；彻底修复背屏投放主屏残影与触摸被吞（特权 shell 直启 display 1，进程重启自动恢复）；背屏预览与全部灯效开关移入「背屏外观」。"
 }

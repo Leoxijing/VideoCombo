@@ -72,13 +72,22 @@
   - ic_video_placeholder.xml —— 缩略图缺失占位（播放三角）
 - 说明：上述每个文件头均标注了来源、出处、原作者与许可；其余矢量图标（ic_back、ic_changelog、ic_clean、ic_history、ic_limit、ic_logs、ic_theme、ic_update、ic_rename、ic_storage、ic_launcher_background、ic_launcher_foreground、ic_launcher_monochrome）为项目自绘，使用圆弧/贝塞尔曲线与自有坐标，不含第三方路径
 
-### Kadb（com.flyfishxu:kadb:2.1.1）
-- 来源：https://github.com/flyfishxu/Kadb
-- 原作者：Flyfish Xu（Flyfish Studio）
+### Priv Kit（io.github.priv-kit:priv-core:0.25.1）
+- 来源：https://github.com/priv-kit/priv-kit
+- 原作者：lisonge（https://github.com/lisonge）
 - 许可：Apache-2.0（https://www.apache.org/licenses/LICENSE-2.0）
-- 用途：v11.0.0 新增「内置 ADB 授权」——APP 内置 ADB 客户端，通过系统无线调试配对码完成 SPAKE2 + TLS 1.3 认证并直连本机 adbd 执行 shell_v2 命令，无需安装、启动或依赖 Shizuku APP
-- 传递依赖：okio（https://github.com/square/okio ，Square，Apache-2.0）、spake2-java（https://github.com/Flyfish233/spake2-java ，Flyfish Xu，Apache-2.0）、bcprov-jdk18on（https://www.bouncycastle.org/ ，Bouncy Castle，MIT）
-- 说明：私钥由本应用通过 Android Keystore AES-GCM 加密后自行保管，未使用库默认明文存储；仅放行应用内部白名单命令
+- 用途：v11.1.0 起「内置 ADB 授权」改由 Priv Kit 驱动，参考 GKD 同款方案：系统无线调试配对码在应用内「无线调试配对」弹窗（分屏/小窗场景）输入，由 Priv Kit 通过 mDNS 发现本机配对端口并完成 SPAKE2/TLS 配对；启动阶段通过 adbd 以 shell（UID 2000）拉起应用自有特权常驻进程（含 `libprivkitstarter.so` 原生启动器）并 Binder 握手，无需安装、启动或依赖 Shizuku APP
+- 包含组件：`priv-core`、`priv-adb-crypto`、`priv-shared`、`libprivkitstarter.so`（均来自上述仓库，Apache-2.0）
+- 传递依赖：kotlinx-coroutines-android、kotlinx-serialization-core（https://github.com/Kotlin/kotlinx.coroutines 、https://github.com/Kotlin/kotlinx.serialization ，JetBrains s.r.o.，Apache-2.0）
+- 界面参考：特权服务页布局与「配对 / 启动分离」交互参考 GKD（https://github.com/gkd-kit/gkd ，lisonge，Apache-2.0）的「特权服务 → ADB」界面，仅借鉴设计与流程，未引用其代码、图标或素材
+- 安全边界：仅放行应用内部白名单命令（在特权进程内以 shell UID 2000 执行），不具备 root 权限，不能读取其他 APP 私有数据；密钥存于应用私有目录 `.priv-kit/adbkey`
+
+### HiddenApiBypass（org.lsposed.hiddenapibypass:hiddenapibypass:4.3）
+- 来源：https://github.com/LSPosed/HiddenApiBypass
+- 原作者：LSPosed（https://github.com/LSPosed）
+- 许可：Apache-2.0（https://www.apache.org/licenses/LICENSE-2.0）
+- 用途：v11.2.4 起在 ADB 无线配对阶段调用 `HiddenApiBypass.setHiddenApiExemptions("L")`，解锁 Android 9+ 隐藏 API 限制，使 Priv Kit 能调用系统 Conscrypt 的 `exportKeyingMaterial` 完成 TLS 配对；不获取任何额外权限
+
 
 ## 二、LGPL-3.0 合规说明
 
