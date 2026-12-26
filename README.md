@@ -1,4 +1,4 @@
-# 三重奏 <img alt="version" src="https://img.shields.io/badge/v11.3.4-366-blue?style=flat-square">
+# 三重奏 <img alt="version" src="https://img.shields.io/badge/v12.2.1-378-blue?style=flat-square">
 
 **视频无损分割 + 充电监控 + 小米背屏面板**，一个 APP，统一主题与功能入口。
 
@@ -13,6 +13,7 @@
 | 背屏面板 | 小米妙享背屏常驻面板、充电动画、相机避让、锁屏点亮未解锁时保持显示 |
 | 通知与自启 | 插电自动显示实时通知、拔电自动收起、开机自启、后台保活 |
 | 在线更新 | 启动静默检测、多源更新、SHA-256 校验、一键下载安装 |
+| 隐私与备份 | 分割历史/隐藏视频支持 4 位 PIN 或指纹访问锁、配置备份与恢复、完整性校验 |
 | 主题外观 | 预设主题 / 壁纸取色 / 自定义色、深浅色模式、桌面图标底色跟随主题 |
 
 包名 `com.tools.combo`，可与「视频分割」「充电岛」单功能版并存安装。
@@ -27,7 +28,7 @@
 
 | 路径 | 说明 |
 | --- | --- |
-| `VideoCombo-11.3.4.apk` | 最新 Android 安装包（对应 versionCode 366） |
+| `VideoCombo-12.2.1.apk` | 最新 Android 安装包（对应 versionCode 378） |
 | `version.json` | Android 应用内更新元数据 |
 | `desktop-version.json` | 桌面端更新元数据 |
 | `CHANGELOG.md` | 全版本更新日志 |
