@@ -1,7 +1,7 @@
 {
-  "versionCode": 381,
-  "versionName": "12.2.4",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.2.4/VideoCombo-12.2.4.apk",
-  "sha256": "c1504be6bf718b373846eb3887eef89ed4ae6fc5efe73d0d93e000627ede920b",
-  "notes": "v12.2.2 → v12.2.4 累积更新：修复圆环调试调节不生效——半径不再按屏幕边缘夹取，位移只平移、半径只缩放，副屏面板未投放时给出明确原因提示；更新日志补齐全部 381 个版本的发布日期与缺失条目（新增 v11.0.1 ~ v11.3.2 共 14 版记录）；修复圆环调试「基准半径 / 实际半径」前后显示不一致——统一四舍五入口径，主屏弹窗直接标出上、下环实际半径并持久化基准半径。"
+  "versionCode": 384,
+  "versionName": "12.4.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.4.1/VideoCombo-12.4.1.apk",
+  "sha256": "fd47411df1485b8811c7b92cb6092e69fc7a16fdfdf8a9cfd78e6ca818d0337b",
+  "notes": "v12.2.4 → v12.4.1 累积更新：圆环配色扩充至 11 套并新增「莫奈取色」（跟随主题色/壁纸主色动态生成），功率环支持独立配色（跟随或 7 色）；背屏右上角电量上方新增 HH:mm:ss 显秒时钟；按定稿版本号规则全面规范 383 个历史版本（次/修恒个位、满十进位、末尾 0 隐藏，96 条标题已对齐），versionCode 1–384 连续无缺号。"
 }
