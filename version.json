@@ -1,7 +1,7 @@
 {
-  "versionCode": 384,
-  "versionName": "12.4.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.4.1/VideoCombo-12.4.1.apk",
-  "sha256": "fd47411df1485b8811c7b92cb6092e69fc7a16fdfdf8a9cfd78e6ca818d0337b",
-  "notes": "v12.2.4 → v12.4.1 累积更新：圆环配色扩充至 11 套并新增「莫奈取色」（跟随主题色/壁纸主色动态生成），功率环支持独立配色（跟随或 7 色）；背屏右上角电量上方新增 HH:mm:ss 显秒时钟；按定稿版本号规则全面规范 383 个历史版本（次/修恒个位、满十进位、末尾 0 隐藏，96 条标题已对齐），versionCode 1–384 连续无缺号。"
+  "versionCode": 385,
+  "versionName": "12.4.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.4.2/VideoCombo-12.4.2.apk",
+  "sha256": "57b695a2c54effadab032439f29ead5bf0f5c7d4a8e606c0e5539c1948bb68e5",
+  "notes": "v12.4.2 真机全量质检修复版：修复背屏定位预览图半径读数与圆环调试四舍五入取整口径相差 1 px、播放页顶栏与系统状态栏（时间/充电岛胶囊）重叠、主页空闲态重建后「已完成」进度卡残留导致布局跳动三项问题；完成 30+ 功能入口与核心流程真机复测。"
 }
