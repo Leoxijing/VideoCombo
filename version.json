@@ -1,7 +1,7 @@
 {
-  "versionCode": 385,
-  "versionName": "12.4.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.4.2/VideoCombo-12.4.2.apk",
-  "sha256": "57b695a2c54effadab032439f29ead5bf0f5c7d4a8e606c0e5539c1948bb68e5",
-  "notes": "v12.4.2 真机全量质检修复版：修复背屏定位预览图半径读数与圆环调试四舍五入取整口径相差 1 px、播放页顶栏与系统状态栏（时间/充电岛胶囊）重叠、主页空闲态重建后「已完成」进度卡残留导致布局跳动三项问题；完成 30+ 功能入口与核心流程真机复测。"
+  "versionCode": 407,
+  "versionName": "12.7.2",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.7.2/VideoCombo-12.7.2.apk",
+  "sha256": "13a5759d65883e2d02e0a5437441e2854c453108ea956d7e4852162cd54ff219",
+  "notes": "v12.7.2 顶部悬浮窗分隔圆点与前摄对齐：改为温度/圆点/功率三段等宽布局，圆点固定落在胶囊几何中心（屏幕中轴），数值位数变化时位置不动；含 v12.4.3–v12.7.1 背屏功率放大、逐位滚轮动画、时长省略与顶部悬浮窗（温度·功率）等历次调整。"
 }
