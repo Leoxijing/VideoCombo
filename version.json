@@ -1,7 +1,7 @@
 {
-  "versionCode": 407,
-  "versionName": "12.7.2",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.7.2/VideoCombo-12.7.2.apk",
-  "sha256": "13a5759d65883e2d02e0a5437441e2854c453108ea956d7e4852162cd54ff219",
-  "notes": "v12.7.2 顶部悬浮窗分隔圆点与前摄对齐：改为温度/圆点/功率三段等宽布局，圆点固定落在胶囊几何中心（屏幕中轴），数值位数变化时位置不动；含 v12.4.3–v12.7.1 背屏功率放大、逐位滚轮动画、时长省略与顶部悬浮窗（温度·功率）等历次调整。"
+  "versionCode": 412,
+  "versionName": "12.7.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.7.7/VideoCombo-12.7.7.apk",
+  "sha256": "15dbdc45922cc2357d17bbc67cf3ac598cd5d5fff869eadc9f2042ec976f7a6e",
+  "notes": "v12.7.7 顶部悬浮窗深浅双色液体玻璃克制化：深色模式改为中明度浅灰玻璃配近黑文字、浅色模式改为柔和中深灰玻璃配柔白文字，高光与阴影减半，降低突兀感并保持清晰可读；含 v12.7.3–v12.7.6 反色自适应、纯黑白高对比、字号放大与液体玻璃效果等历次调整。"
 }
