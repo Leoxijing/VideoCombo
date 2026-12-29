@@ -6,6 +6,12 @@
 
 ---
 
+## v13.0.1 (versionCode 427) · 2026-12-29
+- **修复 内置 ADB 已授权但电池循环与健康度无读数**：真机诊断确认小米 18 Pro Max 的 /sys/class/power_supply/battery/ 对 shell UID 2000 整体 Permission denied，且 dumpsys battery 不含 cycle_count / charge_full / charge_full_design。改为 sysfs 优先、不可读时自动回退：内置 ADB 白名单新增固定命令「dumpsys battery | grep -E Charge counter|level:」，由电量计 Charge counter 与 level 折算满充容量——与 24 小时内最早有效采样相比电量上升 ≥5% 时按长跨度 Δcounter ÷ Δlevel × 100 增量校准消除零点偏移与 1% 量化误差，否则按 counter ÷ level × 100 折算；设计容量在识别为本机时取官方标称 8500mAh（typ），健康度 = 满充容量 ÷ 设计容量 × 100%；循环次数优先硬件 cycle_count，不可读时按充电历史累计充入百分比 ÷ 100 折算等效循环；快照持久化 counterUah / levelPct 供后续采样自动校准，卡片明确标注折算口径与来源。仅修复读数失效，无新增用户可见功能与第三方依赖。
+
+## v13 (versionCode 426) · 2026-12-29
+- **新增 电池循环次数与电池健康度记录**：在「充电历史」页新增「电池循环与健康度」卡片，通过已授权的内置 ADB（shell UID 2000，严格白名单）读取系统电量计真实值——循环次数优先 `cycle_count`（兼容 `batt_cycle_count` / `cycle_counts` / `dumpsys battery`），满充容量 `charge_full`、设计容量 `charge_full_design`（兼容 `dumpsys battery` 中 Charge full / design 字段，容量读数统一换算为 µAh），健康度 = 满充容量 ÷ 设计容量 × 100%；每次充电结束（拔电边沿）异步采集一次并回填对应充电会话，页面打开时亦自动刷新；缓存最近 120 次采样快照并展示「较上次采样」变化；充电历史导出 CSV 新增「电池循环次数」「电池健康度(%)」两列（兼容旧记录留空）；读数不可用时给出内置 ADB 授权引导，不影响原有充电统计与背屏功能。
+
 ## v12.9.3 (versionCode 425) · 2026-12-29
 - **补齐第三方署名文档与逐版本核查留痕**：修正第三节原创内容统计（videosplit 59 个 Kotlin、chargeisland 4 个 Java、Android 端 43 个 XML + 62 个 PNG 资源全量清单，含 14 个业务/启动自绘矢量图标、12 个启动图标底色别名、7 个自绘形状/渐变/玻璃 drawable、62 个温度图标 ic_temp_0–60 与 ic_temp_unknown）；修正第一节 Material Icons 数量 7→8、Kotlin 标准库版本同步至插件 2.4.21、补充 HiddenApiBypass 本地 AAR `app/libs/hiddenapibypass-4.3.aar` 引入形式；补齐第六节 v1.2.8–v12.9.2（versionCode 20–424，共 405 个版本）逐版本署名核查留痕，关键版本 v11(350) Kadb、v11.1(354) Priv Kit、v11.2.4(360) HiddenApiBypass、v11.3.3(365) 移除 Kadb 与 v12.8–v12.9.2 顶部悬浮窗自绘实现均标注；四份署名副本逐字节一致。另同步 README 徽章与下载表至 v12.9.3(425)；无业务代码与功能变更。
 
