@@ -1,7 +1,7 @@
 {
-  "versionCode": 412,
-  "versionName": "12.7.7",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.7.7/VideoCombo-12.7.7.apk",
-  "sha256": "15dbdc45922cc2357d17bbc67cf3ac598cd5d5fff869eadc9f2042ec976f7a6e",
-  "notes": "v12.7.7 顶部悬浮窗深浅双色液体玻璃克制化：深色模式改为中明度浅灰玻璃配近黑文字、浅色模式改为柔和中深灰玻璃配柔白文字，高光与阴影减半，降低突兀感并保持清晰可读；含 v12.7.3–v12.7.6 反色自适应、纯黑白高对比、字号放大与液体玻璃效果等历次调整。"
+  "versionCode": 414,
+  "versionName": "12.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.8/VideoCombo-12.8.apk",
+  "sha256": "5f66f82e82e4a9f2ba154b0b8a885604ab0fe1bc985312776adad254d9f066f3",
+  "notes": "v12.8 新增横屏顶部悬浮窗实时时钟：仅横屏显示 H:m:s（含每秒实时刷新的秒数），与温度·功率胶囊同款液体玻璃并排贴顶居中，竖屏自动移除，旋转即时同步；含 v12.7.8 修复顶部悬浮窗被前摄药丸压住文字底部（保持 y=0 置顶、9sp 紧凑胶囊）。"
 }
