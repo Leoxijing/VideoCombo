@@ -1,7 +1,7 @@
 {
-  "versionCode": 420,
-  "versionName": "12.8.6",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.8.6/VideoCombo-12.8.6.apk",
-  "sha256": "4a14dbb1cdafad2f3dc340a3a2a30bd2492d24726ac04917744e2a8d1bca8502",
-  "notes": "v12.8.6 修复双屏设备竖屏偶发残留时间：以内置 ADB 读取系统主屏真实 cur=WxH 作为权威方向判据，横竖屏切换即时同步无残留；v12.8.3–v12.8.5 将横屏时间并入单条胶囊（温度 · 功率 · 时间，三段等宽对称），竖屏隐藏时间；含 v12.7.8 修复顶部悬浮窗被前摄药丸压住文字底部。"
+  "versionCode": 421,
+  "versionName": "12.8.7",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.8.7/VideoCombo-12.8.7.apk",
+  "sha256": "7c3e1efd4261e699409f67bb5ce22f9c4bf2007c789fd7a2c3a342fac25e82fd",
+  "notes": "v12.8.7 修复内置 ADB 中断时横屏时间不更新：权威方向判据仅在查询成功且 5 秒内新鲜时生效，超时自动回退配置与窗口判定；v12.8.6 新增内置 ADB 读取系统主屏真实 cur=WxH；v12.8.3–v12.8.5 横屏时间并入单条胶囊（温度 · 功率 · 时间，三段等宽对称），竖屏隐藏时间。"
 }
