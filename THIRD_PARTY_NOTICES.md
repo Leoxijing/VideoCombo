@@ -102,7 +102,7 @@
 
 ## 三、原创内容
 
-- 业务代码（app/src/main/java/com/tools/videosplit/ 下 59 个 Kotlin 文件）、自绘资源（启动图标、渐变与玻璃质感背景、进度条、14 个业务/启动自绘矢量图标与 12 个启动图标底色别名图标）均为本项目原创，不含第三方素材
+- 业务代码（app/src/main/java/com/tools/videosplit/ 下 60 个 Kotlin 文件）、自绘资源（启动图标、渐变与玻璃质感背景、进度条、14 个业务/启动自绘矢量图标与 12 个启动图标底色别名图标）均为本项目原创，不含第三方素材
 - 当前 Android 端 drawable 全量清单（43 个 XML + 62 个 PNG）：Material Icons 路径 8 个（见第一节）+ 自绘矢量图标 16 个（含充电岛 ic_charge、ic_stat_transparent）+ 自绘别名图标 12 个 + 自绘形状/渐变/玻璃 7 个 + 充电岛温度图标 62 个 PNG
 - 充电岛（ChargeIsland）业务代码（app/src/main/java/com/chargeisland/app/ 下 4 个 Java 文件：ChargeDataStore.java、ChargingService.java、PowerCurveView.java、PowerReceiver.java；ChargeActivity.kt 位于 com/tools/videosplit/ 目录）为本项目原创；**第三方代码/库：无**——JSON 解析（org.json）与网络请求（HttpURLConnection）均为 Android 系统自带组件
 - 充电岛自绘资源：62 个电池温度图标（ic_temp_0–60 与 ic_temp_unknown）、pill_badge、bg_dialog、ic_stat_transparent、ic_charge 等，均为项目原创
@@ -1096,7 +1096,7 @@
 - 结论：**无未署名项**；本条为逐版本核查留痕。
 
 ### 2026-12-29 全区间补核（v1.2.8–v12.9.2，versionCode 20–424）
-- 补核方法：对当前 59 个 Kotlin 文件与 4 个 Java 文件的全部 import、`app/build.gradle.kts` / `build.gradle.kts` / `settings.gradle.kts` / `app/libs/` 依赖声明、`app/src/main/res/` 全部 43 个 XML 与 62 个 PNG 资源作全量静态扫描，并逐条比对 CHANGELOG 中 versionCode 20–424 共 405 个版本的变更描述。
+- 补核方法：对当前 60 个 Kotlin 文件与 4 个 Java 文件的全部 import、`app/build.gradle.kts` / `build.gradle.kts` / `settings.gradle.kts` / `app/libs/` 依赖声明、`app/src/main/res/` 全部 43 个 XML 与 62 个 PNG 资源作全量静态扫描，并逐条比对 CHANGELOG 中 versionCode 20–424 共 405 个版本的变更描述。
 - 当前源码第三方 import 白名单：`priv.kit.core`、`com.arthenica.ffmpegkit`、`rikka.shizuku.Shizuku`、`kotlinx.coroutines.runBlocking`、`androidx.core`；其余均为 Android SDK / Kotlin 标准库 / `java.*` / `org.json` / 项目自有类，全部对应第一节已署名组件。
 - 关键版本：v11(350) 引入 Kadb、v11.1(354) 引入 Priv Kit 并移除 Kadb、v11.2.4(360) 引入 HiddenApiBypass、v11.3.3(365) 移除 Kadb；v12.8(414)–v12.9.2(424) 顶部悬浮窗与玻璃胶囊均为平台 API 自绘。全部第三方项均已在第一节署名。
 - 逐版本核查结论（按 versionCode 升序）：
@@ -1505,6 +1505,14 @@
 - v12.9 (versionCode 422) · 2026-12-29：无新增未署名第三方代码、库、字体或素材；顶部悬浮窗接入紧凑型 RollTextView 逐位滚轮，纯项目自有代码；**无未署名项**。
 - v12.9.1 (versionCode 423) · 2026-12-29：无新增未署名第三方代码、库、字体或素材；固定胶囊总宽、内部三段等权分配，纯布局调整；**无未署名项**。
 - v12.9.2 (versionCode 424) · 2026-12-29：无新增未署名第三方代码、库、字体或素材；竖/横屏独立固定宽度模型，纯布局调整；**无未署名项**。
+### 2026-12-29 逐版本增量复核（v13，versionCode 426）
+- 范围：新增 `BatteryHealth.kt`（系统电量计读取与快照缓存）、`BuiltInAdb.kt` 白名单新增固定 sysfs 节点与 `dumpsys battery` 过滤命令、`ChargeHistory.kt` 会话扩展与 CSV 两列、`ChargeHistoryActivity.kt` 电池卡片、`RearScreenActivity.kt` / `ChargingService.java` 拔电边沿异步采集。
+- 依赖核查：新增 import 全部来自 Android SDK（android.content.Context、org.json、java.io.File、java.util.concurrent）与项目自有类；无新增第三方库、字体、图标、位图素材或外部链接；内置 ADB 白名单仅开放固定电量计节点，未引入第三方代码。
+- 结论：**无未署名项**；本节首段文件计数同步为 60 个 Kotlin。
+### 2026-12-29 逐版本增量复核（v13.0.1，versionCode 427）
+- 范围：新增 `BatteryHealth.kt` 中 dumpsys battery 的 Charge counter / level 电量计折算与相邻采样增量校准、充电历史等效循环折算、标称容量兜底；`BuiltInAdb.kt` 白名单新增一条固定 `dumpsys battery | grep -E Charge counter|level:` 命令；`ChargeHistoryActivity.kt` 卡片口径说明。
+- 依赖核查：新增 import 全部来自 Android SDK（android.os.Build 等）与项目自有类；无新增第三方库、字体、图标、位图素材或外部链接；白名单仅开放固定 dumpsys 过滤命令，未引入第三方代码。
+- 结论：**无未署名项**；源码文件计数保持 60 个 Kotlin。
 ## 七、桌面端（VideoComboDesktop）第三方组件与代码署名
 
 > 本节随桌面端 v1.1.0 新增。Android 端不包含下列桌面端组件，本署名文件各副本保持同一份内容。
