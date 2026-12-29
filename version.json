@@ -1,7 +1,7 @@
 {
-  "versionCode": 425,
-  "versionName": "12.9.3",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.9.3/VideoCombo-12.9.3.apk",
-  "sha256": "a42d0cbcc3f1031db881fb4c8acc191e9993e3240b77f9efe7603f74416a61ed",
-  "notes": "v12.9.3 补齐第三方署名文档与 v1.2.8–v12.9.2 逐版本核查留痕，同步 README 版本信息；无业务代码与功能变更。"
+  "versionCode": 427,
+  "versionName": "13.0.1",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v13.0.1/VideoCombo-13.0.1.apk",
+  "sha256": "be3b1292e9f9ae0875b3ade6501dddb59d65aa98bcc89e04db627886c6c15d47",
+  "notes": "v13.0.1 修复内置 ADB 已授权但电池循环与健康度无读数：HyperOS 拒绝 sysfs 电量计目录时回退 dumpsys battery 电量计 counter/level 折算满充容量并做长跨度增量校准，循环次数按充电历史等效折算，卡片标注口径。"
 }
