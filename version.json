@@ -1,7 +1,7 @@
 {
-  "versionCode": 423,
-  "versionName": "12.9.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.9.1/VideoCombo-12.9.1.apk",
-  "sha256": "415f229ff22ba173b5328b94c8d6a3cd0b89a713bc9fa97e3511f4a31c70e71d",
-  "notes": "v12.9.1 修复顶部悬浮窗横竖屏与数值刷新时宽度跳动：固定胶囊总宽、内部三段等权分配；v12.9 顶部悬浮窗温度/功率/横屏时间接入逐位滚轮数字动画（260ms cubic-out）；v12.8.7 修复内置 ADB 中断时横屏时间不更新。"
+  "versionCode": 425,
+  "versionName": "12.9.3",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.9.3/VideoCombo-12.9.3.apk",
+  "sha256": "a42d0cbcc3f1031db881fb4c8acc191e9993e3240b77f9efe7603f74416a61ed",
+  "notes": "v12.9.3 补齐第三方署名文档与 v1.2.8–v12.9.2 逐版本核查留痕，同步 README 版本信息；无业务代码与功能变更。"
 }
