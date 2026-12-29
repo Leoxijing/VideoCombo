@@ -1,7 +1,7 @@
 {
-  "versionCode": 414,
-  "versionName": "12.8",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.8/VideoCombo-12.8.apk",
-  "sha256": "5f66f82e82e4a9f2ba154b0b8a885604ab0fe1bc985312776adad254d9f066f3",
-  "notes": "v12.8 新增横屏顶部悬浮窗实时时钟：仅横屏显示 H:m:s（含每秒实时刷新的秒数），与温度·功率胶囊同款液体玻璃并排贴顶居中，竖屏自动移除，旋转即时同步；含 v12.7.8 修复顶部悬浮窗被前摄药丸压住文字底部（保持 y=0 置顶、9sp 紧凑胶囊）。"
+  "versionCode": 420,
+  "versionName": "12.8.6",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v12.8.6/VideoCombo-12.8.6.apk",
+  "sha256": "4a14dbb1cdafad2f3dc340a3a2a30bd2492d24726ac04917744e2a8d1bca8502",
+  "notes": "v12.8.6 修复双屏设备竖屏偶发残留时间：以内置 ADB 读取系统主屏真实 cur=WxH 作为权威方向判据，横竖屏切换即时同步无残留；v12.8.3–v12.8.5 将横屏时间并入单条胶囊（温度 · 功率 · 时间，三段等宽对称），竖屏隐藏时间；含 v12.7.8 修复顶部悬浮窗被前摄药丸压住文字底部。"
 }
