@@ -1,7 +1,7 @@
 {
-  "versionCode": 427,
-  "versionName": "13.0.1",
-  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v13.0.1/VideoCombo-13.0.1.apk",
-  "sha256": "be3b1292e9f9ae0875b3ade6501dddb59d65aa98bcc89e04db627886c6c15d47",
-  "notes": "v13.0.1 修复内置 ADB 已授权但电池循环与健康度无读数：HyperOS 拒绝 sysfs 电量计目录时回退 dumpsys battery 电量计 counter/level 折算满充容量并做长跨度增量校准，循环次数按充电历史等效折算，卡片标注口径。"
+  "versionCode": 434,
+  "versionName": "13.0.8",
+  "url": "https://github.com/Leoxijing/VideoCombo/releases/download/v13.0.8/VideoCombo-13.0.8.apk",
+  "sha256": "7f0b047f5bc654de0b79460ce46e3182ff518bd2b117e7f2b35c5b9bc168276d",
+  "notes": "v13.0.8 修复 RearScreen 相机探测 TTL 缓存字段跨线程读写缺少 volatile 导致的可见性问题，让出策略与背屏行为不变。"
 }
