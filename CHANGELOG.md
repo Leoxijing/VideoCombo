@@ -6,6 +6,27 @@
 
 ---
 
+## v13.0.8 (versionCode 434) · 2026-12-30
+- **修复 相机探测 TTL 缓存并发可见性**：RearScreen 的 lastShellProbeMs / lastShellCam 由看门狗线程与多个投放/心跳匿名线程并发读写，缺少 volatile 保证，存在跨线程脏读导致相机让出判定偶发使用过期缓存的风险。为两个字段加 @Volatile；8 秒 TTL、相机让出策略、投放松紧与背屏显示行为均不变，无新增用户可见功能与第三方依赖。
+
+## v13.0.7 (versionCode 433) · 2026-12-30
+- **修复 分割服务回调强引用 MainActivity**：SplitService 的 onCancelRequest / onTogglePause 回调闭包捕获 MainActivity 及视图引用，分割进行中页面销毁或旋转重建时旧 Activity 被服务持有至下次绑定或服务销毁。改为在 MainActivity.onDestroy 中置空两个回调；服务侧均为 ?.invoke 空安全，通知栏取消/暂停由新绑定页面重新注册，分割流程与界面对外表现不变，无新增用户可见功能与第三方依赖。
+
+## v13.0.6 (versionCode 432) · 2026-12-30
+- **修复 长时充电背屏 16ms 无限自驱重绘**：DualRingView 在充电稳态以 16ms 全量重绘 976×596 圆环并每帧更新 SweepGradient，整夜充电 CPU/GPU 持续高位。改为数值补间、颜色过渡与温度越界呼吸仍保持 16ms，仅持续充电流光稳态降为 32ms（30fps）；流光扫动与呼吸按 wall-clock 计算，周期、配色与界面表现不变，无新增用户可见功能与第三方依赖。
+
+## v13.0.5 (versionCode 431) · 2026-12-30
+- **修复 背屏看门狗 Alarm 高频同步写日志**：scheduleAlarm 每 10 秒注册一次 setAlarmClock 兜底闹钟，每次均调用 AppLog.add 同步落盘，约 8640 次/天文件读写造成 I/O 抖动。改为同一提示日志 60 秒内仅写一次；10 秒 setAlarmClock 抗 Doze 唤醒链、看门狗自愈与背屏显示行为完全不变，无新增用户可见功能与第三方依赖。
+
+## v13.0.4 (versionCode 430) · 2026-12-30
+- **修复 顶部悬浮窗每秒系统命令与线程抖动**：TopOverlayService 的 1 秒心跳中原先每秒新建 top-overlay-rot 线程执行 dumpsys window displays，叠加内置 ADB Binder 探测，约 8.6 万次/天 CPU 与 IPC 开销。改为方向变化由配置广播与 DisplayListener 即时触发，心跳仅每 10 秒做一次兜底查询；改用复用 daemon 单线程执行器并对在途查询去重，onDestroy 关闭执行器。贴顶居中、竖横屏独立固定宽度、9sp 胶囊、逐位滚轮与横屏时间显示行为均不变，无新增用户可见功能与第三方依赖。
+
+## v13.0.3 (versionCode 429) · 2026-12-30
+- **修复 充电页后台线程池泄漏**：ChargeActivity 的 worker 单线程池采用默认非 daemon 线程且缺少 onDestroy 收束，反复进出充电页会持续累积永不终止的线程（每个约 1MB 栈虚拟内存）。新增 onDestroy 执行 worker.shutdownNow() 与 ui.removeCallbacksAndMessages(null)；充电实时刷新、功率曲线与导出分享行为不变，仅修复长时运行线程泄漏，无新增用户可见功能与第三方依赖。
+
+## v13.0.2 (versionCode 428) · 2026-12-30
+- **修复 主页更新回调导致 Activity 内存泄漏**：UpdateState 单例的 onProgress / onDone / onFail / onCancelled 四个回调闭包强引用 MainActivity 及其整棵视图树，页面销毁后仍不释放，主题切换 recreate 与反复进出主页时持续累积无法回收的 Activity。改为在 MainActivity.onDestroy 中置空四个回调；UpdateService 侧均为空安全调用，下载流程、更新提示与安装行为不变，仅修复长时运行内存泄漏，无新增用户可见功能与第三方依赖。
+
 ## v13.0.1 (versionCode 427) · 2026-12-29
 - **修复 内置 ADB 已授权但电池循环与健康度无读数**：真机诊断确认小米 18 Pro Max 的 /sys/class/power_supply/battery/ 对 shell UID 2000 整体 Permission denied，且 dumpsys battery 不含 cycle_count / charge_full / charge_full_design。改为 sysfs 优先、不可读时自动回退：内置 ADB 白名单新增固定命令「dumpsys battery | grep -E Charge counter|level:」，由电量计 Charge counter 与 level 折算满充容量——与 24 小时内最早有效采样相比电量上升 ≥5% 时按长跨度 Δcounter ÷ Δlevel × 100 增量校准消除零点偏移与 1% 量化误差，否则按 counter ÷ level × 100 折算；设计容量在识别为本机时取官方标称 8500mAh（typ），健康度 = 满充容量 ÷ 设计容量 × 100%；循环次数优先硬件 cycle_count，不可读时按充电历史累计充入百分比 ÷ 100 折算等效循环；快照持久化 counterUah / levelPct 供后续采样自动校准，卡片明确标注折算口径与来源。仅修复读数失效，无新增用户可见功能与第三方依赖。
 
